@@ -1,0 +1,825 @@
+{
+ "schema": "atlas-media/2",
+ "entries": {
+  "an-thorsberg": [
+   {
+    "src": "media/an-thorsberg.webp",
+    "width": 1277,
+    "height": 1280,
+    "caption": "The face mask of gilded silver from the Thorsberg bog, in Schloss Gottorf, Schleswig.",
+    "large": {
+     "src": "media/large/an-thorsberg.webp",
+     "width": 1916,
+     "height": 1920
+    }
+   }
+  ],
+  "da-sorte-muld": [
+   {
+    "src": "media/da-sorte-muld.webp",
+    "width": 985,
+    "height": 1280,
+    "caption": "Eight of the small stamped gold foils (guldgubber) found at Sorte Muld on Bornholm, each little larger than a fingernail, with figures of men and women. National Museum of Denmark.",
+    "large": {
+     "src": "media/large/da-sorte-muld.webp",
+     "width": 1421,
+     "height": 1847
+    }
+   }
+  ],
+  "br-twins": [
+   {
+    "src": "media/br-twins.webp",
+    "width": 942,
+    "height": 1280,
+    "caption": "The two horned bronze helmets from Veksø, in the National Museum of Denmark.",
+    "large": {
+     "src": "media/large/br-twins.webp",
+     "width": 1412,
+     "height": 1920
+    }
+   }
+  ],
+  "br-kivik": [
+   {
+    "src": "media/br-kivik.webp",
+    "width": 1280,
+    "height": 854,
+    "caption": "The cairn of Kivik in Scania, with the passage to its chamber.",
+    "large": {
+     "src": "media/large/br-kivik.webp",
+     "width": 1920,
+     "height": 1281
+    }
+   },
+   {
+    "src": "media/br-kivik-2.webp",
+    "width": 1280,
+    "height": 843,
+    "caption": "A horse carved on one of the slabs of the chamber at Kivik.",
+    "large": {
+     "src": "media/large/br-kivik-2.webp",
+     "width": 1920,
+     "height": 1264
+    }
+   }
+  ],
+  "br-egtved": [
+   {
+    "src": "media/br-egtved.webp",
+    "width": 938,
+    "height": 1280,
+    "caption": "The woollen top and corded skirt of the woman of Egtved.",
+    "large": {
+     "src": "media/large/br-egtved.webp",
+     "width": 1406,
+     "height": 1920
+    }
+   },
+   {
+    "src": "media/br-egtved-2.webp",
+    "width": 1280,
+    "height": 483,
+    "caption": "The oak coffin of Egtved with its contents as they are shown in the National Museum of Denmark."
+   }
+  ],
+  "br-haga": [
+   {
+    "src": "media/br-haga.webp",
+    "width": 1280,
+    "height": 857,
+    "caption": "The Håga mound near Uppsala.",
+    "large": {
+     "src": "media/large/br-haga.webp",
+     "width": 1920,
+     "height": 1285
+    }
+   }
+  ],
+  "br-sammallahdenmaki": [
+   {
+    "src": "media/br-sammallahdenmaki.webp",
+    "width": 1280,
+    "height": 720,
+    "caption": "One of the stone cairns of Sammallahdenmäki.",
+    "large": {
+     "src": "media/large/br-sammallahdenmaki.webp",
+     "width": 1920,
+     "height": 1080
+    }
+   }
+  ],
+  "br-lurs": [
+   {
+    "src": "media/br-lurs.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Bronze lurs in the National Museum of Denmark.",
+    "large": {
+     "src": "media/large/br-lurs.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "br-sun-horse": [
+   {
+    "src": "media/br-sun-horse.webp",
+    "width": 1280,
+    "height": 907,
+    "caption": "The sun horse of Trundholm with its gilded disc, in the National Museum of Denmark.",
+    "large": {
+     "src": "media/large/br-sun-horse.webp",
+     "width": 1920,
+     "height": 1360
+    }
+   }
+  ],
+  "ia-gundestrup": [
+   {
+    "src": "media/ia-gundestrup.webp",
+    "width": 1280,
+    "height": 919,
+    "caption": "The silver cauldron from Gundestrup, with its plates of gods, warriors and beasts. National Museum of Denmark.",
+    "large": {
+     "src": "media/large/ia-gundestrup.webp",
+     "width": 1920,
+     "height": 1378
+    }
+   }
+  ],
+  "da-jelling": [
+   {
+    "src": "media/da-jelling.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The two rune stones of Jelling, King Gorm's and King Harald's, in their glass cases before the church.",
+    "large": {
+     "src": "media/large/da-jelling.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "da-glavendrup": [
+   {
+    "src": "media/da-glavendrup.webp",
+    "width": 600,
+    "height": 794,
+    "caption": "The Glavendrup rune stone on Funen, set on its low mound of boulders."
+   }
+  ],
+  "da-ribe-skull": [
+   {
+    "src": "media/da-ribe-skull.webp",
+    "width": 1280,
+    "height": 1019,
+    "caption": "The Ribe skull fragment, about 725, with its runic inscription and bored hole.",
+    "large": {
+     "src": "media/large/da-ribe-skull.webp",
+     "width": 1920,
+     "height": 1529
+    }
+   }
+  ],
+  "fa-risin": [
+   {
+    "src": "media/fa-risin.webp",
+    "width": 1024,
+    "height": 768,
+    "caption": "Risin and Kellingin, the Giant and the Hag, off the north coast of Eysturoy."
+   }
+  ],
+  "fi-levanluhta": [
+   {
+    "src": "media/fi-levanluhta.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Skulls of people laid in the water of Levänluhta between the 4th and 8th centuries, in the National Museum of Finland.",
+    "large": {
+     "src": "media/large/fi-levanluhta.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "fi-sauna": [
+   {
+    "src": "media/fi-sauna.webp",
+    "width": 1280,
+    "height": 938,
+    "caption": "An old log smoke sauna at Korteniemi in Finland.",
+    "large": {
+     "src": "media/large/fi-sauna.webp",
+     "width": 1747,
+     "height": 1280
+    }
+   }
+  ],
+  "sw-rok": [
+   {
+    "src": "media/sw-rok.webp",
+    "width": 960,
+    "height": 1280,
+    "caption": "The Rök rune stone beside Rök church in Östergötland."
+   }
+  ],
+  "go-larbro": [
+   {
+    "src": "media/go-larbro.webp",
+    "width": 960,
+    "height": 1280,
+    "caption": "The picture stone Stora Hammars I from Lärbro, Gotland, 8th century, now in the open-air museum at Bunge, with its bands of scenes, among them the sacrifice beside a tree and a ship full of warriors. The red paint is modern, added so that the carving can be seen.",
+    "large": {
+     "src": "media/large/go-larbro.webp",
+     "width": 1440,
+     "height": 1920
+    }
+   }
+  ],
+  "go-torsburgen": [
+   {
+    "src": "media/go-torsburgen.webp",
+    "width": 1280,
+    "height": 850,
+    "caption": "The limestone rampart of Torsburgen on Gotland."
+   }
+  ],
+  "go-tjelvar-grave": [
+   {
+    "src": "media/go-tjelvar-grave.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Tjelvar's grave, a stone ship of the Bronze Age in the forest of Boge on Gotland.",
+    "large": {
+     "src": "media/large/go-tjelvar-grave.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "go-picture-stones": [
+   {
+    "src": "media/go-picture-stones.webp",
+    "width": 1280,
+    "height": 938,
+    "caption": "Picture stones of the early period in the Gotland Museum, Visby. The red paint is modern, added so that the carving can be seen."
+   }
+  ],
+  "go-ship-settings": [
+   {
+    "src": "media/go-ship-settings.webp",
+    "width": 1280,
+    "height": 963,
+    "caption": "A stone ship of the late Bronze Age at Gnisvärd on Gotland.",
+    "large": {
+     "src": "media/large/go-ship-settings.webp",
+     "width": 1920,
+     "height": 1445
+    }
+   }
+  ],
+  "ic-bardr": [
+   {
+    "src": "media/ic-bardr.webp",
+    "width": 1280,
+    "height": 793,
+    "caption": "Snæfellsjökull, the glacier-capped volcano at the end of the Snæfellsnes peninsula.",
+    "large": {
+     "src": "media/large/ic-bardr.webp",
+     "width": 1920,
+     "height": 1189
+    }
+   }
+  ],
+  "ic-thingvellir": [
+   {
+    "src": "media/ic-thingvellir.webp",
+    "width": 1280,
+    "height": 760,
+    "caption": "The rock wall of Almannagjá at Þingvellir, with the flag that marks the Law Rock.",
+    "large": {
+     "src": "media/large/ic-thingvellir.webp",
+     "width": 1920,
+     "height": 1140
+    }
+   }
+  ],
+  "ic-godafoss": [
+   {
+    "src": "media/ic-godafoss.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Goðafoss on the river Skjálfandafljót.",
+    "large": {
+     "src": "media/large/ic-godafoss.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "ic-snaefell": [
+   {
+    "src": "media/ic-bardr.webp",
+    "width": 1280,
+    "height": 793,
+    "caption": "Snæfellsjökull, the glacier-capped volcano at the end of the Snæfellsnes peninsula.",
+    "large": {
+     "src": "media/large/ic-bardr.webp",
+     "width": 1920,
+     "height": 1189
+    }
+   }
+  ],
+  "ia-hjortspring": [
+   {
+    "src": "media/ia-hjortspring.webp",
+    "width": 1277,
+    "height": 1280,
+    "caption": "The Hjortspring boat as mounted in the National Museum of Denmark.",
+    "large": {
+     "src": "media/large/ia-hjortspring.webp",
+     "width": 1916,
+     "height": 1920
+    }
+   }
+  ],
+  "ia-nydam": [
+   {
+    "src": "media/ia-nydam.webp",
+    "width": 1280,
+    "height": 867,
+    "caption": "The oak boat from the Nydam bog, in Schloss Gottorf, Schleswig. The pale carved heads beside it look like modern copies of those found with the boat.",
+    "large": {
+     "src": "media/large/ia-nydam.webp",
+     "width": 1920,
+     "height": 1301
+    }
+   }
+  ],
+  "ia-gallehus": [
+   {
+    "src": "media/ia-gallehus.webp",
+    "width": 1280,
+    "height": 647,
+    "caption": "The longer golden horn of Gallehus as Ole Worm had it drawn in 1641, before the horns were lost.",
+    "large": {
+     "src": "media/large/ia-gallehus.webp",
+     "width": 1920,
+     "height": 971
+    }
+   },
+   {
+    "src": "media/ia-gallehus-2.webp",
+    "width": 1280,
+    "height": 915,
+    "caption": "The two horns as remade from the old drawings. The originals were stolen and melted down in 1802.",
+    "large": {
+     "src": "media/large/ia-gallehus-2.webp",
+     "width": 1920,
+     "height": 1372
+    }
+   }
+  ],
+  "ia-bracteates": [
+   {
+    "src": "media/ia-bracteates.webp",
+    "width": 1280,
+    "height": 854,
+    "caption": "Detail of the gold bracteate from Vindelev whose runes read \"He is Odin's man\". The hooked cross beside the head is an old holy sign, common on these pendants.",
+    "large": {
+     "src": "media/large/ia-bracteates.webp",
+     "width": 1920,
+     "height": 1281
+    }
+   }
+  ],
+  "iz-women-song": [
+   {
+    "src": "media/iz-women-song.webp",
+    "width": 889,
+    "height": 1280,
+    "caption": "The singer Larin Paraske, photographed in the 1890s.",
+    "large": {
+     "src": "media/large/iz-women-song.webp",
+     "width": 1334,
+     "height": 1920
+    }
+   }
+  ],
+  "ia-tollund": [
+   {
+    "src": "media/ia-tollund.webp",
+    "width": 939,
+    "height": 1280,
+    "caption": "The Tollund Man, found in 1950, photographed after he was uncovered from his block of peat in Copenhagen. The plaited leather noose is still round his neck.",
+    "large": {
+     "src": "media/large/ia-tollund.webp",
+     "width": 1409,
+     "height": 1920
+    }
+   }
+  ],
+  "ka-vuokkiniemi": [
+   {
+    "src": "media/ka-vuokkiniemi.webp",
+    "width": 1280,
+    "height": 944,
+    "caption": "The singer Miihkali Perttunen, son of Arhippa, at home in Latvajärvi with a woman of the household beside him, photographed by I. K. Inha in 1894."
+   }
+  ],
+  "ka-kantele": [
+   {
+    "src": "media/ka-kantele.webp",
+    "width": 1280,
+    "height": 935,
+    "caption": "The kantele player Jaakko Kulju with a large box kantele of many strings, the later form of the five-stringed instrument of the songs, photographed by A. O. Väisänen in 1917.",
+    "large": {
+     "src": "media/large/ka-kantele.webp",
+     "width": 1920,
+     "height": 1403
+    }
+   }
+  ],
+  "no-odin": [
+   {
+    "src": "media/no-odin.webp",
+    "width": 1280,
+    "height": 1169,
+    "caption": "The silver figure found at Lejre in 2009, about 900: a seated figure on a high seat between two birds, widely read as Odin on Hliðskjálf.",
+    "large": {
+     "src": "media/large/no-odin.webp",
+     "width": 1920,
+     "height": 1753
+    }
+   }
+  ],
+  "no-thor": [
+   {
+    "src": "media/no-thor.webp",
+    "width": 960,
+    "height": 1280,
+    "caption": "The bronze figure from Eyrarland in Iceland, about the year 1000: a seated man gripping a hammer-shaped object, often read as Thor. National Museum of Iceland.",
+    "large": {
+     "src": "media/large/no-thor.webp",
+     "width": 1440,
+     "height": 1920
+    }
+   }
+  ],
+  "no-freyr": [
+   {
+    "src": "media/no-freyr.webp",
+    "width": 1035,
+    "height": 1280,
+    "caption": "The bronze figure from Rällinge in Södermanland, Viking Age: a seated man in a pointed cap, phallic and stroking his beard, and for that reason commonly read as Freyr. Swedish History Museum.",
+    "large": {
+     "src": "media/large/no-freyr.webp",
+     "width": 1553,
+     "height": 1920
+    }
+   }
+  ],
+  "no-loki": [
+   {
+    "src": "media/no-loki.webp",
+    "width": 810,
+    "height": 759,
+    "caption": "The Snaptun stone from Jutland, about 1000: a bellows shield for a forge, carved with a face whose lips are sewn shut, read as Loki. Moesgaard Museum."
+   }
+  ],
+  "no-ullr": [
+   {
+    "src": "media/no-ullr.webp",
+    "width": 1190,
+    "height": 993,
+    "caption": "The Böksta rune stone in Uppland, 11th century. Its hunting scene includes a small archer on skis, often compared with Ullr. The red paint is modern.",
+    "note": "The archer stands at the lower left."
+   }
+  ],
+  "no-vidar": [
+   {
+    "src": "media/no-vidar.webp",
+    "width": 1280,
+    "height": 441,
+    "caption": "A panel of the 10th-century Gosforth Cross in Cumbria, England, in a drawing by Julius Magnus Petersen, shown lying on its side: a man with a staff sets his foot in the jaws of a beast whose body runs on as a plait, read as Víðarr tearing open the wolf at Ragnarök.",
+    "large": {
+     "src": "media/large/no-vidar.webp",
+     "width": 1920,
+     "height": 661
+    }
+   }
+  ],
+  "no-jormungand": [
+   {
+    "src": "media/no-jormungand.webp",
+    "width": 501,
+    "height": 1280,
+    "caption": "Thor's fishing on the Altuna rune stone in Uppland, 11th century: the god in his boat with the hammer raised, his foot through the hull, and the serpent on the line below. The red paint is modern, added so that the carving can be seen.",
+    "large": {
+     "src": "media/large/no-jormungand.webp",
+     "width": 751,
+     "height": 1920
+    }
+   }
+  ],
+  "no-sleipnir": [
+   {
+    "src": "media/no-sleipnir.webp",
+    "width": 1041,
+    "height": 1280,
+    "caption": "The Tjängvide picture stone from Gotland, 8th to 10th century: a rider on an eight-legged horse is met by a woman with a drinking horn, above a ship under sail. The red paint is modern, added so that the carving can be seen.",
+    "large": {
+     "src": "media/large/no-sleipnir.webp",
+     "width": 1562,
+     "height": 1920
+    }
+   }
+  ],
+  "no-volund": [
+   {
+    "src": "media/no-volund.webp",
+    "width": 902,
+    "height": 1280,
+    "caption": "The Ardre VIII picture stone from Gotland, 8th or 9th century, whose crowded scenes include Völundr's smithy.",
+    "large": {
+     "src": "media/large/no-volund.webp",
+     "width": 1353,
+     "height": 1920
+    }
+   }
+  ],
+  "no-oaths": [
+   {
+    "src": "media/no-oaths.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "The iron ring from Forsa in Hälsingland. Its runes, cut along the ring, are too fine to read at this size.",
+    "large": {
+     "src": "media/large/no-oaths.webp",
+     "width": 1836,
+     "height": 1224
+    }
+   }
+  ],
+  "no-ragnarok": [
+   {
+    "src": "media/no-vidar.webp",
+    "width": 1280,
+    "height": 441,
+    "caption": "A panel of the 10th-century Gosforth Cross in Cumbria, England, in a drawing by Julius Magnus Petersen, shown lying on its side: a man with a staff sets his foot in the jaws of a beast whose body runs on as a plait, read as Víðarr tearing open the wolf at Ragnarök.",
+    "large": {
+     "src": "media/large/no-vidar.webp",
+     "width": 1920,
+     "height": 661
+    }
+   }
+  ],
+  "no-runes": [
+   {
+    "src": "media/no-runes.webp",
+    "width": 1280,
+    "height": 889,
+    "caption": "The Kylver stone from Gotland, about 400: the oldest complete row of the 24 runes. Swedish History Museum.",
+    "large": {
+     "src": "media/large/no-runes.webp",
+     "width": 1671,
+     "height": 1160
+    }
+   }
+  ],
+  "nw-oseberg-tapestry": [
+   {
+    "src": "media/nw-oseberg-tapestry.webp",
+    "width": 1280,
+    "height": 1006,
+    "caption": "A fragment of the Oseberg tapestry, 834: wagons, horses and walking figures in procession. Museum of Cultural History, Oslo."
+   }
+  ],
+  "sm-ukonsaari": [
+   {
+    "src": "media/sm-ukonsaari.webp",
+    "width": 1280,
+    "height": 942,
+    "caption": "Ukonsaari, the holy island in Lake Inari.",
+    "large": {
+     "src": "media/large/sm-ukonsaari.webp",
+     "width": 1670,
+     "height": 1229
+    }
+   },
+   {
+    "src": "media/sm-ukonsaari-2.webp",
+    "width": 886,
+    "height": 1280,
+    "caption": "The offering cave of Ukonsaari with remains of reindeer antlers, photographed by the ethnographer T. I. Itkonen.",
+    "large": {
+     "src": "media/large/sm-ukonsaari-2.webp",
+     "width": 1143,
+     "height": 1651
+    }
+   }
+  ],
+  "sm-seidozero": [
+   {
+    "src": "media/sm-seidozero.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Lake Seydozero in the mountains of the Kola Peninsula.",
+    "large": {
+     "src": "media/large/sm-seidozero.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "sm-atoklimpen": [
+   {
+    "src": "media/sm-atoklimpen.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The bare rock summit of Atoklimpen.",
+    "large": {
+     "src": "media/large/sm-atoklimpen.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sm-pakasaivo": [
+   {
+    "src": "media/sm-pakasaivo.webp",
+    "width": 1280,
+    "height": 961,
+    "caption": "The gorge lake of Pakasaivo from the air.",
+    "large": {
+     "src": "media/large/sm-pakasaivo.webp",
+     "width": 1920,
+     "height": 1441
+    }
+   }
+  ],
+  "sm-noaidi": [
+   {
+    "src": "media/sm-noaidi.webp",
+    "width": 801,
+    "height": 328,
+    "caption": "A noaidi beating the drum, and lying in trance with the drum on his back. Engraving from Schefferus's Lapponia, 1673."
+   }
+  ],
+  "sm-sieidi-offering": [
+   {
+    "src": "media/sm-sieidi-offering.webp",
+    "width": 1280,
+    "height": 873,
+    "caption": "A man kneeling before a holy image set about with reindeer antlers. Engraving from Schefferus's Lapponia, 1673."
+   }
+  ],
+  "sm-drum": [
+   {
+    "src": "media/sm-drum.webp",
+    "width": 930,
+    "height": 1280,
+    "caption": "A Sámi drum in the Nordiska museet, Stockholm. The skin is painted in alder-bark red with people, reindeer, dwellings and signs, set out in rows.",
+    "large": {
+     "src": "media/large/sm-drum.webp",
+     "width": 1395,
+     "height": 1920
+    }
+   }
+  ],
+  "st-elk": [
+   {
+    "src": "media/st-elk.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Elk, people and a fish carved at Nämforsen, the lines filled with red paint in modern times.",
+    "large": {
+     "src": "media/large/st-elk.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "st-alta": [
+   {
+    "src": "media/st-alta.webp",
+    "width": 1280,
+    "height": 851,
+    "caption": "Carved reindeer and people at Alta. The lines were filled with red paint in modern times so that visitors could see them.",
+    "large": {
+     "src": "media/large/st-alta.webp",
+     "width": 1920,
+     "height": 1276
+    }
+   }
+  ],
+  "st-namforsen": [
+   {
+    "src": "media/st-namforsen.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Elk and boats carved on the rocks of Nämforsen. The red paint was added in modern times so that the figures can be seen.",
+    "large": {
+     "src": "media/large/st-namforsen.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "st-astuvansalmi": [
+   {
+    "src": "media/st-astuvansalmi.webp",
+    "width": 1280,
+    "height": 755,
+    "caption": "A red elk and a handprint painted on the cliff of Astuvansalmi.",
+    "large": {
+     "src": "media/large/st-astuvansalmi.webp",
+     "width": 1920,
+     "height": 1132
+    }
+   }
+  ],
+  "st-onega": [
+   {
+    "src": "media/st-onega.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A slab of the Onega carvings, taken from the shore to the Hermitage in St Petersburg: figures and a boat with its crew.",
+    "large": {
+     "src": "media/large/st-onega.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "st-falbygden": [
+   {
+    "src": "media/st-falbygden.webp",
+    "width": 1280,
+    "height": 675,
+    "caption": "A passage grave at Ekornavallen in Falbygden.",
+    "large": {
+     "src": "media/large/st-falbygden.webp",
+     "width": 1651,
+     "height": 870
+    }
+   }
+  ],
+  "sw-uppsala-feast": [
+   {
+    "src": "media/sw-uppsala-feast.webp",
+    "width": 1280,
+    "height": 591,
+    "caption": "The temple of Uppsala as Olaus Magnus imagined it in 1555 from Adam of Bremen's words: the golden chain, the tree, and the well with a man offered in it."
+   }
+  ],
+  "sw-uppsala": [
+   {
+    "src": "media/sw-uppsala.webp",
+    "width": 837,
+    "height": 368,
+    "caption": "The royal mounds of Gamla Uppsala, with the church beyond them."
+   }
+  ],
+  "sw-helmet-plates": [
+   {
+    "src": "media/sw-helmet-plates.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "The four bronze dies from Torslunda on Öland, 6th to 7th century, for stamping helmet plates: a man between two bears, a man with an axe leading a bound beast, two warriors with boar-crested helmets, and a dancing horned figure beside a wolf-headed warrior.",
+    "large": {
+     "src": "media/large/sw-helmet-plates.webp",
+     "width": 1828,
+     "height": 1218
+    }
+   }
+  ],
+  "fi-rapola": [
+   {
+    "src": "media/fi-rapola.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The stone rampart on the hill of Rapola.",
+    "large": {
+     "src": "media/large/fi-rapola.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "da-lejre": [
+   {
+    "src": "media/no-odin.webp",
+    "width": 1280,
+    "height": 1169,
+    "caption": "The silver figure found at Lejre in 2009, about 900: a seated figure on a high seat between two birds, widely read as Odin on Hliðskjálf.",
+    "large": {
+     "src": "media/large/no-odin.webp",
+     "width": 1920,
+     "height": 1753
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "note": "Every picture of the region, where it comes from and who made it.",
+ "files": [
+  {
+   "file": "an-thorsberg.webp",
+   "used_by": [
+    "an-thorsberg"
+   ],
+   "commons_file": "Archäologisches Landesmuseum Schloss Gottorf 029.JPG",
+   "author": "Einsamer Schütze",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Arch%C3%A4ologisches_Landesmuseum_Schloss_Gottorf_029.JPG",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "da-sorte-muld.webp",
+   "used_by": [
+    "da-sorte-muld"
+   ],
+   "commons_file": "8-guldgubber-fra-Sorte-Muld DO-1141 original.jpg",
+   "author": "Lennart Larsen, Nationalmuseet",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:8-guldgubber-fra-Sorte-Muld_DO-1141_original.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "br-twins.webp",
+   "used_by": [
+    "br-twins"
+   ],
+   "commons_file": "Veksø-hjelmene DO-2242 original.jpg",
+   "author": "Lennart Larsen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Veks%C3%B8-hjelmene_DO-2242_original.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "br-kivik.webp",
+   "used_by": [
+    "br-kivik"
+   ],
+   "commons_file": "0228Kungagraven Kivik.jpg",
+   "author": "L.G.foto",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:0228Kungagraven_Kivik.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "br-kivik-2.webp",
+   "used_by": [
+    "br-kivik"
+   ],
+   "commons_file": "Interiördetalj Bredarör, Kivik.jpg",
+   "author": "Helen Simonsson",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Interi%C3%B6rdetalj_Bredar%C3%B6r,_Kivik.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "br-egtved.webp",
+   "used_by": [
+    "br-egtved"
+   ],
+   "commons_file": "DO-4368-Egtvedpigens dragt.jpg",
+   "author": "Roberto Fortuna & Kira Ursem, Nationalmuseet, Danmark",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:DO-4368-Egtvedpigens_dragt.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "br-egtved-2.webp",
+   "used_by": [
+    "br-egtved"
+   ],
+   "commons_file": "Kvindegrav fra Egtved.jpg",
+   "author": "Roberto Fortuna, Kira Ursem",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kvindegrav_fra_Egtved.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "br-haga.webp",
+   "used_by": [
+    "br-haga"
+   ],
+   "commons_file": "Hågahögen (2).jpg",
+   "author": "Johan Jönsson (Julle)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:H%C3%A5gah%C3%B6gen_(2).jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "br-sammallahdenmaki.webp",
+   "used_by": [
+    "br-sammallahdenmaki"
+   ],
+   "commons_file": "Sammallahdenmäki (gravrösen från bronsåldern) 14.jpg",
+   "author": "Västgöten",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sammallahdenm%C3%A4ki_(gravr%C3%B6sen_fr%C3%A5n_brons%C3%A5ldern)_14.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "br-lurs.webp",
+   "used_by": [
+    "br-lurs"
+   ],
+   "commons_file": "Display of Lurs.jpg",
+   "author": "Kim Bach",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Display_of_Lurs.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "br-sun-horse.webp",
+   "used_by": [
+    "br-sun-horse"
+   ],
+   "commons_file": "Età del bronzo, carro solare, in bronzo parz. dorato, da Trundholm, zealand occ.le, 1400 ac ca. 01.jpg",
+   "author": "Francesco Bini",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Et%C3%A0_del_bronzo,_carro_solare,_in_bronzo_parz._dorato,_da_Trundholm,_zealand_occ.le,_1400_ac_ca._01.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ia-gundestrup.webp",
+   "used_by": [
+    "ia-gundestrup"
+   ],
+   "commons_file": "Gundestrup cauldron - F.I.4277.jpg",
+   "author": "Nationalmuseet, Lennart Larsen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gundestrup_cauldron_-_F.I.4277.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "da-jelling.webp",
+   "used_by": [
+    "da-jelling"
+   ],
+   "commons_file": "Runesten i Jelling.jpg",
+   "author": "Alicudi",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Runesten_i_Jelling.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "da-glavendrup.webp",
+   "used_by": [
+    "da-glavendrup"
+   ],
+   "commons_file": "Glavendrup 1.jpg",
+   "author": "Roberto Fortuna, National Museum of Denmark",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Glavendrup_1.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "da-ribe-skull.webp",
+   "used_by": [
+    "da-ribe-skull"
+   ],
+   "commons_file": "RibeSkullFragment.jpg",
+   "author": "Lennart Larsen, National Museum of Denmark",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:RibeSkullFragment.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "fa-risin.webp",
+   "used_by": [
+    "fa-risin"
+   ],
+   "commons_file": "Risin and Killingin, sea stacks off Eysturoy.jpg",
+   "author": "David Cross",
+   "licence": "CC BY-SA 1.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Risin_and_Killingin,_sea_stacks_off_Eysturoy.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "fi-levanluhta.webp",
+   "used_by": [
+    "fi-levanluhta"
+   ],
+   "commons_file": "Leväluhta bog, Merovingian age bones - National Museum of Finland - DSC04176.JPG",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lev%C3%A4luhta_bog,_Merovingian_age_bones_-_National_Museum_of_Finland_-_DSC04176.JPG",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "fi-sauna.webp",
+   "used_by": [
+    "fi-sauna"
+   ],
+   "commons_file": "Korteniemi savusauna.jpg",
+   "author": "Leo Maen",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Korteniemi_savusauna.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "sw-rok.webp",
+   "used_by": [
+    "sw-rok"
+   ],
+   "commons_file": "Rökstenen 1.JPG",
+   "author": "Bengt Olof Åradsson",
+   "licence": "CC BY 1.0",
+   "licence_url": "https://creativecommons.org/licenses/by/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:R%C3%B6kstenen_1.JPG",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "go-larbro.webp",
+   "used_by": [
+    "go-larbro"
+   ],
+   "commons_file": "Hammars (I).JPG",
+   "author": "Berig",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hammars_(I).JPG",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "go-torsburgen.webp",
+   "used_by": [
+    "go-torsburgen"
+   ],
+   "commons_file": "Torsburgen Gotland.jpg",
+   "author": "Arkland",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Torsburgen_Gotland.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "go-tjelvar-grave.webp",
+   "used_by": [
+    "go-tjelvar-grave"
+   ],
+   "commons_file": "Tjelvars grav01.jpg",
+   "author": "Håkan Svensson (Xauxa)",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tjelvars_grav01.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "go-picture-stones.webp",
+   "used_by": [
+    "go-picture-stones"
+   ],
+   "commons_file": "Bildstein-Fornsalen 02.jpg",
+   "author": "Jürgen Howaldt",
+   "licence": "CC BY-SA 2.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bildstein-Fornsalen_02.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "go-ship-settings.webp",
+   "used_by": [
+    "go-ship-settings"
+   ],
+   "commons_file": "Gnisvaerd-Gotland-2006-04-27-a.jpg",
+   "author": "N Stjerna",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gnisvaerd-Gotland-2006-04-27-a.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ic-bardr.webp",
+   "used_by": [
+    "ic-bardr",
+    "ic-snaefell"
+   ],
+   "commons_file": "Snæfellsjökull in the Morning (7622876302) (cropped).jpg",
+   "author": "Axel Kristinsson",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sn%C3%A6fellsj%C3%B6kull_in_the_Morning_(7622876302)_(cropped).jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ic-thingvellir.webp",
+   "used_by": [
+    "ic-thingvellir"
+   ],
+   "commons_file": "Thingvellir.jpg",
+   "author": "Andreas Tille",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thingvellir.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ic-godafoss.webp",
+   "used_by": [
+    "ic-godafoss"
+   ],
+   "commons_file": "Goðafoss Island.jpg",
+   "author": "Superbass",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Go%C3%B0afoss_Island.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ia-hjortspring.webp",
+   "used_by": [
+    "ia-hjortspring"
+   ],
+   "commons_file": "Hjortspringbåden DO-6873 original.jpg",
+   "author": "John Lee, Nationalmuseet",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hjortspringb%C3%A5den_DO-6873_original.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ia-nydam.webp",
+   "used_by": [
+    "ia-nydam"
+   ],
+   "commons_file": "Nydam-Boot 2015b.jpg",
+   "author": "Holger.Ellgaard",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Nydam-Boot_2015b.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ia-gallehus.webp",
+   "used_by": [
+    "ia-gallehus"
+   ],
+   "commons_file": "Ole Worms afbildning af det lange guldhorn 1641.jpg",
+   "author": "Ole Worm (1641)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ole_Worms_afbildning_af_det_lange_guldhorn_1641.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ia-gallehus-2.webp",
+   "used_by": [
+    "ia-gallehus"
+   ],
+   "commons_file": "Guldhornene DO-10765 original.jpg",
+   "author": "Nationalmuseet",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Guldhornene_DO-10765_original.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ia-bracteates.webp",
+   "used_by": [
+    "ia-bracteates"
+   ],
+   "commons_file": "Vindelev bracteate X13 (DO-140727).jpg",
+   "author": "Arnold Mikkelsen",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vindelev_bracteate_X13_(DO-140727).jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "iz-women-song.webp",
+   "used_by": [
+    "iz-women-song"
+   ],
+   "commons_file": "LParaske c.1890s.jpg",
+   "author": "Daniel Nyblin",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:LParaske_c.1890s.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ia-tollund.webp",
+   "used_by": [
+    "ia-tollund"
+   ],
+   "commons_file": "Tollundmanden DO-10895 original.jpg",
+   "author": "Nationalmuseet",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tollundmanden_DO-10895_original.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ka-vuokkiniemi.webp",
+   "used_by": [
+    "ka-vuokkiniemi"
+   ],
+   "commons_file": "Miihkali Perttunen, Ladvozero, 1894 (2).jpg",
+   "author": "I. K. Inha",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Miihkali_Perttunen,_Ladvozero,_1894_(2).jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ka-kantele.webp",
+   "used_by": [
+    "ka-kantele"
+   ],
+   "commons_file": "Kanteleensoittaja Jaakko Kulju (Kul'l'u) 1917 (KK3015-44).tif",
+   "author": "Armas Otto Väisänen",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kanteleensoittaja_Jaakko_Kulju_(Kul%27l%27u)_1917_(KK3015-44).tif",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-odin.webp",
+   "used_by": [
+    "no-odin",
+    "da-lejre"
+   ],
+   "commons_file": "Odin fra Lejre (8423840948).jpg",
+   "author": "Ole Malling, Roskilde Museum, by way of the National Museum of Denmark",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Odin_fra_Lejre_(8423840948).jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-thor.webp",
+   "used_by": [
+    "no-thor"
+   ],
+   "commons_file": "Bronzestatue „Christ or Thor“ aus dem isländischen Nationalmuseum.jpg",
+   "author": "L3u",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bronzestatue_%E2%80%9EChrist_or_Thor%E2%80%9C_aus_dem_isl%C3%A4ndischen_Nationalmuseum.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-freyr.webp",
+   "used_by": [
+    "no-freyr"
+   ],
+   "commons_file": "Statyett av frö - Historiska museet - DIG 55086.jpg",
+   "author": "Ola Myrin, Swedish History Museum",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Statyett_av_fr%C3%B6_-_Historiska_museet_-_DIG_55086.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "no-loki.webp",
+   "used_by": [
+    "no-loki"
+   ],
+   "commons_file": "Lokistone.jpg",
+   "author": "Bloodofox",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lokistone.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-ullr.webp",
+   "used_by": [
+    "no-ullr"
+   ],
+   "commons_file": "U 855, Bökstastenen.jpg",
+   "author": "Ojan",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:U_855,_B%C3%B6kstastenen.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "no-vidar.webp",
+   "used_by": [
+    "no-vidar",
+    "no-ragnarok"
+   ],
+   "commons_file": "Gosforth Cross Víðarr.jpg",
+   "author": "Drawing by Julius Magnus Petersen (1827-1917)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gosforth_Cross_V%C3%AD%C3%B0arr.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-jormungand.webp",
+   "used_by": [
+    "no-jormungand"
+   ],
+   "commons_file": "U1161 Altunastenen Tors fiskafänge 2.jpg",
+   "author": "Gunnar Creutz",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:U1161_Altunastenen_Tors_fiskaf%C3%A4nge_2.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-sleipnir.webp",
+   "used_by": [
+    "no-sleipnir"
+   ],
+   "commons_file": "Bildsten 800 - 1099 i Tjängvide, Gotland.jpg",
+   "author": "Historiska museet",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bildsten_800_-_1099_i_Tj%C3%A4ngvide,_Gotland.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-volund.webp",
+   "used_by": [
+    "no-volund"
+   ],
+   "commons_file": "Bildstenen Volundstenen.jpg",
+   "author": "Christer Åhlin and Iris Tiitto, Statens historiska museum",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bildstenen_Volundstenen.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "no-oaths.webp",
+   "used_by": [
+    "no-oaths"
+   ],
+   "commons_file": "Hs7 Forsaringen - KMB - 16000300013457.jpg",
+   "author": "Bengt A. Lundberg",
+   "licence": "CC BY 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hs7_Forsaringen_-_KMB_-_16000300013457.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "no-runes.webp",
+   "used_by": [
+    "no-runes"
+   ],
+   "commons_file": "Kylverstenen - Historiska museet - DIG 61030.jpg",
+   "author": "Helena Bonnevier, Swedish History Museum",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kylverstenen_-_Historiska_museet_-_DIG_61030.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "nw-oseberg-tapestry.webp",
+   "used_by": [
+    "nw-oseberg-tapestry"
+   ],
+   "commons_file": "2029 b 2 oseberg tekstilfunn.jpg",
+   "author": "Eirik Irgens Johnsen, Museum of Cultural History, University of Oslo",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2029_b_2_oseberg_tekstilfunn.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sm-ukonsaari.webp",
+   "used_by": [
+    "sm-ukonsaari"
+   ],
+   "commons_file": "Ukko's rock.jpg",
+   "author": "Inaricity",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ukko%27s_rock.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "sm-ukonsaari-2.webp",
+   "used_by": [
+    "sm-ukonsaari"
+   ],
+   "commons_file": "Ukonsaaren tunnetuin uhriluola peuransarvijätteineen (SUK121-2).jpg",
+   "author": "T. I. Itkonen",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ukonsaaren_tunnetuin_uhriluola_peuransarvij%C3%A4tteineen_(SUK121-2).jpg",
+   "retrieved": "2026-12-27",
+   "changes": "turned upright, cropped, resized, saved as WebP"
+  },
+  {
+   "file": "sm-seidozero.webp",
+   "used_by": [
+    "sm-seidozero"
+   ],
+   "commons_file": "Lake Seydozero, Sacred Sami Lake in Murmansk Oblast, Russia.jpg",
+   "author": "Artem Abdukakharov",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Seydozero,_Sacred_Sami_Lake_in_Murmansk_Oblast,_Russia.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sm-atoklimpen.webp",
+   "used_by": [
+    "sm-atoklimpen"
+   ],
+   "commons_file": "Atoklimpen juli 2023.jpg",
+   "author": "Blåmes",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atoklimpen_juli_2023.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sm-pakasaivo.webp",
+   "used_by": [
+    "sm-pakasaivo"
+   ],
+   "commons_file": "Pakasaivo Muonio 20260926 01.jpg",
+   "author": "Estormiz",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pakasaivo_Muonio_20260926_01.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sm-noaidi.webp",
+   "used_by": [
+    "sm-noaidi"
+   ],
+   "commons_file": "Johannes Schefferus Lapponia sami shaman with drum.png",
+   "author": "Johannes Schefferus, Lapponia (1673)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Schefferus_Lapponia_sami_shaman_with_drum.png",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sm-sieidi-offering.webp",
+   "used_by": [
+    "sm-sieidi-offering"
+   ],
+   "commons_file": "Schefferus Opfer Seidi.jpg",
+   "author": "Johannes Schefferus, Lapponia (1673)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Schefferus_Opfer_Seidi.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sm-drum.webp",
+   "used_by": [
+    "sm-drum"
+   ],
+   "commons_file": "Sami drum, Lapland, undated - Nordiska museet - Stockholm, Sweden - DSC09949.JPG",
+   "author": "Daderot",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sami_drum%2C_Lapland%2C_undated_-_Nordiska_museet_-_Stockholm%2C_Sweden_-_DSC09949.JPG",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "st-elk.webp",
+   "used_by": [
+    "st-elk"
+   ],
+   "commons_file": "Nämforsen 1.JPG",
+   "author": "Wikimedia Commons contributor",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%A4mforsen_1.JPG",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "st-alta.webp",
+   "used_by": [
+    "st-alta"
+   ],
+   "commons_file": "1992.08.08 Helleristninger i Alta III.jpg",
+   "author": "Hans Olav Lien",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:1992.08.08_Helleristninger_i_Alta_III.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "st-namforsen.webp",
+   "used_by": [
+    "st-namforsen"
+   ],
+   "commons_file": "Nämforsen 3.JPG",
+   "author": "Wikimedia Commons contributor",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%A4mforsen_3.JPG",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "st-astuvansalmi.webp",
+   "used_by": [
+    "st-astuvansalmi"
+   ],
+   "commons_file": "Astuvansalmi rock paintings detail 1.jpg",
+   "author": "Xanara",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Astuvansalmi_rock_paintings_detail_1.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "st-onega.webp",
+   "used_by": [
+    "st-onega"
+   ],
+   "commons_file": "Onega petroglyphs Hermitage.JPG",
+   "author": "Пётр Иванов",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Onega_petroglyphs_Hermitage.JPG",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "st-falbygden.webp",
+   "used_by": [
+    "st-falbygden"
+   ],
+   "commons_file": "Ekornavallen (Raä-nr Hornborga 31-1, 32-1) gånggriften Girommen 2603.jpg",
+   "author": "Gunnar Creutz",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ekornavallen_(Ra%C3%A4-nr_Hornborga_31-1,_32-1)_g%C3%A5nggriften_Girommen_2603.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "sw-uppsala-feast.webp",
+   "used_by": [
+    "sw-uppsala-feast"
+   ],
+   "commons_file": "Olaus Magnus - On the Glorious Temple Devoted to the Nordic Gods.jpg",
+   "author": "Olaus Magnus, Historia de gentibus septentrionalibus (Rome, 1555)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_Glorious_Temple_Devoted_to_the_Nordic_Gods.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sw-uppsala.webp",
+   "used_by": [
+    "sw-uppsala"
+   ],
+   "commons_file": "Gamla uppsala.jpg",
+   "author": "OlofE",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gamla_uppsala.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sw-helmet-plates.webp",
+   "used_by": [
+    "sw-helmet-plates"
+   ],
+   "commons_file": "Torslundaplåtarna - Historiska museet - 323552.jpg",
+   "author": "National Historical Museums of Sweden",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Torslundapl%C3%A5tarna_-_Historiska_museet_-_323552.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "fi-rapola.webp",
+   "used_by": [
+    "fi-rapola"
+   ],
+   "commons_file": "Rapola Castle - panoramio.jpg",
+   "author": "Tomi Mäkitalo",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rapola_Castle_-_panoramio.jpg",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  }
+ ]
+}

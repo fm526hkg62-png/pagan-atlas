@@ -1,0 +1,370 @@
+{
+ "tacitus": {
+  "author": "Tacitus",
+  "title": "Germania",
+  "date": "98 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Roman historian: the worship of Nerthus, the Suiones and the Fenni of the far north."
+ },
+ "jordanes": {
+  "author": "Jordanes",
+  "title": "Getica",
+  "date": "c. 551",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Names the peoples of Scandza, among them the Screrefennae."
+ },
+ "procopius": {
+  "author": "Procopius",
+  "title": "History of the Wars",
+  "date": "c. 550",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Describes Thule, its midwinter feast of the returning sun and its sacrifices."
+ },
+ "ohthere": {
+  "author": "Ohthere, in the Old English Orosius",
+  "title": "The voyage of Ohthere",
+  "date": "c. 890",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "A north Norwegian chieftain tells King Alfred of the Finnas (Sámi), their tribute and the Beormas."
+ },
+ "rimbert": {
+  "author": "Rimbert",
+  "title": "Vita Anskarii",
+  "date": "c. 875",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Life of the missionary Ansgar at Birka: lots, assemblies and a deified king among the Swedes."
+ },
+ "ibnfadlan": {
+  "author": "Ahmad ibn Fadlan",
+  "title": "Risala",
+  "date": "922",
+  "lang": "Arabic",
+  "kind": "chronicle",
+  "note": "Eyewitness of a Rus chieftain's ship burial on the Volga."
+ },
+ "thietmar": {
+  "author": "Thietmar of Merseburg",
+  "title": "Chronicon",
+  "date": "1012-1018",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Reports the nine-yearly sacrifice at Lejre in Denmark."
+ },
+ "adam": {
+  "author": "Adam of Bremen",
+  "title": "Gesta Hammaburgensis ecclesiae pontificum",
+  "date": "c. 1075",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Describes the temple, grove and nine-yearly feast at Uppsala from informants; much discussed."
+ },
+ "skaldic": {
+  "author": "Court poets (Bragi, Þjóðólfr of Hvinir, Eyvindr, Úlfr Uggason and others)",
+  "title": "Skaldic poetry",
+  "date": "9th-11th century",
+  "lang": "Old Norse",
+  "kind": "chronicle",
+  "note": "Verse composed in the pagan period and preserved in later sagas: the oldest Norse voice."
+ },
+ "runes": {
+  "author": "Rune carvers",
+  "title": "Runic inscriptions",
+  "date": "2nd-12th century",
+  "lang": "Proto-Norse and Old Norse",
+  "kind": "chronicle",
+  "note": "Contemporary words on stone, metal and bone: dedications, charms and memorials."
+ },
+ "poeticedda": {
+  "author": "Anonymous",
+  "title": "Poetic Edda (Codex Regius)",
+  "date": "poems 9th-12th century; written c. 1270",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "The mythological and heroic poems: Völuspá, Hávamál, Grímnismál and others."
+ },
+ "proseedda": {
+  "author": "Snorri Sturluson",
+  "title": "Prose Edda",
+  "date": "c. 1220",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "A Christian Icelander's handbook of myth for poets, the fullest account of the Norse gods."
+ },
+ "heimskringla": {
+  "author": "Snorri Sturluson",
+  "title": "Heimskringla (with Ynglinga saga)",
+  "date": "c. 1230",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "Kings' sagas: sacrificial feasts, the conversion kings and the legendary Swedish dynasty."
+ },
+ "saxo": {
+  "author": "Saxo Grammaticus",
+  "title": "Gesta Danorum",
+  "date": "c. 1200",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Danish history that tells the myths as the deeds of ancient kings and sorcerers."
+ },
+ "landnama": {
+  "author": "Anonymous",
+  "title": "Landnámabók",
+  "date": "12th-13th century",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "The Book of Settlements: how Iceland's settlers hallowed land, mountains and temples."
+ },
+ "islendingabok": {
+  "author": "Ari Þorgilsson",
+  "title": "Íslendingabók",
+  "date": "c. 1125",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "The conversion of Iceland at the Althing, by a careful historian four generations later."
+ },
+ "sagas": {
+  "author": "Anonymous",
+  "title": "Sagas of Icelanders (Eyrbyggja, Eiríks saga rauða, Kjalnesinga, Víga-Glúms and others)",
+  "date": "13th-14th century",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "Narratives of the pagan age written by Christian descendants: temples, seeresses, land spirits."
+ },
+ "laws": {
+  "author": "Law speakers and church lawmakers",
+  "title": "Early Scandinavian laws (Gulathing, Grágás, Guta lag, Uppland law)",
+  "date": "11th-13th century",
+  "lang": "Old Norse and Old Swedish",
+  "kind": "chronicle",
+  "note": "Prohibitions that name what was still done: offerings at groves, mounds and stones, sitting out, seiðr."
+ },
+ "gutasaga": {
+  "author": "Anonymous",
+  "title": "Guta saga",
+  "date": "c. 1220-1275",
+  "lang": "Old Gutnish",
+  "kind": "later",
+  "note": "Gotland's own account of its origins, sacrifices and conversion."
+ },
+ "historianorw": {
+  "author": "Anonymous",
+  "title": "Historia Norwegiae",
+  "date": "c. 1160-1220",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Contains the earliest description of a Sámi noaidi's trance and drum."
+ },
+ "schefferus": {
+  "author": "Johannes Schefferus",
+  "title": "Lapponia",
+  "date": "1673",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Compiled from clergy reports in Swedish Lapland: gods, sieidi, drums and the bear feast."
+ },
+ "missionaries": {
+  "author": "Thomas von Westen, Jens Kildal, Isaac Olsen, Hans Skanke, Knud Leem and others",
+  "title": "Missionary accounts of Sámi religion",
+  "date": "c. 1715-1767",
+  "lang": "Danish and Latin",
+  "kind": "later",
+  "note": "Detailed reports gathered from Sámi during the mission, written by men working to end what they recorded."
+ },
+ "rheen": {
+  "author": "Samuel Rheen, Nicolaus Lundius, Olaus Graan and others",
+  "title": "Clergy reports from the Swedish lappmarks",
+  "date": "1670s",
+  "lang": "Swedish",
+  "kind": "later",
+  "note": "The local reports that Schefferus used; Lundius was himself Sámi."
+ },
+ "olsen": {
+  "author": "Anders Fjellner, Lars Levi Læstadius, J. Qvigstad, Johan Turi and others",
+  "title": "Sámi folklore and Sámi authors",
+  "date": "19th-early 20th century",
+  "lang": "Sámi, Swedish, Norwegian",
+  "kind": "folk",
+  "note": "Tales, joik texts and accounts from Sámi tradition; Turi's book of 1910 is the first by a Sámi author."
+ },
+ "agricola": {
+  "author": "Mikael Agricola",
+  "title": "Preface to the Psalter (Dauidin Psaltari)",
+  "date": "1551",
+  "lang": "Finnish",
+  "kind": "later",
+  "note": "The reformer's verse list of the gods of the Tavastians and the Karelians: the first written Finnish pantheon."
+ },
+ "novgorod": {
+  "author": "Anonymous",
+  "title": "Novgorod birch bark letter no. 292",
+  "date": "early 13th century",
+  "lang": "Karelian",
+  "kind": "chronicle",
+  "note": "A charm in Karelian, most often read as a thunder charm, the oldest known text in any Finnic language."
+ },
+ "bulls": {
+  "author": "Popes Alexander III and Gregory IX",
+  "title": "Papal letters on the Finns",
+  "date": "1171-1237",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Complaints that the Finns and Tavastians return to their old worship when armies leave."
+ },
+ "makarij": {
+  "author": "Archbishop Makarij of Novgorod",
+  "title": "Letter on the paganism of the Vots, Izhorians and Karelians",
+  "date": "1534",
+  "lang": "Old Russian",
+  "kind": "chronicle",
+  "note": "Lists groves, stones, wise men (arbui) and offerings still in use around the Gulf of Finland and Ladoga."
+ },
+ "ganander": {
+  "author": "Christfrid Ganander (with H. G. Porthan and C. E. Lencqvist)",
+  "title": "Mythologia Fennica and related studies",
+  "date": "1782-1789",
+  "lang": "Swedish and Latin",
+  "kind": "later",
+  "note": "The first dictionary of Finnish myth, built from charms and songs collected in the eighteenth century."
+ },
+ "skvr": {
+  "author": "Elias Lönnrot, D. E. D. Europaeus, A. A. Borenius and hundreds of collectors",
+  "title": "Suomen Kansan Vanhat Runot (the Ancient Poems of the Finnish People)",
+  "date": "collected 1820s-1930s",
+  "lang": "Finnish and Karelian",
+  "kind": "folk",
+  "note": "Some 85,000 runo songs, charms and laments as sung; the source behind the Kalevala."
+ },
+ "kalevala": {
+  "author": "Elias Lönnrot",
+  "title": "Kalevala",
+  "date": "1835; enlarged 1849",
+  "lang": "Finnish",
+  "kind": "later",
+  "note": "The national epic that Lönnrot composed from the songs he collected; his arrangement, the singers' lines."
+ },
+ "finfolk": {
+  "author": "Finnish Literature Society and other archives",
+  "title": "Finnish and Karelian folk belief, custom and legend",
+  "date": "19th-early 20th century",
+  "lang": "Finnish and Karelian",
+  "kind": "folk",
+  "note": "Records of household spirits, calendar feasts, healers, bear ritual and the cult of the dead."
+ },
+ "nordfolk": {
+  "author": "Folklore archives of Sweden, Norway, Denmark and Iceland",
+  "title": "Scandinavian folk belief and custom",
+  "date": "17th-early 20th century",
+  "lang": "Scandinavian languages",
+  "kind": "folk",
+  "note": "Farm spirits, hidden people, calendar customs and offerings recorded after the conversion."
+ },
+ "archaeology": {
+  "author": "Archaeology",
+  "title": "Excavated sites and finds",
+  "date": "excavated 17th-21st century",
+  "lang": "none",
+  "kind": "archaeology",
+  "note": "What the ground itself has kept: graves, offering places, halls and objects, as published by their excavators. The site and the years of digging are named with each entry."
+ },
+ "asc": {
+  "author": "Anonymous",
+  "title": "Anglo-Saxon Chronicle",
+  "date": "from c. 890",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "English annals that record the Danish armies, among them the oath on the holy ring in 876."
+ },
+ "beowulf": {
+  "author": "Anonymous",
+  "title": "Beowulf",
+  "date": "8th-10th century; manuscript c. 1000",
+  "lang": "Old English",
+  "kind": "later",
+  "note": "English epic set among the Danes and Geats of the sixth century: the hall at Lejre, ship funerals and pyres."
+ },
+ "faereyinga": {
+  "author": "Anonymous",
+  "title": "Færeyinga saga",
+  "date": "c. 1200-1220",
+  "lang": "Old Norse",
+  "kind": "later",
+  "note": "The saga of the Faroe Islanders, written in Iceland: the settlement, the chieftain Tróndur of Gøta and the conversion of 999."
+ },
+ "kvaedi": {
+  "author": "Jens Christian Svabo, H. C. Lyngbye, V. U. Hammershaimb and other collectors",
+  "title": "Faroese ballads and legends (kvæði and sagnir)",
+  "date": "collected 1780s-1890s",
+  "lang": "Faroese",
+  "kind": "folk",
+  "note": "Ballads sung to the chain dance and legends of the hidden people, the seal folk and the giants, written down from oral tradition."
+ },
+ "strabo": {
+  "author": "Strabo",
+  "title": "Geography",
+  "date": "c. 20 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "Greek geographer, drawing on Posidonius: the priestesses and the holy cauldron of the Cimbri."
+ },
+ "plutarch": {
+  "author": "Plutarch",
+  "title": "Life of Marius",
+  "date": "c. 100 CE",
+  "lang": "Greek",
+  "kind": "chronicle",
+  "note": "The wanderings of the Cimbri and their oath on a bronze bull."
+ },
+ "bede": {
+  "author": "Bede",
+  "title": "Ecclesiastical History of the English People",
+  "date": "731",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Names the Angles and Jutes and the lands they left."
+ },
+ "gottlund": {
+  "author": "Carl Axel Gottlund",
+  "title": "Diaries of journeys among the Forest Finns of Dalarna, Värmland and Solør",
+  "date": "1817-1821",
+  "lang": "Finnish and Swedish",
+  "kind": "folk",
+  "note": "Songs, charms and customs of the Finnish settlers in the Scandinavian forests."
+ },
+ "kolafolk": {
+  "author": "Arvid Genetz, Nikolai Kharuzin, Vladimir Charnolusky and others",
+  "title": "Tradition of the Kola Sámi",
+  "date": "1876-1938",
+  "lang": "Kildin and Ter Sámi, Russian",
+  "kind": "folk",
+  "note": "Tales, beliefs and customs written down from Kildin, Ter, Skolt and Akkala Sámi."
+ },
+ "eastfolk": {
+  "author": "Finnish, Estonian and Russian collectors",
+  "title": "Vepsian, Izhorian and Votic folk belief, song and custom",
+  "date": "1783-1960s",
+  "lang": "Vepsian, Izhorian, Votic",
+  "kind": "folk",
+  "note": "Songs, charms, laments and beliefs recorded among the Finnic peoples between the Gulf of Finland and Lake Onega."
+ },
+ "orosius": {
+  "author": "Paulus Orosius",
+  "title": "Historiae adversus paganos",
+  "date": "c. 417",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Book 5 describes how the Cimbri destroyed all their booty after the battle of Arausio."
+ },
+ "malmesbury": {
+  "author": "William of Malmesbury",
+  "title": "Gesta regum Anglorum",
+  "date": "c. 1125",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Tells of the child Sceaf who drifted ashore asleep in a boat with a sheaf at his head."
+ }
+}
