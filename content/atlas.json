@@ -1,1 +1,1 @@
-{"schema": "atlas/1", "title": "Atlas of Pagan Peoples", "packs": [{"id": "baltic", "path": "content/baltic"}, {"id": "slavic", "path": "../pagan-atlas-east/slavic", "ground": false}]}
+{"schema": "atlas/1", "title": "Atlas of Pagan Peoples", "packs": [{"id": "baltic", "path": "content/baltic"}, {"id": "slavic", "path": "../pagan-atlas-east/slavic", "ground": false}, {"id": "volga", "path": "../pagan-atlas-east/volga", "ground": false}]}
