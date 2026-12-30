@@ -1,0 +1,292 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "semigallians",
+  "order": 9,
+  "name": "Semigallians",
+  "native": "Zemgaļi ('people of the low land' or 'of the land's end')",
+  "forms": [
+   "Seimgalir (Swedish runestones, 11th century)",
+   "Semigalli (Henry of Livonia)",
+   "Semegallen (Rhymed Chronicle)"
+  ],
+  "family": "Baltic",
+  "branch": "East Baltic",
+  "span": "5th century to 1290",
+  "years": [
+   400,
+   1290
+  ],
+  "lands": "The fertile plain of the Lielupe south of the Gulf of Riga: central southern Latvia (Zemgale) and the adjoining edge of northern Lithuania.",
+  "centre": {
+   "lat": 56.45,
+   "lon": 23.6
+  },
+  "summary": "The Semigallians farmed the richest soil in the eastern Baltic and defended it longer than any other Latvian people. Under Viestards and later Nameisis they fought the Livonian Order for ninety years, more than once carrying the war to the gates of Riga, and when their last forts fell in 1290 many burned their homes and moved to Lithuania sooner than submit. The chroniclers who fought them record their lots and their gods' favour in battle; their own voice survives in the graves, where warriors lie with their weapons and women with their jewellery, heads laid in opposite directions.",
+  "witnesses": [
+   "Henry of Livonia (1220s) and the Livonian Rhymed Chronicle (1290s): the wars, with glimpses of rite.",
+   "Archaeology: hillforts at Tērvete, Mežotne and Dobele, and large flat cemeteries."
+  ],
+  "timeline": [
+   {
+    "when": "11th century",
+    "year": 1000,
+    "text": "Swedish runestones mention voyages to Semigallia."
+   },
+   {
+    "when": "1208",
+    "year": 1208,
+    "text": "Viestards of Tērvete allies with Riga against the Lithuanians; lots are cast before the campaign."
+   },
+   {
+    "when": "1219",
+    "year": 1219,
+    "text": "Mežotne accepts baptism and is retaken by Viestards."
+   },
+   {
+    "when": "1279-1281",
+    "year": 1279,
+    "text": "Nameisis leads the great rising and raids Riga."
+   },
+   {
+    "when": "1286-1290",
+    "year": 1286,
+    "text": "Tērvete, Dobele, Rakte and Sidrabene are burned and abandoned; thousands leave for Lithuania."
+   }
+  ],
+  "absences": {
+   "god": "No Semigallian god is named in the sources. Henry of Livonia speaks only of 'their gods', consulted by lot.",
+   "festival": "No Semigallian festival is described in the sources.",
+   "lore": "No account of the world picture of this people survives under their own name. The Cosmos and Lore of their neighbours and kin, named in the summary, shows the world they shared."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      22.7,
+      56.7
+     ],
+     [
+      23.6,
+      56.9
+     ],
+     [
+      24.4,
+      56.7
+     ],
+     [
+      24.5,
+      56.3
+     ],
+     [
+      23.8,
+      56.0
+     ],
+     [
+      22.8,
+      56.2
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "sg-tervete",
+   "cat": "site",
+   "name": "Tērvete and the Holy Hill",
+   "forms": [
+    "Terweten (Rhymed Chronicle)",
+    "Heiligenberg, Svētais kalns ('holy hill')"
+   ],
+   "line": "The chief stronghold of the Semigallians, with a neighbouring hill that kept the name 'holy' even after the crusaders fortified it.",
+   "text": "Tērvete hillfort, seat of Viestards and Nameisis, rises twenty metres above the Tērvete river. Excavations by Emīlija Brīvkalne in 1951-60 uncovered seven metres of deposits: log ramparts rebuilt after each burning, workshops of smiths and jewellers, granaries of charred grain. Across a ravine stands the Svētais kalns. In 1286 the Livonian Order built a castle on it to besiege Tērvete and called it Heiligenberg, \"holy hill\", translating the name it already bore. The Semigallians burned their own fort that year and withdrew. A hill already holy before the Order arrived, beside the main seat of the people, is the clearest trace of a Semigallian sacred place.",
+   "describes": "1st millennium BCE to 1286",
+   "recorded": "c. 1290s; excavated 1951-1960",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "attested",
+   "mood": "dusk",
+   "place": {
+    "name": "Tērvete hillfort, Latvia",
+    "lat": 56.481,
+    "lon": 23.386,
+    "exact": true
+   },
+   "scene": "Two wooded hills either side of a ravine at dusk. On one, a strong log fort with towers and smoking forges; on the other, an open summit with a ring of old oaks and a single fire. A procession with torches is crossing the ravine by a plank bridge. The sky is amber and violet over the plain.",
+   "elements": [
+    "site: the log fort and workshops (Brīvkalne excavations); the adjoining hill named 'holy' before 1286 (Rhymed Chronicle)",
+    "people: Semigallian dress and weapons (cemetery finds)",
+    "infill: the oaks, fire and procession on the Holy Hill"
+   ],
+   "sources": [
+    "rhymed",
+    "archaeology: Brīvkalne, Tērvete excavations 1951-1960"
+   ],
+   "scholarship": [
+    "Brīvkalne 1964",
+    "Urtāns 1993",
+    "Vasiliauskas 2009"
+   ],
+   "links": [
+    "sa-medvegalis"
+   ],
+   "image": {
+    "need": "A museum photograph of Semigallian jewellery or weapons (for example from the Latvian National History Museum) from Commons.",
+    "relation": "artifact"
+   },
+   "photo": {
+    "file": "2010 09 04 7Tervete37.JPG",
+    "shows": "Tērvete hillfort today.",
+    "licence": "CC BY-SA 3.0",
+    "credit": "Rimantas Lazdynas",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:2010_09_04_7Tervete37.JPG",
+    "verified": true
+   },
+   "years": [
+    -1000,
+    1286
+   ]
+  },
+  {
+   "id": "sg-mezotne",
+   "cat": "site",
+   "name": "Mežotne",
+   "forms": [
+    "Mesoten, Mesiothe (Henry of Livonia)"
+   ],
+   "line": "A port and hillfort on the Lielupe, centre of the eastern Semigallians.",
+   "text": "Mežotne hillfort and its outer town covered more than thirteen hectares on the bank of the Lielupe, with a harbour and a second fortified hill, Vīna kalns. In 1219 its elders asked Riga for protection against the Lithuanians and accepted baptism; Viestards retook it, and the crusaders stormed it in 1220. Excavations (1938-42 and 1948) found rampart timbers, workshops and imports from Gotland and Rus'. With its cemeteries Mežotne gives the fullest picture of Semigallian life at the moment the chroniclers arrive.",
+   "describes": "9th-13th century",
+   "recorded": "1220s; excavated 1938-1948",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "Mežotne hillfort, Bauska district, Latvia",
+    "lat": 56.438,
+    "lon": 24.05,
+    "exact": true
+   },
+   "scene": "A broad lowland river on a summer day. A palisaded fort stands on a bluff with a second hill beside it; below, a landing with broad-beamed boats unloading. Fields of ripening rye run to the horizon. Swallows, river mist thinning, sunlight on thatch.",
+   "elements": [
+    "site: two fortified hills, outer town and harbour (excavations; Henry)",
+    "people: Semigallian dress (cemetery finds)",
+    "infill: the boats and their cargo"
+   ],
+   "sources": [
+    "henry XXIII.3-8",
+    "archaeology: Mežotne excavations 1938-1948"
+   ],
+   "scholarship": [
+    "Ģinters 1939",
+    "Vasiliauskas 2009"
+   ],
+   "links": [
+    "sg-tervete"
+   ],
+   "image": {
+    "need": "A museum photograph of Semigallian finds from Mežotne from Commons.",
+    "relation": "artifact"
+   },
+   "photo": {
+    "need": "A photograph of the Mežotne hillfort on the Lielupe from Commons."
+   },
+   "years": [
+    800,
+    1300
+   ]
+  },
+  {
+   "id": "sg-lots",
+   "cat": "rite",
+   "name": "Lots before the campaign",
+   "line": "Before marching, the Semigallians cast lots to learn whether their gods favoured the venture.",
+   "text": "In 1208 Viestards came to Riga to propose a joint attack on the Lithuanians. Henry of Livonia records that before setting out the Semigallians cast lots and sought the favour of their gods, asking whether the report of the Lithuanians' approach was true and whether to go on; the lot directed the march. The same chronicle shows Curonians, Letts, Livonians and Estonians doing the same, and the Rhymed Chronicle shows a Samogitian sacrificer at work. For the Semigallians it is the one rite the texts describe, and it places them firmly in the common religious practice of the eastern Baltic.",
+   "describes": "1208",
+   "recorded": "c. 1224-1227",
+   "evidence": [
+    "chronicle"
+   ],
+   "confidence": "attested",
+   "mood": "golden",
+   "place": {
+    "name": "A war camp on the Lielupe plain, south of Jelgava, Latvia",
+    "lat": 56.5,
+    "lon": 23.75,
+    "exact": false
+   },
+   "scene": "An army halted on open plain under a morning sky: Semigallian horsemen and foot with spears, beside them a smaller troop of mailed crusaders under a banner. In the space between, a Semigallian elder throws marked sticks on a shield laid flat, and the leaders of both forces watch them fall.",
+   "elements": [
+    "site: lots cast before the joint campaign of 1208 (Henry XII)",
+    "people: Semigallian arms (cemetery finds)",
+    "infill: the use of a shield as the casting ground"
+   ],
+   "sources": [
+    "henry XII.2"
+   ],
+   "scholarship": [
+    "Brundage 1961",
+    "Tamm, Kaljundi & Jensen 2011"
+   ],
+   "links": [
+    "lg-lots",
+    "pr-victory-offering",
+    "sa-sacrificer"
+   ],
+   "years": [
+    1208,
+    1208
+   ]
+  },
+  {
+   "id": "sg-burials",
+   "cat": "rite",
+   "name": "The paired burials",
+   "line": "Men were laid with their heads to the east and women to the west, each in full dress with the things of their life.",
+   "text": "Semigallian cemeteries of the fifth to thirteenth centuries, such as Čunkāni-Dreņģeri, Mežotne and Pavirvytė, show a strict order. The dead were buried unburned, in rows, men and women with their heads in opposite directions. A man has his spears, a broad single-edged battle-knife across the hips, sometimes a sword and drinking horn; a woman has a neck-ring, pins joined by chains, bracelets, a sickle and an awl. The same opposed orientation is found among the Latgalians and Selonians. It expresses an idea about the sexes and the world's directions, sunrise and sunset, for which no text survives, and it held for eight hundred years.",
+   "describes": "5th-13th century",
+   "recorded": "excavations, 19th-20th century",
+   "evidence": [
+    "archaeology",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "The cemetery of Čunkāni-Dreņģeri, near Bauska, Latvia",
+    "lat": 56.4,
+    "lon": 24.25,
+    "exact": true
+   },
+   "scene": "A sandy rise above the plain at sunset. Two open graves lie side by side: a warrior being lowered with his head toward the darkening east, spears beside him; a woman in a bronze-chained shawl with her head toward the sunset. Kin stand between the two with a horn of beer. Long shadows, a red sun on the horizon.",
+   "elements": [
+    "site: opposed orientation of men and women; weapons and ornaments (cemetery excavations)",
+    "infill: the mourners and the timing at sunset"
+   ],
+   "sources": [
+    "archaeology: Semigallian cemeteries (Atgāzis; Vasiliauskas)"
+   ],
+   "scholarship": [
+    "Atgāzis 1994",
+    "Vasiliauskas 2009",
+    "Griciuvienė 2005"
+   ],
+   "links": [
+    "se-selpils"
+   ],
+   "years": [
+    400,
+    1300
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "selonians",
+  "order": 10,
+  "name": "Selonians",
+  "native": "Sēļi",
+  "forms": [
+   "Selones (Henry of Livonia)",
+   "castrum Selonum (Sēlpils)"
+  ],
+  "family": "Baltic",
+  "branch": "East Baltic",
+  "span": "c. 1st century CE to the 14th century",
+  "years": [
+   1,
+   1400
+  ],
+  "lands": "The hills on the left bank of the Daugava: south-eastern Latvia (Sēlija) and north-eastern Lithuania.",
+  "centre": {
+   "lat": 56.2,
+   "lon": 25.9
+  },
+  "summary": "The Selonians were a small hill people between the Latgalians and the Lithuanians, close allies of the latter; Henry of Livonia calls their chief fort \"the refuge of the Lithuanians\". They were baptised after its capture in 1208 and gradually merged with their neighbours on both sides. The written record of their religion is a single scene, but their barrow cemeteries and hillforts carry the same customs as their kin, and their land kept its own dialect, songs and sacred hills.",
+  "witnesses": [
+   "Henry of Livonia (1220s): the taking of Sēlpils.",
+   "Archaeology: barrow cemeteries and hillforts such as Sēlpils and Stupeļi."
+  ],
+  "timeline": [
+   {
+    "when": "1st-6th century",
+    "year": 1,
+    "text": "Collective barrows with stone rings are built across Selonia."
+   },
+   {
+    "when": "1208",
+    "year": 1208,
+    "text": "Crusaders, Livonians and Letts besiege Sēlpils; the Selonians accept baptism."
+   },
+   {
+    "when": "1218",
+    "year": 1218,
+    "text": "A bishopric of Selonia is briefly founded."
+   },
+   {
+    "when": "14th century",
+    "year": 1300,
+    "text": "The Selonians are last mentioned as a separate people."
+   }
+  ],
+  "absences": {
+   "god": "No Selonian god is named in the sources. Their descendants share the gods of the Latvian dainas and of Lithuanian tradition.",
+   "festival": "No Selonian festival is described in the sources.",
+   "lore": "No account of the world picture of this people survives under their own name. The Cosmos and Lore of their neighbours and kin, named in the summary, shows the world they shared."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      24.6,
+      56.5
+     ],
+     [
+      25.4,
+      56.6
+     ],
+     [
+      26.4,
+      56.3
+     ],
+     [
+      26.9,
+      55.8
+     ],
+     [
+      26.2,
+      55.6
+     ],
+     [
+      25.2,
+      55.9
+     ],
+     [
+      24.6,
+      56.2
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "se-selpils",
+   "cat": "site",
+   "name": "Sēlpils",
+   "forms": [
+    "castrum Selonum (Henry of Livonia)"
+   ],
+   "line": "The stronghold of the Selonians on a rock above the Daugava, where the people accepted baptism in 1208.",
+   "text": "Sēlpils stood on a dolomite cliff over the Daugava. Henry describes how in 1208 an army of crusaders, Livonians and Letts surrounded it; after a hard defence the elders asked for peace, promised to receive baptism and to send the Lithuanians away, and gave their sons as hostages, and the abbot of Dünamünde went up into the fort to begin instruction. Excavations in 1963-65 by Elvīra Šnore, before the Pļaviņas reservoir flooded the valley, found Selonian occupation from the tenth century beneath the later stone castle. The fort is now an island.",
+   "describes": "10th-13th century",
+   "recorded": "1220s; excavated 1963-1965",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "Sēlpils castle mound, on the Daugava (Pļaviņas reservoir), Latvia",
+    "lat": 56.583,
+    "lon": 25.65,
+    "exact": true
+   },
+   "scene": "A timber fort on a pale cliff above a wide river at dusk, before the flooding of the valley. Camp fires of a besieging army ring the landward side; a small party of elders descends from the gate under a green branch. The river carries the violet of the sky.",
+   "elements": [
+    "site: the fort on its cliff; the siege and the elders' embassy (Henry; Šnore excavations)",
+    "people: Selonian dress (barrow and cemetery finds)",
+    "infill: the green branch as a sign of truce"
+   ],
+   "sources": [
+    "henry XI.6",
+    "archaeology: Šnore & Zariņa, Sēlpils excavations 1963-1965"
+   ],
+   "scholarship": [
+    "Šnore & Zariņa 1980",
+    "Simniškytė 2013"
+   ],
+   "links": [
+    "lg-jersika",
+    "sg-burials"
+   ],
+   "image": {
+    "file": "SAPUNOV(1893) -71- p579.jpg",
+    "shows": "Sēlpils castle ruins in an 1893 publication by A. Sapunov.",
+    "relation": "depiction",
+    "licence": "Public domain",
+    "credit": "This file is from the Mechanical Curator collection, a set of over 1 million images scanned from out-of-copyright books and released to Flic",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:SAPUNOV(1893)_-71-_p579.jpg",
+    "verified": true
+   },
+   "photo": {
+    "need": "A photograph of the Sēlpils castle mound island in the Daugava from Commons."
+   },
+   "years": [
+    900,
+    1300
+   ]
+  },
+  {
+   "id": "se-barrows",
+   "cat": "rite",
+   "name": "The family barrows",
+   "line": "Generations of one kin laid together under a single mound ringed with stones.",
+   "text": "From the first to the sixth century the ancestors of the Selonians buried their dead in barrows up to fifteen metres across, each edged with a ring of large stones and used by one family for many generations: twenty or more burials may lie in a single mound, added one by one, men with axes and spears, women with neck-rings and enamelled brooches. The stone ring marks the boundary between the dead and the living. Later burials were made in flat graves, men and women with their heads in opposite directions, as among the Semigallians and Latgalians. The barrows show a religion centred on the kin group and its dead long before any chronicler came.",
+   "describes": "1st-6th century CE",
+   "recorded": "excavations, 19th-20th century",
+   "evidence": [
+    "archaeology",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "Barrow field in the Selonian hills near Viesīte, Latvia",
+    "lat": 56.35,
+    "lon": 25.55,
+    "exact": false
+   },
+   "scene": "A hilltop pasture in morning sun dotted with round grassy mounds, each ringed with grey boulders. At one, a family opens the turf to lay a newly dead elder beside the earlier graves; a child sets a small pot by the stone ring. Birches, larks, a blue line of forested hills.",
+   "elements": [
+    "site: stone-ringed collective barrows with successive burials (excavations in Selonia)",
+    "people: Roman-period dress ornaments from the barrows",
+    "infill: the mourners and the offering pot"
+   ],
+   "sources": [
+    "archaeology: barrow cemeteries of Selonia (Šnore; Simniškytė)"
+   ],
+   "scholarship": [
+    "Simniškytė 2013",
+    "Šnore 1993"
+   ],
+   "links": [
+    "yo-szwajcaria",
+    "sg-burials"
+   ],
+   "years": [
+    1,
+    600
+   ]
+  }
+ ]
+}

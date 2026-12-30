@@ -1,0 +1,89 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "vends",
+  "order": 7.5,
+  "name": "Vends",
+  "native": null,
+  "forms": [
+   "Wendi (Henry of Livonia)",
+   "Wenden (their town, now Cēsis)"
+  ],
+  "family": "Uncertain",
+  "branch": "their own speech is not recorded",
+  "span": "12th to the 14th century",
+  "years": [
+   1100,
+   1400
+  ],
+  "lands": "A single district round the fort on Riekstu hill at Cēsis in northern Latvia, where they settled after leaving Courland and the mouth of the Daugava.",
+  "centre": {
+   "lat": 57.31,
+   "lon": 25.27
+  },
+  "summary": "The Vends are a small people known from a few lines of Henry of Livonia. They had lived, he writes, on the river Venta in Courland and were driven out by the Curonians. They fled to the old hill where Riga was later built, were driven from there too, and came at last to the Letts, with whom they lived at the place that took their name, Wenden. They were humble and poor, and they welcomed the first priest gladly in 1206. Their fort stood on Riekstu hill, and beside it the Order raised its chief castle. What language they spoke is not known. Their flag, red with a white band, is described in a chronicle and is held to be the origin of the flag of Latvia. Nothing is recorded of gods of their own. What their neighbours the Letts held is on the page of the Latgalians.",
+  "witnesses": [
+   "Henry of Livonia, Chronicle (1220s), book 10.",
+   "The Livonian Rhymed Chronicle (c. 1290), on the banner of the men of Wenden.",
+   "Excavations on Riekstu hill, Cēsis."
+  ],
+  "timeline": [
+   {
+    "when": "before 1200",
+    "year": 1100,
+    "text": "The Vends leave the Venta and settle for a time on the hill of Riga."
+   },
+   {
+    "when": "1206",
+    "year": 1206,
+    "text": "The Vends at Cēsis accept baptism."
+   },
+   {
+    "when": "c. 1279",
+    "year": 1279,
+    "text": "The Rhymed Chronicle describes the red and white banner of Wenden."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit of the Vends. The powers honoured by the Letts among whom they lived are on the page of the Latgalians.",
+   "festival": "No feast is recorded from the Vends. The year kept by the Letts among whom they lived is on the page of the Latgalians.",
+   "site": "No holy place of the Vends is recorded. Those of the Letts among whom they lived are on the page of the Latgalians.",
+   "rite": "No rite of the Vends is recorded. The rites of the Letts among whom they lived are on the page of the Latgalians.",
+   "lore": "No account of how the Vends pictured the world has come down. What the Letts among whom they lived told is on the page of the Latgalians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      25.1,
+      57.36
+     ],
+     [
+      25.2,
+      57.43
+     ],
+     [
+      25.42,
+      57.4
+     ],
+     [
+      25.5,
+      57.3
+     ],
+     [
+      25.38,
+      57.2
+     ],
+     [
+      25.15,
+      57.22
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

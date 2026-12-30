@@ -1,0 +1,68 @@
+{
+ "collection": "radio aporee, through the Internet Archive",
+ "retrieved": "2026-12-26",
+ "changes": "A stretch of each recording was cut, low rumble filtered out, the level evened and the ends joined into a loop. No sound was generated.",
+ "sounds": {
+  "golden": {
+   "label": "Dawn chorus, Põlva county, Estonia",
+   "licence": "CC BY-NC-SA 3.0",
+   "recordings": [
+    {
+     "title": "Mägiotsa, Põlva County, Estonia - dawn at padojärv 1",
+     "author": "Patrick McGinley",
+     "licence": "CC BY-NC-SA 3.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+     "source": "https://archive.org/details/aporee_13381_15622",
+     "recorded": "2012-04-21"
+    }
+   ]
+  },
+  "dusk": {
+   "label": "Song thrush by a stream, Utena, Lithuania",
+   "recordings": [
+    {
+     "title": "Utena, Lithuania, evening soundscape",
+     "author": "alas23/sala",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://archive.org/details/aporee_63614_73224",
+     "recorded": "2024-03-29"
+    }
+   ]
+  },
+  "midnight": {
+   "label": "Fire at the old sacred site of Stabulankiai, with a tawny owl from Panemunė Castle, Lithuania",
+   "recordings": [
+    {
+     "title": "Lithuania, Stabulankiai, fireplace",
+     "author": "alas23/sala",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://archive.org/details/aporee_19997_23285",
+     "recorded": "2013-10-12"
+    },
+    {
+     "title": "Pilis, Lithuania, tawny owl",
+     "author": "alas23/sala",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://archive.org/details/aporee_54348_62170",
+     "recorded": "2021-09-07"
+    }
+   ]
+  },
+  "sky": {
+   "label": "Small waves at Panga, Saaremaa, Estonia",
+   "recordings": [
+    {
+     "title": "Pihla, Panga, Saaremaa, Estonia - waves on the rocks",
+     "author": "John Grzinich",
+     "licence": "Public domain",
+     "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "source": "https://archive.org/details/aporee_57878_66268",
+     "recorded": "2022-07-29"
+    }
+   ]
+  }
+ }
+}

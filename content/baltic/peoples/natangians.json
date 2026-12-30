@@ -1,0 +1,104 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "natangians",
+  "order": 2.4,
+  "name": "Natangians",
+  "native": "Notangi",
+  "forms": [
+   "Natangi (Peter of Dusburg)",
+   "Natangia (the land)"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic",
+  "span": "Antiquity to the 16th century",
+  "years": [
+   1,
+   1600
+  ],
+  "lands": "The land south of the Pregel river between the Vistula Lagoon and the Łyna, around Kreuzburg, Preußisch Eylau and Friedland.",
+  "centre": {
+   "lat": 54.45,
+   "lon": 20.7
+  },
+  "summary": "The Natangians were among the strongest of the Prussian peoples and the heart of the great rising. Their leader Herkus Monte, who had been taken to Magdeburg as a boy and schooled there, led them to victory at Pokarwis in 1261. Peter of Dusburg tells what followed: the Natangians wished to give thanks to their gods and cast lots among the captives, and the lot fell on a rich burgher of Magdeburg named Hirtzhals. Herkus Monte, who remembered his kindness in Magdeburg, freed him twice; when the lot fell on him a third time he gave himself up, and he was burned on his horse. It is the clearest account of a Prussian victory offering, and the custom itself is told on the page of the Old Prussians. The Natangians are also named in the treaty of Christburg of 1249 with its record of Curche, the funeral pyre and the seers of the dead. The gods and rites they shared with the other Prussians are on the page of the Old Prussians.",
+  "witnesses": [
+   "Peter of Dusburg, Chronicle of the Prussian Land (1326).",
+   "The treaty of Christburg (1249)."
+  ],
+  "timeline": [
+   {
+    "when": "1249",
+    "year": 1249,
+    "text": "The Natangians are party to the treaty of Christburg; later that year they defeat the Order at Krücken."
+   },
+   {
+    "when": "1261",
+    "year": 1261,
+    "text": "Herkus Monte wins at Pokarwis; a captive burgher of Magdeburg is given to the gods by lot."
+   },
+   {
+    "when": "1273",
+    "year": 1273,
+    "text": "Herkus Monte is caught and killed."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Natangians alone. The powers they honoured with their kin are on the page of the Old Prussians.",
+   "festival": "No feast is recorded from the Natangians under a name of its own. The year they kept with their kin is on the page of the Old Prussians.",
+   "site": "No holy place is recorded as belonging to the Natangians alone. The holy places of their kin are on the page of the Old Prussians.",
+   "rite": "No rite is recorded as belonging to the Natangians alone. The rites they shared are on the page of the Old Prussians.",
+   "lore": "No separate account of how the Natangians pictured the world has come down. What they shared with their kin is on the page of the Old Prussians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      20.1,
+      54.5
+     ],
+     [
+      20.1,
+      54.6
+     ],
+     [
+      20.36,
+      54.6
+     ],
+     [
+      20.5,
+      54.68
+     ],
+     [
+      21.21,
+      54.7
+     ],
+     [
+      21.2,
+      54.55
+     ],
+     [
+      21.3,
+      54.5
+     ],
+     [
+      21.3,
+      54.3
+     ],
+     [
+      20.75,
+      54.2
+     ],
+     [
+      20.2,
+      54.5
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

@@ -1,0 +1,338 @@
+{
+ "tacitus": {
+  "author": "Tacitus",
+  "title": "Germania",
+  "date": "98 CE",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Roman ethnography at second hand; ch. 45 describes the Aestii of the amber coast."
+ },
+ "cassiodorus": {
+  "author": "Cassiodorus",
+  "title": "Variae V.2 (letter of Theodoric to the Aesti)",
+  "date": "c. 523-526",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Diplomatic letter thanking the Aesti for a gift of amber."
+ },
+ "wulfstan": {
+  "author": "Wulfstan",
+  "title": "Voyage to Truso, in the Old English Orosius",
+  "date": "c. 890",
+  "lang": "Old English",
+  "kind": "chronicle",
+  "note": "A seafarer's report to King Alfred; the only eyewitness-style account of Aestian (Prussian) funerals."
+ },
+ "rimbert": {
+  "author": "Rimbert",
+  "title": "Vita Anskarii, ch. 30",
+  "date": "c. 875",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Reports Danish and Swedish attacks on the Curonians (Cori) at Seeburg and Apulia, c. 854."
+ },
+ "adam": {
+  "author": "Adam of Bremen",
+  "title": "Gesta Hammaburgensis ecclesiae pontificum, book IV",
+  "date": "c. 1075",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Second-hand geography of the Baltic from Danish informants; admiring of the Sambians and fascinated by the Curonian diviners."
+ },
+ "innocent1199": {
+  "author": "Pope Innocent III",
+  "title": "Crusade bull for Livonia (Sicut ecclesiasticae religionis)",
+  "date": "5 October 1199",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Papal description of Livonian worship, from missionary reports."
+ },
+ "henry": {
+  "author": "Henry of Livonia",
+  "title": "Chronicon Livoniae",
+  "date": "c. 1224-1227",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A missionary priest and interpreter who took part in the campaigns; the fullest eyewitness of Livonian, Lettish and Estonian paganism, written from the mission's side."
+ },
+ "rhymed": {
+  "author": "Anonymous (a member or servant of the Livonian Order)",
+  "title": "Livonian Rhymed Chronicle (Livlaendische Reimchronik)",
+  "date": "c. 1290-1297",
+  "lang": "Middle High German",
+  "kind": "chronicle",
+  "note": "A soldier's verse history, valuable for Samogitian, Semigallian and Curonian war customs."
+ },
+ "christburg": {
+  "author": "Papal legate James of Liege and the Teutonic Order",
+  "title": "Treaty of Christburg",
+  "date": "February 1249",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A peace treaty listing the pagan customs the Pomesanian, Warmian and Natangian Prussians had to give up. The most reliable document on Prussian religion."
+ },
+ "hypatian": {
+  "author": "Anonymous",
+  "title": "Galician-Volhynian Chronicle, in the Hypatian Codex",
+  "date": "entries for 1248-1258; compiled later in the 13th century",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "A neighbouring Orthodox court's record; names the gods of King Mindaugas."
+ },
+ "malalas": {
+  "author": "Anonymous Ruthenian scribe",
+  "title": "The tale of Sovijus, inserted into the Slavonic translation of the Chronicle of John Malalas",
+  "date": "1261-1262",
+  "lang": "Old East Slavic",
+  "kind": "chronicle",
+  "note": "The earliest recorded Baltic myth, written to explain Lithuanian cremation to Christian readers."
+ },
+ "dusburg": {
+  "author": "Peter of Dusburg",
+  "title": "Chronicon terrae Prussiae",
+  "date": "1326",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Priest-chronicler of the Teutonic Order, writing some forty years after the conquest. Book III ch. 5 is the classic description of Prussian religion; written from the Order's point of view."
+ },
+ "dubnic": {
+  "author": "Anonymous",
+  "title": "Chronicon Dubnicense",
+  "date": "after 1351; compiled 15th century",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Hungarian chronicle describing Kestutis's oath of 1351."
+ },
+ "wartberge": {
+  "author": "Hermann of Wartberge",
+  "title": "Chronicon Livoniae",
+  "date": "c. 1378",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Livonian Order chaplain; reports the funeral of Grand Duke Algirdas."
+ },
+ "wigand": {
+  "author": "Wigand of Marburg",
+  "title": "Chronica nova Prutenica",
+  "date": "c. 1394",
+  "lang": "Middle High German (surviving mostly in a Latin translation of 1464)",
+  "kind": "chronicle",
+  "note": "Herald of the Teutonic Order; reports the cremation of Kestutis."
+ },
+ "lannoy": {
+  "author": "Ghillebert de Lannoy",
+  "title": "Voyages et ambassades",
+  "date": "journey of 1413-1414",
+  "lang": "Middle French",
+  "kind": "chronicle",
+  "note": "A Burgundian knight's travel notes, including Curonian cremation."
+ },
+ "warmia1418": {
+  "author": "Bishop of Warmia",
+  "title": "Collatio episcopi Warmiensis (memorandum to Pope Martin V)",
+  "date": "1418",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Names the Prussian 'demons' Patollu and Natrimpe."
+ },
+ "jerome": {
+  "author": "Jerome of Prague, as reported by Aeneas Sylvius Piccolomini",
+  "title": "De Europa, ch. 26",
+  "date": "mission c. 1401-1404; written 1458",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "A missionary's recollections of Lithuania, written down decades later by the future Pope Pius II."
+ },
+ "dlugosz": {
+  "author": "Jan Dlugosz",
+  "title": "Annales seu cronicae incliti Regni Poloniae",
+  "date": "1455-1480",
+  "lang": "Latin",
+  "kind": "chronicle",
+  "note": "Polish court historian. Describes the baptisms of Lithuania (1387) and Samogitia (1413) from court tradition, dressing local gods in Roman names."
+ },
+ "elbing": {
+  "author": "Anonymous",
+  "title": "Elbing Vocabulary (German-Prussian word list)",
+  "date": "copy c. 1400",
+  "lang": "German and Old Prussian",
+  "kind": "chronicle",
+  "note": "A practical glossary; preserves Prussian words for thunder, devil and other terms."
+ },
+ "grunau": {
+  "author": "Simon Grunau",
+  "title": "Preussische Chronik",
+  "date": "c. 1517-1529",
+  "lang": "German",
+  "kind": "later",
+  "note": "Dominican friar and the great storyteller of Prussian antiquity: Widewuto, the oak of Rickoyott and the idol triad. Rich in tradition; scholars debate how much rests on older sources."
+ },
+ "sudovian": {
+  "author": "Anonymous (Lutheran clergy of Sambia?)",
+  "title": "Sudovian Book (Sudauerbuechlein)",
+  "date": "c. 1520-1530; printed from 1561",
+  "lang": "German",
+  "kind": "later",
+  "note": "Describes gods and rites of the Sudovians resettled in Sambia. Its relationship to Grunau and the Constitutiones Synodales is debated."
+ },
+ "constitutiones": {
+  "author": "Bishops George of Polentz and Paul Speratus",
+  "title": "Constitutiones Synodales Evangelicae",
+  "date": "1530",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Lutheran church order listing ten Prussian gods with Roman equivalents."
+ },
+ "maletius": {
+  "author": "Jan Malecki (Maletius)",
+  "title": "Libellus de sacrificiis et idolatria veterum Borussorum, Livonum, aliarumque vicinarum gentium",
+  "date": "1551",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Lutheran pastor at Lyck; a Latin reworking of the Sudovian Book tradition."
+ },
+ "olaus": {
+  "author": "Olaus Magnus",
+  "title": "Historia de gentibus septentrionalibus",
+  "date": "1555",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Swedish churchman in exile; second-hand on Lithuanian worship of fire, groves and serpents."
+ },
+ "bychowiec": {
+  "author": "Anonymous",
+  "title": "Bychowiec Chronicle (third redaction of the Lithuanian Chronicles)",
+  "date": "c. 1520s",
+  "lang": "Ruthenian",
+  "kind": "later",
+  "note": "Dynastic legend written 150 years after the conversion: Šventaragis, Lizdeika, Birutė."
+ },
+ "dauksa": {
+  "author": "Mikalojus Dauksa",
+  "title": "Katekizmas (Lithuanian catechism)",
+  "date": "1595",
+  "lang": "Lithuanian",
+  "kind": "later",
+  "note": "The first commandment gloss lists what Lithuanian peasants still venerated."
+ },
+ "lasicki": {
+  "author": "Jan Lasicki (Lasicius)",
+  "title": "De diis Samagitarum caeterorumque Sarmatarum et falsorum Christianorum",
+  "date": "written c. 1580; printed 1615",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "A Polish Protestant's list of some 76 Samogitian gods from the surveyor Jakub Laskowski. A treasury of household cults; scholars debate how many of the names were gods in their own right."
+ },
+ "stryjkowski": {
+  "author": "Maciej Stryjkowski",
+  "title": "Kronika polska, litewska, zmudzka i wszystkiej Rusi",
+  "date": "1582",
+  "lang": "Polish",
+  "kind": "later",
+  "note": "Lists Lithuanian and Prussian gods, partly from observation, partly from Grunau."
+ },
+ "russow": {
+  "author": "Balthasar Russow",
+  "title": "Chronica der Provintz Lyfflandt",
+  "date": "1578, enlarged 1584",
+  "lang": "Low German",
+  "kind": "later",
+  "note": "Lutheran pastor of Tallinn; scolds Estonian peasants for their festival customs."
+ },
+ "lubenau": {
+  "author": "Reinhold Lubenau",
+  "title": "Travel journal",
+  "date": "journey of 1585",
+  "lang": "German",
+  "kind": "later",
+  "note": "A Koenigsberg apothecary who visited the Curonian Kings and described their sacred grove."
+ },
+ "jesuit1606": {
+  "author": "Joannes Stribingius SJ",
+  "title": "Jesuit mission report on the Rezekne and Ludza districts",
+  "date": "1606",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "A missionary's interview-based record of gods, tree offerings and soul-feasts in eastern Latvia."
+ },
+ "fabricius": {
+  "author": "Dionysius Fabricius",
+  "title": "Livonicae historiae compendiosa series",
+  "date": "c. 1610",
+  "lang": "Latin",
+  "kind": "later",
+  "note": "Catholic provost of Viljandi; describes the rain sacrifice to Perkons."
+ },
+ "einhorn": {
+  "author": "Paul Einhorn",
+  "title": "Wiederlegunge der Abgoetterey (1627); Reformatio gentis Letticae (1636); Historia Lettica (1649)",
+  "date": "1627-1649",
+  "lang": "German",
+  "kind": "later",
+  "note": "Lutheran superintendent of Courland; the fullest early account of Latvian 'Mothers', festivals and soul-feasts."
+ },
+ "gutslaff": {
+  "author": "Johann Gutslaff",
+  "title": "Kurtzer Bericht und Unterricht von der Falsch-heilig genandten Baeche in Lieffland Woehhanda",
+  "date": "1644",
+  "lang": "German",
+  "kind": "later",
+  "note": "Pastor of Urvaste; written after peasants destroyed a mill on the sacred Võhandu. Records a thunder prayer."
+ },
+ "boecler": {
+  "author": "Johann Wolfgang Boecler (after Johann Forselius)",
+  "title": "Der Einfaeltigen Ehsten Aberglaeubische Gebraeuche, Weisen und Gewohnheiten",
+  "date": "1685",
+  "lang": "German",
+  "kind": "later",
+  "note": "A catalogue of Estonian peasant customs compiled by clergy."
+ },
+ "praetorius": {
+  "author": "Matthaeus Praetorius",
+  "title": "Deliciae Prussicae, oder Preussische Schaubuehne",
+  "date": "c. 1670-1700 (manuscript)",
+  "lang": "German",
+  "kind": "later",
+  "note": "Pastor in Prussian Lithuania; detailed, sympathetic observation of household rites to Zemyna and the fire."
+ },
+ "dainas": {
+  "author": "Krisjanis Barons (ed.)",
+  "title": "Latvju dainas",
+  "date": "collected 19th century; published 1894-1915",
+  "lang": "Latvian",
+  "kind": "folk",
+  "note": "Some 218,000 folk-song texts; the core evidence for Latvian mythology, recorded long after conversion."
+ },
+ "ltfolk": {
+  "author": "Various collectors (Basanavicius, Juska and the Lithuanian Folklore Archive)",
+  "title": "Lithuanian songs, tales, beliefs and calendar customs",
+  "date": "19th-early 20th century",
+  "lang": "Lithuanian",
+  "kind": "folk",
+  "note": "Recorded 450 years or more after the conversion."
+ },
+ "estfolk": {
+  "author": "Jakob Hurt, M. J. Eisen and the Estonian Folklore Archives",
+  "title": "Estonian folk belief and custom collections",
+  "date": "19th-early 20th century",
+  "lang": "Estonian",
+  "kind": "folk",
+  "note": "Very large archive; also preserves Seto material."
+ },
+ "livfolk": {
+  "author": "Oskar Loorits",
+  "title": "Liivi rahva usund (The folk belief of the Livonians)",
+  "date": "1926-1928",
+  "lang": "Estonian",
+  "kind": "folk",
+  "note": "Recorded among the last Livonian-speaking coastal villages."
+ },
+ "archaeology": {
+  "author": "Excavation reports",
+  "title": "Archaeological record",
+  "date": "various",
+  "lang": "-",
+  "kind": "archaeology",
+  "note": "Cited per site in each entry."
+ }
+}

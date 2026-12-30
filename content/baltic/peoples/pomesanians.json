@@ -1,0 +1,147 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "pomesanians",
+  "order": 2.1,
+  "name": "Pomesanians",
+  "native": "Pameddi",
+  "forms": [
+   "Pomesani (Peter of Dusburg)",
+   "Pomesania (the land)",
+   "Pameddi ('the land under the forest')"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic",
+  "span": "Antiquity to the 16th century",
+  "years": [
+   1,
+   1600
+  ],
+  "lands": "The westernmost Prussian land, between the Vistula and Nogat rivers in the west and the Elbląg upland in the east, around Kwidzyn, Dzierzgoń and Prabuty.",
+  "centre": {
+   "lat": 53.8,
+   "lon": 19.25
+  },
+  "summary": "The Pomesanians were the first Prussians the Teutonic Order met when it crossed the Vistula in 1231, and their land is where the fullest legal record of Prussian religion was drawn up. In the treaty of Christburg of 1249 the Pomesanians, Warmians and Natangians promised to give up the image of Curche, made each year at the gathering of the harvest, to stop burning their dead with horses, weapons and fine clothes, and to dismiss the tulissones and ligaschones, the men who praised the dead at the funeral and saw them ride across the sky. The oldest word list of Prussian, the Elbing Vocabulary, is in their dialect. Stone figures with drinking horns stand in their country. The gods and rites they shared with the other Prussians are on the page of the Old Prussians.",
+  "witnesses": [
+   "The treaty of Christburg (1249).",
+   "Peter of Dusburg, Chronicle of the Prussian Land (1326).",
+   "The Elbing Vocabulary (c. 1400, from an older original)."
+  ],
+  "timeline": [
+   {
+    "when": "1231",
+    "year": 1231,
+    "text": "The Teutonic Order crosses the Vistula and builds Thorn; Pomesania is attacked first."
+   },
+   {
+    "when": "1234",
+    "year": 1234,
+    "text": "The Pomesanians are beaten on the river Dzierzgoń."
+   },
+   {
+    "when": "1249",
+    "year": 1249,
+    "text": "The treaty of Christburg records their gods, funerals and priests."
+   },
+   {
+    "when": "1260-1274",
+    "year": 1260,
+    "text": "Unlike their neighbours, most Pomesanians stay out of the great rising."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Pomesanians alone. The powers they honoured with their kin are on the page of the Old Prussians.",
+   "festival": "No feast is recorded from the Pomesanians under a name of its own. The year they kept with their kin is on the page of the Old Prussians.",
+   "site": "No holy place is recorded as belonging to the Pomesanians alone. The holy places of their kin are on the page of the Old Prussians.",
+   "rite": "No rite is recorded as belonging to the Pomesanians alone. The rites they shared are on the page of the Old Prussians.",
+   "lore": "No separate account of how the Pomesanians pictured the world has come down. What they shared with their kin is on the page of the Old Prussians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      18.75,
+      53.45
+     ],
+     [
+      18.9,
+      54.1
+     ],
+     [
+      18.9,
+      54.3
+     ],
+     [
+      19.1,
+      54.35
+     ],
+     [
+      19.15,
+      54.3
+     ],
+     [
+      19.3,
+      54.3
+     ],
+     [
+      19.3,
+      54.15
+     ],
+     [
+      19.7,
+      53.9
+     ],
+     [
+      19.73,
+      53.8
+     ],
+     [
+      19.9,
+      53.8
+     ],
+     [
+      19.94,
+      53.7
+     ],
+     [
+      20.1,
+      53.7
+     ],
+     [
+      20.1,
+      53.55
+     ],
+     [
+      20.3,
+      53.5
+     ],
+     [
+      20.3,
+      53.38
+     ],
+     [
+      20.35,
+      53.34
+     ],
+     [
+      19.8,
+      53.3
+     ],
+     [
+      19.49,
+      53.4
+     ],
+     [
+      19.3,
+      53.35
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

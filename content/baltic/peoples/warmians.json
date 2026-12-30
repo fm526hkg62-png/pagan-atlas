@@ -1,0 +1,112 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "warmians",
+  "order": 2.3,
+  "name": "Warmians",
+  "native": "Wārmi",
+  "forms": [
+   "Warmienses (Peter of Dusburg)",
+   "Warmia, Ermland (the land)"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic",
+  "span": "Antiquity to the 16th century",
+  "years": [
+   1,
+   1600
+  ],
+  "lands": "The shore of the Vistula Lagoon and the valleys of the Pasłęka and Łyna rivers, around Braniewo, Orneta and Lidzbark.",
+  "centre": {
+   "lat": 54.2,
+   "lon": 20.3
+  },
+  "summary": "The Warmians held the coast of the lagoon between the Pogesanians and the Natangians. They are named with the Pomesanians and Natangians in the treaty of Christburg of 1249, which sets out the worship all three peoples then promised to leave: the harvest image of Curche, the burning of the dead with their goods, and the seers who sang the dead on their way. The Order's first fort in their land was Balga on the lagoon, taken in 1239. In the rising of 1260 the Warmians chose Glappe as their leader and pressed the bishop's towns so hard that Braunsberg was burned and left by its own people. Their land later became the prince-bishopric of Warmia, where Prussian was spoken in the villages into the sixteenth century and where field names keep the memory of holy woods and stones. The gods and rites they shared with the other Prussians are on the page of the Old Prussians.",
+  "witnesses": [
+   "The treaty of Christburg (1249).",
+   "Peter of Dusburg, Chronicle of the Prussian Land (1326)."
+  ],
+  "timeline": [
+   {
+    "when": "1239",
+    "year": 1239,
+    "text": "The Order takes Balga on the lagoon, its first fort in Warmia."
+   },
+   {
+    "when": "1249",
+    "year": 1249,
+    "text": "The Warmians are party to the treaty of Christburg."
+   },
+   {
+    "when": "1260-1273",
+    "year": 1260,
+    "text": "The Warmians rise under Glappe."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Warmians alone. The powers they honoured with their kin are on the page of the Old Prussians.",
+   "festival": "No feast is recorded from the Warmians under a name of its own. The year they kept with their kin is on the page of the Old Prussians.",
+   "site": "No holy place is recorded as belonging to the Warmians alone. The holy places of their kin are on the page of the Old Prussians.",
+   "rite": "No rite is recorded as belonging to the Warmians alone. The rites they shared are on the page of the Old Prussians.",
+   "lore": "No separate account of how the Warmians pictured the world has come down. What they shared with their kin is on the page of the Old Prussians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      19.69,
+      54.5
+     ],
+     [
+      19.85,
+      54.5
+     ],
+     [
+      19.9,
+      54.6
+     ],
+     [
+      20.1,
+      54.6
+     ],
+     [
+      20.13,
+      54.5
+     ],
+     [
+      20.75,
+      54.2
+     ],
+     [
+      20.63,
+      53.99
+     ],
+     [
+      20.7,
+      53.9
+     ],
+     [
+      20.3,
+      53.9
+     ],
+     [
+      20.3,
+      54.0
+     ],
+     [
+      20.01,
+      54.29
+     ],
+     [
+      19.7,
+      54.4
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

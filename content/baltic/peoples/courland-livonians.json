@@ -1,0 +1,174 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "courland-livonians",
+  "order": 11.4,
+  "name": "Courland Livonians",
+  "native": "Rāndalizt",
+  "forms": [
+   "Rāndalizt ('the coast dwellers')",
+   "Kurāmō līvlizt",
+   "The twelve villages of the Livonian coast"
+  ],
+  "family": "Finnic",
+  "branch": "Finnic",
+  "span": "10th to the 20th century",
+  "years": [
+   900,
+   1950
+  ],
+  "lands": "The north tip of Courland on both sides of Cape Kolka, a narrow strip of fishing villages between the sea and the forest.",
+  "centre": {
+   "lat": 57.65,
+   "lon": 22.3
+  },
+  "summary": "The Livonians of the Courland coast are the fishing people of twelve villages round Cape Kolka, and the only Livonians whose language and tradition lived into the twentieth century. Almost everything known of Livonian belief from Livonian mouths was written down here. The sea has a mother, Mier-ämā, in today's Livonian spelling Mierjemā, and blue sea cows that graze the shore by night. The forest, the wind, the fire and the soil each have a mother or a father who is greeted and given a share. In spring the people woke the birds with songs on the dunes to bring the summer. The Finnish scholars E. N. Setälä and Lauri Kettunen, and the Estonian Oskar Loorits, who wrote five volumes on Livonian folk belief, recorded it between 1888 and the 1930s. The gods and rites they shared with their kin are on the page of the Livonians.",
+  "witnesses": [
+   "Oskar Loorits, Liivi rahva usund (1926-1928) and his collections.",
+   "E. N. Setälä (1888, 1912) and Lauri Kettunen (1920s-1930s), language and folklore."
+  ],
+  "timeline": [
+   {
+    "when": "1387",
+    "year": 1387,
+    "text": "Livonian villages of the Courland coast are named in a land record."
+   },
+   {
+    "when": "1888",
+    "year": 1888,
+    "text": "Setälä begins recording Livonian speech and belief."
+   },
+   {
+    "when": "1926-1928",
+    "year": 1926,
+    "text": "Loorits publishes the folk belief of the Livonians."
+   }
+  ],
+  "absences": {
+   "site": "No holy place is recorded as belonging to the Courland Livonians alone. The holy places of their kin are on the page of the Livonians.",
+   "rite": "No rite is recorded as belonging to the Courland Livonians alone. The rites they shared are on the page of the Livonians.",
+   "lore": "No separate account of how the Courland Livonians pictured the world has come down. What they shared with their kin is on the page of the Livonians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      21.6,
+      57.45
+     ],
+     [
+      21.73,
+      57.57
+     ],
+     [
+      22.59,
+      57.76
+     ],
+     [
+      22.61,
+      57.64
+     ],
+     [
+      22.96,
+      57.43
+     ],
+     [
+      22.36,
+      57.53
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "li-mier-ama",
+   "cat": "god",
+   "name": "Mier-ämā, the Sea Mother",
+   "forms": [
+    "Mier-ämā (Livonian, 'Sea Mother')"
+   ],
+   "line": "The Sea Mother, who owns the fish and the lives of fishermen, with her blue cows and her daughters in the surf.",
+   "text": "For the coastal Livonians the sea was a household. Mier-ämā, the Sea Mother, lives beneath it with her daughters and her herd of blue sea-cows, which sometimes come ashore in the mist. Fishermen greeted her on launching, poured the first drink of a new season into the water for her, and gave back the first fish. She gives the catch and takes the drowned. Beside her stand the Earth Mother, to whom the first bread and beer were offered at ploughing and harvest, the Forest Father who owns the game, and the Wind Mother. Loorits recorded these beliefs in the 1920s from people who still lived by them. The Latvian Mothers, so prominent in the dainas, are their near relations, the fruit of two peoples living side by side for two thousand years.",
+   "describes": "tradition recorded 19th-20th century",
+   "recorded": "1920s",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "livfolk"
+   ],
+   "scholarship": [
+    "Loorits 1926-28",
+    "Loorits 1949-57",
+    "Blumberga 2011"
+   ],
+   "links": [
+    "li-mo-ama",
+    "li-motsa-iza",
+    "li-tul-ama",
+    "li-viez-iza",
+    "lv-juras-mate",
+    "es-veteema"
+   ],
+   "image": {
+    "need": "No depiction. Use an early 20th-century photograph of Livonian fishermen or boats on the Courland coast (for example from the Vilho Setälä expedition of 1912) from Commons.",
+    "relation": "artifact"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "li-bird-waking",
+   "cat": "festival",
+   "name": "The waking of the birds",
+   "forms": [
+    "Lindude äratamine (Estonian scholarly term)",
+    "tšitšorlinkizt, 'the little birds' (Livonian song)"
+   ],
+   "line": "At dawn on a spring morning the young people went out to the dunes and sang the birds awake to bring the summer.",
+   "text": "On the Livonian coast the year turned when the birds were woken. Before sunrise on Easter morning, in older memory simply in early spring, the young people of the village went to the dunes or the forest edge and sang the waking song, calling \"little birds, wake, wake!\", so that the migrant birds would return, the sea open and the fishing begin. Each singer then tried to be first to greet the others at home with a birch twig. The rite and its song, recorded by Loorits and others in the 1920s and 1930s, have a Christian date and a purpose that owes nothing to the church calendar: the renewal of the world by song.",
+   "when": "Dawn in early spring (Easter morning in the recorded form)",
+   "describes": "tradition recorded 19th-20th century",
+   "recorded": "1920s-1930s",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "attested",
+   "mood": "golden",
+   "place": {
+    "name": "The dunes at Mazirbe (Irē), Livonian Coast, Latvia",
+    "lat": 57.685,
+    "lon": 22.317,
+    "exact": true
+   },
+   "scene": "White dunes and wind-bent pines above a grey-gold sea at sunrise. A line of girls and boys in wool shawls and striped skirts stands on the dune crest, singing toward the water; the first flocks of birds come in low over the waves. Sea mist, long shadows on the sand, boats upturned on the beach.",
+   "elements": [
+    "people: the dawn singing on the dunes to wake the birds (Loorits; recordings of the 1920s-30s)",
+    "people: Livonian coast dress of the 19th century",
+    "infill: the arriving flocks"
+   ],
+   "sources": [
+    "livfolk"
+   ],
+   "scholarship": [
+    "Loorits 1926-28",
+    "Šuvcāne 2003"
+   ],
+   "links": [
+    "li-mier-ama"
+   ],
+   "years": [
+    1800,
+    1950
+   ]
+  }
+ ]
+}

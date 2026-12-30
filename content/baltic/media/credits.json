@@ -1,0 +1,4341 @@
+{
+ "note": "Every picture comes from Wikimedia Commons. Licences are those stated on each file page on the retrieval date.",
+ "files": [
+  {
+   "file": "ae-amber-photo.webp",
+   "used_by": [
+    "ae-amber"
+   ],
+   "commons_file": "SvetlogorskRauschen 05-2017 img10 beach.jpg",
+   "author": "A.Savin",
+   "licence": "FAL",
+   "licence_url": "http://artlibre.org/licence/lal/en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:SvetlogorskRauschen_05-2017_img10_beach.jpg",
+   "date": "2017-05-12",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ae-amber.webp",
+   "used_by": [
+    "lt-saule"
+   ],
+   "commons_file": "Amber disk, Neolithic period, 3096-2885 BC, Lithuania.jpg",
+   "author": "Ke an",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Amber_disk,_Neolithic_period,_3096-2885_BC,_Lithuania.jpg",
+   "date": "2023-09-05",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "ae-mother.webp",
+   "used_by": [
+    "ae-mother"
+   ],
+   "commons_file": "Blaeu 1645 - Germaniae veteris typus.jpg",
+   "author": "Willem Blaeu",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Blaeu_1645_-_Germaniae_veteris_typus.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "cu-apuole-2016.webp",
+   "used_by": [
+    "cu-apuole"
+   ],
+   "commons_file": "Apuolės piliakalnis 2016.JPG",
+   "author": "Julius Kanarskas",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apuol%C4%97s_piliakalnis_2016.JPG",
+   "date": "2016-09-14",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "cu-apuole-foot.webp",
+   "used_by": [
+    "cu-apuole"
+   ],
+   "commons_file": "Apuolėspiliakalnis6.JPG",
+   "author": "Rimantas Lazdynas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apuol%C4%97spiliakalnis6.JPG",
+   "date": "2009-08-22",
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "cu-elka-photo.webp",
+   "used_by": [
+    "cu-elka"
+   ],
+   "commons_file": "Stavenhagen Kurschkönige.jpg",
+   "author": "Wilhelm Siegfried Stavenhagen",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stavenhagen_Kurschk%C3%B6nige.jpg",
+   "date": "2015-03-16",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "cu-grobina-hill.webp",
+   "used_by": [
+    "cu-grobina"
+   ],
+   "commons_file": "Grobiņas pilskalns. Skabārža kalns 01.jpg",
+   "author": "Evita wiki",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Grobi%C5%86as_pilskalns._Skab%C4%81r%C5%BEa_kalns_01.jpg",
+   "date": "2016-09-30 14:30:02",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-aiatar.webp",
+   "used_by": [
+    "es-aiatar"
+   ],
+   "commons_file": "181 Põlismets.jpg",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:181_P%C3%B5lismets.jpg",
+   "date": "before 1937",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-companions.webp",
+   "used_by": [
+    "es-companions"
+   ],
+   "commons_file": "Viru vanne. Visand, Kristjan Raud, EKM j 34577 KR 53.jpg",
+   "author": "Kristjan Raud",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Viru_vanne._Visand,_Kristjan_Raud,_EKM_j_34577_KR_53.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP, cropped to the artwork or object"
+  },
+  {
+   "file": "es-creation.webp",
+   "used_by": [
+    "es-creation"
+   ],
+   "commons_file": "Ruhland, Grenzstr. 3, Amsel-Nest mit Eiern in Wald-Geißblatt auf Birnbaum, Frühling, 02.jpg",
+   "author": "Wilhelm Zimmerling PAR",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstr._3,_Amsel-Nest_mit_Eiern_in_Wald-Gei%C3%9Fblatt_auf_Birnbaum,_Fr%C3%BChling,_02.jpg",
+   "date": "2019-05-07 18:48:00",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-ebavere-hill.webp",
+   "used_by": [
+    "es-ebavere"
+   ],
+   "commons_file": "Ebavere terviserajad, Väike-Maarja vald (detsember 2018).jpg",
+   "author": "Leaanyka Leisson",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ebavere_terviserajad,_V%C3%A4ike-Maarja_vald_(detsember_2018).jpg",
+   "date": "2018-12-25 12:13:09",
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "es-ehaema.webp",
+   "used_by": [
+    "es-ehaema"
+   ],
+   "commons_file": "Päikeseloojang Mädara jõe kohal.jpg",
+   "author": "Karl Adami",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%A4ikeseloojang_M%C3%A4dara_j%C3%B5e_kohal.jpg",
+   "date": "2017-07-13 22:41:08",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-eksitaja.webp",
+   "used_by": [
+    "es-eksitaja"
+   ],
+   "commons_file": "Harku mets 02.JPG",
+   "author": "Flying Saucer",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Harku_mets_02.JPG",
+   "date": "2014-06-24",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-great-oak.webp",
+   "used_by": [
+    "es-great-oak"
+   ],
+   "commons_file": "Püha tamm Võlla mõisa põllul kesk viljahakke.jpg",
+   "author": "Johannes Pääsuke",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%BCha_tamm_V%C3%B5lla_m%C3%B5isa_p%C3%B5llul_kesk_viljahakke.jpg",
+   "date": "1913",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-hall.webp",
+   "used_by": [
+    "es-hall"
+   ],
+   "commons_file": "Udulinik.jpg",
+   "author": "AndresTamm",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Udulinik.jpg",
+   "date": "2013-10-10",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP, cropped to the artwork or object"
+  },
+  {
+   "file": "es-harjapolvlane.webp",
+   "used_by": [
+    "es-harjapolvlane"
+   ],
+   "commons_file": "Cows on meadow.JPG",
+   "author": "KalervoK",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cows_on_meadow.JPG",
+   "date": "2012-09-08",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-hiis-photo.webp",
+   "used_by": [
+    "es-hiis"
+   ],
+   "commons_file": "Maardu hiis3.JPG",
+   "author": "Ilme Parik",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maardu_hiis3.JPG",
+   "date": "2009-08-23 12:31:54",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-hiis.webp",
+   "used_by": [
+    "es-hiis"
+   ],
+   "commons_file": "Paelad Vana-Vigala hiie tammil.JPG",
+   "author": "LucSaffre",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paelad_Vana-Vigala_hiie_tammil.JPG",
+   "date": "2015-08-04",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-hingeliblikas.webp",
+   "used_by": [
+    "es-hingeliblikas"
+   ],
+   "commons_file": "08 Saturnia Pavonia femelle 1991.jpg",
+   "author": "jean-pierre Hamon",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:08_Saturnia_Pavonia_femelle_1991.jpg",
+   "date": "1991",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-ilmatutar.webp",
+   "used_by": [
+    "es-ilmatutar"
+   ],
+   "commons_file": "Cirrocumulus at Tartu.JPG",
+   "author": "Jüri Kamenik",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cirrocumulus_at_Tartu.JPG",
+   "date": "2010-05-31",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-jaanipaev-swing.webp",
+   "used_by": [
+    "es-jaanipaev"
+   ],
+   "commons_file": "Külakiik Sadrametsas 1910, VKF254 2F-n 1.jpg",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%BClakiik_Sadrametsas_1910,_VKF254_2F-n_1.jpg",
+   "date": "1910",
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "es-jarvevana.webp",
+   "used_by": [
+    "es-jarvevana"
+   ],
+   "commons_file": "Kolmandikureegel.jpg",
+   "author": "tuuli38",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kolmandikureegel.jpg",
+   "date": "2009-08-01 04:57:42",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-jumal.webp",
+   "used_by": [
+    "es-jumal"
+   ],
+   "commons_file": "Zvaigžņu ceļi, dažas Perseīdas, lidmašīnu un satelītu ceļi (37516559291).jpg",
+   "author": "Juris Seņņikovs",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zvaig%C5%BE%C5%86u_ce%C4%BCi,_da%C5%BEas_Perse%C4%ABdas,_lidma%C5%A1%C4%ABnu_un_satel%C4%ABtu_ce%C4%BCi_(37516559291).jpg",
+   "date": "2016-08-13 00:38",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-juta.webp",
+   "used_by": [
+    "es-juta"
+   ],
+   "commons_file": "Endla-Naturschutzgebiet (6).JPG",
+   "author": "Anatra1987",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Endla-Naturschutzgebiet_(6).JPG",
+   "date": "2006-06-12",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kaali-air.webp",
+   "used_by": [
+    "es-kaali"
+   ],
+   "commons_file": "Kaali kraater1.jpg",
+   "author": "Monika Michelson-Mõik",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kaali_kraater1.jpg",
+   "date": null,
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "es-kaali-photo.webp",
+   "used_by": [
+    "es-kaali"
+   ],
+   "commons_file": "Kaali main crater on 2005-08-10.3.jpg",
+   "author": "Pt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kaali_main_crater_on_2005-08-10.3.jpg",
+   "date": "August 2005 ; 10 August 2005 (according to Exif data)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kaali-trees.webp",
+   "used_by": [
+    "es-kaali"
+   ],
+   "commons_file": "Kaali crater - panoramio.jpg",
+   "author": "Laima Gūtmane",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kaali_crater_-_panoramio.jpg",
+   "date": null,
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kalevipoeg.webp",
+   "used_by": [
+    "es-kalevipoeg"
+   ],
+   "commons_file": "Linnus \"Kalevipoja säng\".JPG",
+   "author": "Heinnurm",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Linnus_%22Kalevipoja_s%C3%A4ng%22.JPG",
+   "date": "2013-09-15 11:14:19",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kalm.webp",
+   "used_by": [
+    "es-kalm"
+   ],
+   "commons_file": "Rahumäe, kääbas ( nr 11555).JPG",
+   "author": "Toivo Laan",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rahum%C3%A4e,_k%C3%A4%C3%A4bas_(_nr_11555).JPG",
+   "date": "2012-05-21 18:36:14",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-katk.webp",
+   "used_by": [
+    "es-katk"
+   ],
+   "commons_file": "3312 Pühalepa, rist Juhhan Kassevälja haual, 1838.jpg",
+   "author": "maigi",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:3312_P%C3%BChalepa,_rist_Juhhan_Kassev%C3%A4lja_haual,_1838.jpg",
+   "date": "2011-06-09",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kirivoo.webp",
+   "used_by": [
+    "es-kirivoo"
+   ],
+   "commons_file": "Vastseliina kirivöö.jpg",
+   "author": "Eesti Rahva Muuseum",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vastseliina_kiriv%C3%B6%C3%B6.jpg",
+   "date": "2014-03-10 16:15:59",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kodukaija.webp",
+   "used_by": [
+    "es-kodukaija"
+   ],
+   "commons_file": "Foto XX sajandi I veerandi Eestist 29.tif",
+   "author": "Aadu Treufeldt",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Foto_XX_sajandi_I_veerandi_Eestist_29.tif",
+   "date": "20. sajandi I veerand",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-koerakoonlased.webp",
+   "used_by": [
+    "es-koerakoonlased"
+   ],
+   "commons_file": "Aldrovandi-0022.jpg",
+   "author": "Jean-Baptiste Coriolan",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aldrovandi-0022.jpg",
+   "date": "1642",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-koit-hamarik.webp",
+   "used_by": [
+    "es-koit-hamarik"
+   ],
+   "commons_file": "Noctilucent Clouds.JPG",
+   "author": "Ireen Trummer",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Noctilucent_Clouds.JPG",
+   "date": "2014-07-24 01:12:14",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kratt.webp",
+   "used_by": [
+    "es-kratt"
+   ],
+   "commons_file": "Kratt-Viija, Kristjan Raud, 1927.jpg",
+   "author": "Kristjan Raud",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kratt-Viija,_Kristjan_Raud,_1927.jpg",
+   "date": "1927",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kulmking.webp",
+   "used_by": [
+    "es-kulmking"
+   ],
+   "commons_file": "Saueaugu raba.jpg",
+   "author": "Salura",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saueaugu_raba.jpg",
+   "date": "2010-01-08 16:08:25",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-kuu.webp",
+   "used_by": [
+    "es-kuu"
+   ],
+   "commons_file": "Saaremaa kultusekivi kuuvalgel.jpg",
+   "author": "Pinguvin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Saaremaa_kultusekivi_kuuvalgel.jpg",
+   "date": "2023-03-26",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-laurits.webp",
+   "used_by": [
+    "es-laurits"
+   ],
+   "commons_file": "Leel, Kristjan Raud, EKM j 11129 M 4033.jpg",
+   "author": "Kristjan Raud",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leel,_Kristjan_Raud,_EKM_j_11129_M_4033.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-leiger.webp",
+   "used_by": [
+    "es-leiger"
+   ],
+   "commons_file": "Dancing in the fog.jpg",
+   "author": "Belinda Novika",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dancing_in_the_fog.jpg",
+   "date": "2018-09-23 09:54:13",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-libahunt.webp",
+   "used_by": [
+    "es-libahunt"
+   ],
+   "commons_file": "A lone wolf with ravens and crows in 4K HDR. 13.png",
+   "author": "Jukka Lämsä",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_lone_wolf_with_ravens_and_crows_in_4K_HDR._13.png",
+   "date": "2021-05-23",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-linda.webp",
+   "used_by": [
+    "es-linda"
+   ],
+   "commons_file": "Oskar Kallis. Linda kivi kandmas. 1917.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Oskar_Kallis._Linda_kivi_kandmas._1917.jpg",
+   "date": "1917",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-luupainaja.webp",
+   "used_by": [
+    "es-luupainaja"
+   ],
+   "commons_file": "Mihkli talu rehi.JPG",
+   "author": "Ivo Kruusamägi",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mihkli_talu_rehi.JPG",
+   "date": "2009-08-06 14:47:19",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-maa-alused.webp",
+   "used_by": [
+    "es-maa-alused"
+   ],
+   "commons_file": "Udu Põhja-Kõrvemaal 2003.jpg",
+   "author": "Siim Sepp",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Udu_P%C3%B5hja-K%C3%B5rvemaal_2003.jpg",
+   "date": "2003-10",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-maaema.webp",
+   "used_by": [
+    "es-maaema"
+   ],
+   "commons_file": "Sipa ohvripärn 2008 (2).jpg",
+   "author": "Anu Tähemaa",
+   "licence": "Attribution",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sipa_ohvrip%C3%A4rn_2008_(2).jpg",
+   "date": "2008-06-29",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-majahaldjas.webp",
+   "used_by": [
+    "es-majahaldjas"
+   ],
+   "commons_file": "Ohvrikivi, Lääne-Nigula vald Uugla.jpg",
+   "author": "IvoFalk",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ohvrikivi,_L%C3%A4%C3%A4ne-Nigula_vald_Uugla.jpg",
+   "date": "2014-09-27 15:39:30",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-majauss.webp",
+   "used_by": [
+    "es-majauss"
+   ],
+   "commons_file": "Ringelnatter Bettenauer Weiher.jpg",
+   "author": "Martin Schilliger",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ringelnatter_Bettenauer_Weiher.jpg",
+   "date": "2012-08-11",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-marras.webp",
+   "used_by": [
+    "es-marras"
+   ],
+   "commons_file": "Udu Vana-Koiola külas.jpg",
+   "author": "Tauno Erik",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Udu_Vana-Koiola_k%C3%BClas.jpg",
+   "date": "2010-10-02",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-mereveised.webp",
+   "used_by": [
+    "es-mereveised"
+   ],
+   "commons_file": "Veised Kõbajalaiul.jpg",
+   "author": "Ilme Parik",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Veised_K%C3%B5bajalaiul.jpg",
+   "date": "2023-09-16 11:20:16",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-metshaldjas.webp",
+   "used_by": [
+    "es-metshaldjas"
+   ],
+   "commons_file": "Mädara mets udus.jpg",
+   "author": "Karl Adami",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%A4dara_mets_udus.jpg",
+   "date": "2017-09-17 09:14:39",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-metsik.webp",
+   "used_by": [
+    "es-metsik"
+   ],
+   "commons_file": "Informal meeting of environment ministers. Field trip Estonian nature (35768022251).jpg",
+   "author": "Arno Mikkor (EU2017EE)",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_environment_ministers._Field_trip_Estonian_nature_(35768022251).jpg",
+   "date": "2017-07-13 17:48",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-murueit.webp",
+   "used_by": [
+    "es-murueit"
+   ],
+   "commons_file": "Müstiline pärastlõuna.jpg",
+   "author": "Kristoffer Vaikla",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%BCstiline_p%C3%A4rastl%C3%B5una.jpg",
+   "date": "2015-05-07 18:27:32",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-nail-hat.webp",
+   "used_by": [
+    "es-nail-hat"
+   ],
+   "commons_file": "Man's cap SU4106 404.jpg",
+   "author": "National Museum of Finland",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Man%27s_cap_SU4106_404.jpg",
+   "date": "2000-08-11",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-nakk.webp",
+   "used_by": [
+    "es-nakk"
+   ],
+   "commons_file": "Vetevaim, Oskar Kallis, TKM TR 9144 A 606.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vetevaim,_Oskar_Kallis,_TKM_TR_9144_A_606.jpg",
+   "date": "1908",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP, cropped to the artwork or object"
+  },
+  {
+   "file": "es-olev.webp",
+   "used_by": [
+    "es-olev"
+   ],
+   "commons_file": "St Olaf's church, Tallinn, July 2008.jpg",
+   "author": "Olga Itenberg",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:St_Olaf%27s_church,_Tallinn,_July_2008.jpg",
+   "date": "2008-05-30 12:57:54",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-paike.webp",
+   "used_by": [
+    "es-paike"
+   ],
+   "commons_file": "Päike. Maestoso, Oskar Kallis, TKM TR 9211 A 615.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:P%C3%A4ike._Maestoso,_Oskar_Kallis,_TKM_TR_9211_A_615.jpg",
+   "date": "1917",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP, cropped to the artwork or object"
+  },
+  {
+   "file": "es-peko.webp",
+   "used_by": [
+    "es-peko"
+   ],
+   "commons_file": "Peko, Radaja seto muuseum.jpg",
+   "author": "Ivo Kruusamägi",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Peko,_Radaja_seto_muuseum.jpg",
+   "date": "2016-08-28 15:02:48",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-pikne.webp",
+   "used_by": [
+    "es-pikne"
+   ],
+   "commons_file": "Teravakannalised venekirved 3.jpg",
+   "author": "Minnekon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Teravakannalised_venekirved_3.jpg",
+   "date": "2020-05-22 12:29:04",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-piret.webp",
+   "used_by": [
+    "es-piret"
+   ],
+   "commons_file": "Leppoja keris.JPG",
+   "author": "Asko Valdmann",
+   "licence": "Copyrighted free use",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leppoja_keris.JPG",
+   "date": "1 July 2007 (according to Exif data)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-rebala-graves.webp",
+   "used_by": [
+    "es-rebala"
+   ],
+   "commons_file": "Rebala kalmeväli.jpg",
+   "author": "Ivar Leidus",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rebala_kalmev%C3%A4li.jpg",
+   "date": null,
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "es-rebala-photo.webp",
+   "used_by": [
+    "es-rebala"
+   ],
+   "commons_file": "Rebala Lastekangur 1 üldvaade.jpg",
+   "author": "Minnekon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rebala_Lastekangur_1_%C3%BCldvaade.jpg",
+   "date": "2020-04-30 15:36:10",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-rougutaja.webp",
+   "used_by": [
+    "es-rougutaja"
+   ],
+   "commons_file": "Secale cereale (Roggen)-2008.jpg",
+   "author": "Bene16",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Secale_cereale_(Roggen)-2008.jpg",
+   "date": "2 July 2008 (upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-salme.webp",
+   "used_by": [
+    "es-salme"
+   ],
+   "commons_file": "Muhu noorik rahvariietes, Oskar Kallis, ERM K 655.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muhu_noorik_rahvariietes,_Oskar_Kallis,_ERM_K_655.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP, cropped to the artwork or object"
+  },
+  {
+   "file": "es-sky.webp",
+   "used_by": [
+    "es-sky"
+   ],
+   "commons_file": "Ilmarine taevavõlvi tähti lööm, Oskar Kallis, EKM j 44003 M 6844.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ilmarine_taevav%C3%B5lvi_t%C3%A4hti_l%C3%B6%C3%B6m,_Oskar_Kallis,_EKM_j_44003_M_6844.jpg",
+   "date": "between 1912 and 1913",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-surm.webp",
+   "used_by": [
+    "es-surm"
+   ],
+   "commons_file": "Rebala Lastekangur 1 kirst.jpg",
+   "author": "Minnekon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rebala_Lastekangur_1_kirst.jpg",
+   "date": "2020-04-30 15:34:36",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-suur-toll.webp",
+   "used_by": [
+    "es-suur-toll"
+   ],
+   "commons_file": "Tammiski kivi 1.jpg",
+   "author": "Jaan513",
+   "licence": "Copyrighted free use",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tammiski_kivi_1.jpg",
+   "date": "25 August 2009 (according to Exif data)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-taht.webp",
+   "used_by": [
+    "es-taht"
+   ],
+   "commons_file": "Raud-Stars.jpg",
+   "author": "Kristjan Raud (1865-1943)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Raud-Stars.jpg",
+   "date": "before 1943",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-tharapita.webp",
+   "used_by": [
+    "es-tharapita",
+    "li-gods-of-henry"
+   ],
+   "commons_file": "Henriku kroonika papp.jpg",
+   "author": "Medieval copyist, not named",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Henriku_kroonika_papp.jpg",
+   "date": "13 th century",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-tonn.webp",
+   "used_by": [
+    "es-tonn"
+   ],
+   "commons_file": "Muhu ait, Oskar Kallis, EKM j 24358 M 5526.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Muhu_ait,_Oskar_Kallis,_EKM_j_24358_M_5526.jpg",
+   "date": "1914",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-tont.webp",
+   "used_by": [
+    "es-tont"
+   ],
+   "commons_file": "Promet-Goblin.jpg",
+   "author": "Aleksander Promet",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Promet-Goblin.jpg",
+   "date": "circa 1906",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-tooni.webp",
+   "used_by": [
+    "es-tooni"
+   ],
+   "commons_file": "Manala uks, Oskar Kallis, TKM TR 6484 A 467.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Manala_uks,_Oskar_Kallis,_TKM_TR_6484_A_467.jpg",
+   "date": "1915",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP, cropped to the artwork or object"
+  },
+  {
+   "file": "es-tuuleema.webp",
+   "used_by": [
+    "es-tuuleema"
+   ],
+   "commons_file": "Palli beach, Palli, Hiiumaa, Estonia 04.jpg",
+   "author": "Fry72, Karel Frydrýšek",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palli_beach,_Palli,_Hiiumaa,_Estonia_04.jpg",
+   "date": "2022-07-11 22:32:57",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-tuulispask.webp",
+   "used_by": [
+    "es-tuulispask"
+   ],
+   "commons_file": "Torm 12.08.2017 - Storm 12.08.2017 copy.jpg",
+   "author": "Kristian Pikner",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Torm_12.08.2017_-_Storm_12.08.2017_copy.jpg",
+   "date": "2017-08-12 18:39:56",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-uku.webp",
+   "used_by": [
+    "es-uku"
+   ],
+   "commons_file": "Kultusekivi Hiiekivi, Verekivi, Kohila vald, Põikma küla.jpg",
+   "author": "Iifar",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kultusekivi_Hiiekivi,_Verekivi,_Kohila_vald,_P%C3%B5ikma_k%C3%BCla.jpg",
+   "date": "2011-10-15",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-vakk.webp",
+   "used_by": [
+    "es-vakk"
+   ],
+   "commons_file": "Vaikelu, Kristjan Raud, EKM j 45392 M 6980.jpg",
+   "author": "Kristjan Raud",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vaikelu,_Kristjan_Raud,_EKM_j_45392_M_6980.jpg",
+   "date": "between 1896 and 1899",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-valjala-rampart.webp",
+   "used_by": [
+    "es-valjala"
+   ],
+   "commons_file": "Walls of Valjala hill fort on 2005-08-11.jpg",
+   "author": "Pt",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Walls_of_Valjala_hill_fort_on_2005-08-11.jpg",
+   "date": "2005-08-11",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-vanapagan.webp",
+   "used_by": [
+    "es-vanapagan"
+   ],
+   "commons_file": "Kuradikivi ehk Tondikivi Ratlas..JPG",
+   "author": "Elsu",
+   "licence": "CC BY-SA 3.0 ee",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/ee/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kuradikivi_ehk_Tondikivi_Ratlas..JPG",
+   "date": "2013-10-06 17:56:50",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-vanemuine.webp",
+   "used_by": [
+    "es-vanemuine"
+   ],
+   "commons_file": "Vanemuise Põrgust tulek, Oskar Kallis, TKM TR 13110 A 890.jpg",
+   "author": "Oskar Kallis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vanemuise_P%C3%B5rgust_tulek,_Oskar_Kallis,_TKM_TR_13110_A_890.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP, cropped to the artwork or object"
+  },
+  {
+   "file": "es-veteema.webp",
+   "used_by": [
+    "es-veteema"
+   ],
+   "commons_file": "Pilt v6handu 1.jpg",
+   "author": "Laanõ Valdis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pilt_v6handu_1.jpg",
+   "date": "2005",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-virmalised.webp",
+   "used_by": [
+    "es-virmalised"
+   ],
+   "commons_file": "This evening was a clear sky with a small aurora (24706459269).jpg",
+   "author": "Peter von Bagh",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:This_evening_was_a_clear_sky_with_a_small_aurora_(24706459269).jpg",
+   "date": "2016-02-16 22:17",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "es-vohandu-bend.webp",
+   "used_by": [
+    "es-vohandu"
+   ],
+   "commons_file": "Kevad ürgorus.jpg",
+   "author": "Külli Kolina",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kevad_%C3%BCrgorus.jpg",
+   "date": null,
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "es-vohandu.webp",
+   "used_by": [
+    "es-thunder-prayer",
+    "es-vohandu"
+   ],
+   "commons_file": "Pikse palve.png",
+   "author": "Vihtla Jürgen, Johann Gutslaff",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pikse_palve.png",
+   "date": "1644-01-01",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lg-ceroklis.webp",
+   "used_by": [
+    "lg-ceroklis"
+   ],
+   "commons_file": "LPCC-582-Espigues de sègol.jpg",
+   "author": "Miquel Pujol Palol",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:LPCC-582-Espigues_de_s%C3%A8gol.jpg",
+   "date": "2008",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lg-jersika-photo.webp",
+   "used_by": [
+    "lg-jersika"
+   ],
+   "commons_file": "Jersikas pilskalns.JPG",
+   "author": "Cmok Padvilenski",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jersikas_pilskalns.JPG",
+   "date": "2013-09-17 13:14:16",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lg-moschel-ceroklis.webp",
+   "used_by": [
+    "lg-moschel-ceroklis"
+   ],
+   "commons_file": "Latgaļu sievietes tērpa un rotu rekonstrukcija LNVM ekspozīcijā.jpg",
+   "author": "Evita wiki",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Latga%C4%BCu_sievietes_t%C4%93rpa_un_rotu_rekonstrukcija_LNVM_ekspoz%C4%ABcij%C4%81.jpg",
+   "date": "2016-03-13 14:41:58",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lg-moschel.webp",
+   "used_by": [
+    "lg-moschel"
+   ],
+   "commons_file": "Idzepoles pļavās govs, Kaunatas pagasts. Rēzeknes novads, Latvia - panoramio.jpg",
+   "author": "M.Strīķis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Idzepoles_p%C4%BCav%C4%81s_govs,_Kaunatas_pagasts._R%C4%93zeknes_novads,_Latvia_-_panoramio.jpg",
+   "date": "Taken on 23 June 2009",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-gutmanala-cave.webp",
+   "used_by": [
+    "li-gutmanala"
+   ],
+   "commons_file": "2023 Gutmanala cave.jpg",
+   "author": "Qasinka",
+   "licence": "CC0",
+   "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2023_Gutmanala_cave.jpg",
+   "date": "2023",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "li-gutmanala-photo.webp",
+   "used_by": [
+    "li-gutmanala"
+   ],
+   "commons_file": "Gutmanns cave.jpg",
+   "author": "PROP1001",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gutmanns_cave.jpg",
+   "date": "2023-04-15 14:32:17",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-gutmanala.webp",
+   "used_by": [
+    "li-gutmanala"
+   ],
+   "commons_file": "Album von Dorpat, TKM 0031H 23, crop.jpg",
+   "author": "Louis Höflinger",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Album_von_Dorpat,_TKM_0031H_23,_crop.jpg",
+   "date": "1860",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-mier-ama.webp",
+   "used_by": [
+    "li-mier-ama"
+   ],
+   "commons_file": "Fritz Kleiberg in a fisherman's suit SUK126 96.jpg",
+   "author": "National Museum of Finland",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fritz_Kleiberg_in_a_fisherman%27s_suit_SUK126_96.jpg",
+   "date": "16 July 2025",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-mo-ama.webp",
+   "used_by": [
+    "li-mo-ama"
+   ],
+   "commons_file": "Marshy wetland in between sand dunes SUK126 55.jpg",
+   "author": "National Museum of Finland",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Marshy_wetland_in_between_sand_dunes_SUK126_55.jpg",
+   "date": "16 July 2025",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-motsa-iza.webp",
+   "used_by": [
+    "li-motsa-iza"
+   ],
+   "commons_file": "Мыс Колка (Латвия) Молодой сосновый лесок на закате - panoramio.jpg",
+   "author": "Сергей Алексеев",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8B%D1%81_%D0%9A%D0%BE%D0%BB%D0%BA%D0%B0_(%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F)_%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D0%B9_%D1%81%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BB%D0%B5%D1%81%D0%BE%D0%BA_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82%D0%B5_-_panoramio.jpg",
+   "date": "Taken on 1 August 2013",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-pitkiz.webp",
+   "used_by": [
+    "li-pitkiz"
+   ],
+   "commons_file": "An autumn - panoramio.jpg",
+   "author": "Laima Gūtmane (simka…",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:An_autumn_-_panoramio.jpg",
+   "date": "Taken on 17 September 2011",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-tul-ama.webp",
+   "used_by": [
+    "li-tul-ama"
+   ],
+   "commons_file": "Mazirbe, laivas skelets - piemineklis lībiešiem 2000-06-24.jpg",
+   "author": "J. Sedols",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mazirbe,_laivas_skelets_-_piemineklis_l%C4%ABbie%C5%A1iem_2000-06-24.jpg",
+   "date": "27 April 2008 (upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-turaida-photo.webp",
+   "used_by": [
+    "li-turaida"
+   ],
+   "commons_file": "Turaida Castle.JPG",
+   "author": "Pudelek (Marcin Szala)",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Turaida_Castle.JPG",
+   "date": "2011-08",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-upurala-photo.webp",
+   "used_by": [
+    "li-upurala"
+   ],
+   "commons_file": "Svētupe Kuiķulē (2).jpg",
+   "author": "Voll",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sv%C4%93tupe_Kui%C4%B7ul%C4%93_(2).jpg",
+   "date": "2017-07-23 18:59:42",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "li-viez-iza.webp",
+   "used_by": [
+    "li-viez-iza"
+   ],
+   "commons_file": "Lielirbės prieplauka.jpg",
+   "author": "Ed1974LT at Lithuanian Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lielirb%C4%97s_prieplauka.jpg",
+   "date": "4 May 2017 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-ausrine.webp",
+   "used_by": [
+    "lt-ausrine"
+   ],
+   "commons_file": "20100828 litva 383 (4979360298).jpg",
+   "author": "ssopach",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:20100828_litva_383_(4979360298).jpg",
+   "date": "Taken on 28 August 2010, 04:11",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-bangputys.webp",
+   "used_by": [
+    "lt-bangputys"
+   ],
+   "commons_file": "Palanga. Wellen (7).jpg",
+   "author": "Inga Tomane",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palanga._Wellen_(7).jpg",
+   "date": "2017-07-21 20:27:57",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-baubas.webp",
+   "used_by": [
+    "lt-baubas"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Aukštaitija 34.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_Auk%C5%A1taitija_34.jpg",
+   "date": "2019-05-30 14:28:52",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-bicbirbis.webp",
+   "used_by": [
+    "lt-bicbirbis"
+   ],
+   "commons_file": "Drevinis avilys Musteikos pažintiniame take.JPG",
+   "author": "Hugo.arg",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Drevinis_avilys_Musteikos_pa%C5%BEintiniame_take.JPG",
+   "date": "2020-08-07",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-birds-way.webp",
+   "used_by": [
+    "lt-birds-way"
+   ],
+   "commons_file": "Kranich9ib2.jpg",
+   "author": "PeterRohrbeck",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kranich9ib2.jpg",
+   "date": "2016-05-22",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-birzulis.webp",
+   "used_by": [
+    "lt-birzulis"
+   ],
+   "commons_file": "Drop of birch sap.jpg",
+   "author": "R adept",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Drop_of_birch_sap.jpg",
+   "date": "2004-05-04 14:00:35",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-creation.webp",
+   "used_by": [
+    "lt-creation"
+   ],
+   "commons_file": "Kurenkahn in Kurisches Haff 02.jpg",
+   "author": "Derbrauni",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kurenkahn_in_Kurisches_Haff_02.jpg",
+   "date": "2023-06-23 21:42:34",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-dalia.webp",
+   "used_by": [
+    "lt-dalia"
+   ],
+   "commons_file": "Verpimo ratelis, 2007-05-16.jpg",
+   "author": "Algirdas at Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Verpimo_ratelis,_2007-05-16.jpg",
+   "date": "29 May 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-dausos.webp",
+   "used_by": [
+    "lt-dausos"
+   ],
+   "commons_file": "Phillip at Kernave, Lithuania, 2008 - Flickr - PhillipC.jpg",
+   "author": "Phillip Capper from Wellington, New Zealand",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Phillip_at_Kernave,_Lithuania,_2008_-_Flickr_-_PhillipC.jpg",
+   "date": "Taken on 11 September 2008, 20:37",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-dievas.webp",
+   "used_by": [
+    "lt-dievas"
+   ],
+   "commons_file": "Hypatian Codex 03.jpg",
+   "author": "Nikolay Omonov",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hypatian_Codex_03.jpg",
+   "date": "15 th century",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-dievo-suneliai.webp",
+   "used_by": [
+    "lt-dievo-suneliai"
+   ],
+   "commons_file": "Lithuanian traditional architecture. Fisherman's house in Gilija, 1930s, Minor Lithuania.jpg",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuanian_traditional_architecture._Fisherman%27s_house_in_Gilija,_1930s,_Minor_Lithuania.jpg",
+   "date": "1930s",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-dimstipatis.webp",
+   "used_by": [
+    "lt-dimstipatis"
+   ],
+   "commons_file": "Kaminas, 2007-04-21.jpg",
+   "author": "Algirdas at Lithuanian Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kaminas,_2007-04-21.jpg",
+   "date": "22 April 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-dirvolika.webp",
+   "used_by": [
+    "lt-dirvolika"
+   ],
+   "commons_file": "DaugirdiškėsAreaField11.jpg",
+   "author": "AniSargsyan04",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Daugirdi%C5%A1k%C4%97sAreaField11.jpg",
+   "date": "Taken on 5 August 2019",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-diviriks.webp",
+   "used_by": [
+    "lt-diviriks"
+   ],
+   "commons_file": "Hypatian Codex 08-2, Calling of varangians.jpg",
+   "author": "Nikolay Omonov",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hypatian_Codex_08-2,_Calling_of_varangians.jpg",
+   "date": "15 th century",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-drebkulis.webp",
+   "used_by": [
+    "lt-drebkulis"
+   ],
+   "commons_file": "Šlepečiai 28412, Lithuania - panoramio.jpg",
+   "author": "VietovesLt",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0lepe%C4%8Diai_28412,_Lithuania_-_panoramio.jpg",
+   "date": "Taken on 13 June 2014",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-egle.webp",
+   "used_by": [
+    "lt-egle"
+   ],
+   "commons_file": "Title page of Eglė žalčių karalienė.jpg",
+   "author": "Published by Gabijos Fondas",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Title_page_of_Egl%C4%97_%C5%BEal%C4%8Di%C5%B3_karalien%C4%97.jpg",
+   "date": "1924",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-fern-flower.webp",
+   "used_by": [
+    "lt-fern-flower"
+   ],
+   "commons_file": "Dryopteris filix-mas s. str. sl1.jpg",
+   "author": "Stefan.lefnaer",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dryopteris_filix-mas_s._str._sl1.jpg",
+   "date": "2020-04-24 14:58:30",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-gabija.webp",
+   "used_by": [
+    "lt-gabija",
+    "lt-sventaragis",
+    "lt-zaltys"
+   ],
+   "commons_file": "Olaus Magnus - On the Heathen Lithuanians Idolatrous.jpg",
+   "author": "Olaus Magnus",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_Heathen_Lithuanians_Idolatrous.jpg",
+   "date": "published 1555",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-gabjaujis.webp",
+   "used_by": [
+    "lt-gabjaujis"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Aukštaitija 38.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_Auk%C5%A1taitija_38.jpg",
+   "date": "Taken on 30 May 2019, 14:30:26",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-ganiklis.webp",
+   "used_by": [
+    "lt-ganiklis"
+   ],
+   "commons_file": "Latviešu tradicionālie pūšamie instrumenti LNVM.jpg",
+   "author": "Turaids",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Latvie%C5%A1u_tradicion%C4%81lie_p%C5%AB%C5%A1amie_instrumenti_LNVM.jpg",
+   "date": "2016-09-17 15:06:34",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-giltine.webp",
+   "used_by": [
+    "lt-giltine"
+   ],
+   "commons_file": "Königsberg, open-air museum of the province of East Prussia, grave marks (krikštai) from a Lithuanian fishing cemetery, 1937.jpg",
+   "author": "unknown",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigsberg,_open-air_museum_of_the_province_of_East_Prussia,_grave_marks_(krik%C5%A1tai)_from_a_Lithuanian_fishing_cemetery,_1937.jpg",
+   "date": "1937",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-gota.webp",
+   "used_by": [
+    "lt-gota"
+   ],
+   "commons_file": "Svirkanciai, 2006-07-18.JPG",
+   "author": "Algirdas at Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Svirkanciai,_2006-07-18.JPG",
+   "date": "18 July 2006 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-gulbis.webp",
+   "used_by": [
+    "lt-gulbis"
+   ],
+   "commons_file": "Banking to the Left.jpg",
+   "author": "Charlie From Bristol",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Banking_to_the_Left.jpg",
+   "date": "2023-03-19 09:09:25",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-iron-wolf-hill.webp",
+   "used_by": [
+    "lt-iron-wolf"
+   ],
+   "commons_file": "Gediminas Tower and ship in Neris River in Vilnius, Lithuania.jpg",
+   "author": "Pofka",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gediminas_Tower_and_ship_in_Neris_River_in_Vilnius,_Lithuania.jpg",
+   "date": "2021-07-03",
+   "retrieved": "2026-12-27",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "lt-jauciu-baubis.webp",
+   "used_by": [
+    "lt-jauciu-baubis"
+   ],
+   "commons_file": "Engures ezers. Govis.jpg",
+   "author": "Inārs Švarcs",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Engures_ezers._Govis.jpg",
+   "date": "Taken on 28 March 2020, 15:13:04",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-javine.webp",
+   "used_by": [
+    "lt-javine"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 36.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_36.jpg",
+   "date": "2019-05-30 16:46:02",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-jievaras.webp",
+   "used_by": [
+    "lt-jievaras"
+   ],
+   "commons_file": "Żyto.JPG",
+   "author": "Klaudia Pizoń",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C5%BByto.JPG",
+   "date": "2015-06-22 12:41:48",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-jurate.webp",
+   "used_by": [
+    "lt-jurate"
+   ],
+   "commons_file": "Kurland amber - panoramio.jpg",
+   "author": "Laima Gūtmane (simka…",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kurland_amber_-_panoramio.jpg",
+   "date": "Taken on 27 September 2008",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-kauriraris.webp",
+   "used_by": [
+    "lt-kauriraris"
+   ],
+   "commons_file": "Zemaitukai080822.jpg",
+   "author": "Bernd Gliwa",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zemaitukai080822.jpg",
+   "date": "1 December 2008 (original upload date) ( Original text: 22.8.2008 )",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-keliu-dievas.webp",
+   "used_by": [
+    "lt-keliu-dievas"
+   ],
+   "commons_file": "Pazapsiai, 2.JPG",
+   "author": "Šarūnas Šimkus",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pazapsiai,_2.JPG",
+   "date": "2024-05-25",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-kernave-photo.webp",
+   "used_by": [
+    "lt-kernave"
+   ],
+   "commons_file": "Kernave - panoramio.jpg",
+   "author": "aldonis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kernave_-_panoramio.jpg",
+   "date": "Taken on 30 July 2009",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-krumine.webp",
+   "used_by": [
+    "lt-krumine"
+   ],
+   "commons_file": "Ragfalt20150715-5.JPG",
+   "author": "Patrik Nylin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ragfalt20150715-5.JPG",
+   "date": "2015-07-15 14:20:24",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-lado.webp",
+   "used_by": [
+    "lt-lado"
+   ],
+   "commons_file": "Valerava 5.JPG",
+   "author": "Karmen",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Valerava_5.JPG",
+   "date": "Taken on 16 May 2009",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-laima.webp",
+   "used_by": [
+    "lt-laima"
+   ],
+   "commons_file": "Lithuanian traditional textile.jpg",
+   "author": "Zykasaa",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuanian_traditional_textile.jpg",
+   "date": "2023-07-31 12:36:42",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-lauksargis.webp",
+   "used_by": [
+    "lt-lauksargis"
+   ],
+   "commons_file": "Ragfalt20150715-9.JPG",
+   "author": "Patrik Nylin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ragfalt20150715-9.JPG",
+   "date": "2015-07-15 14:18:53",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-laumes.webp",
+   "used_by": [
+    "lt-laumes"
+   ],
+   "commons_file": "Dviguba vaivorykštė.jpg",
+   "author": "Šarūnas Šimkus",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Dviguba_vaivoryk%C5%A1t%C4%97.jpg",
+   "date": "2014-08-28",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-lietuvonis.webp",
+   "used_by": [
+    "lt-lietuvonis"
+   ],
+   "commons_file": "Clouds - panoramio (9).jpg",
+   "author": "Darius Smalskys",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Clouds_-_panoramio_(9).jpg",
+   "date": "Taken on 14 August 2009",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-magyla.webp",
+   "used_by": [
+    "lt-magyla"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 34.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_34.jpg",
+   "date": "2019-05-30 16:44:59",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-maro-mergos.webp",
+   "used_by": [
+    "lt-maro-mergos"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 54.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_54.jpg",
+   "date": "2019-05-30 16:57:08",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-medeina.webp",
+   "used_by": [
+    "lt-medeina"
+   ],
+   "commons_file": "Out of the city and into the forest (5919421480).jpg",
+   "author": "Šarūnas Burdulis from USA",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Out_of_the_city_and_into_the_forest_(5919421480).jpg",
+   "date": "Taken on 26 May 2011, 05:45",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-menuo.webp",
+   "used_by": [
+    "lt-menuo"
+   ],
+   "commons_file": "Rzut oka na źrzódła archeologii krajowéj (1842). Tab. V.jpg",
+   "author": "Józef Oziębłowski / Eustachy Tyszkiewicz",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rzut_oka_na_%C5%BArz%C3%B3d%C5%82a_archeologii_krajow%C3%A9j_(1842)._Tab._V.jpg",
+   "date": "1842",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-narbutt.webp",
+   "used_by": [
+    "lt-narbutt"
+   ],
+   "commons_file": "Natrbutt Dzieje T.1.jpg",
+   "author": "Aliaksei Lastouski",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Natrbutt_Dzieje_T.1.jpg",
+   "date": "1835-03-01",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-pagirniai.webp",
+   "used_by": [
+    "lt-pagirniai"
+   ],
+   "commons_file": "Haskovo Historic Museum 2011 PD 018.JPG",
+   "author": "Bin im Garten",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Haskovo_Historic_Museum_2011_PD_018.JPG",
+   "date": "2011-10-17 09:52:14",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-perkunas.webp",
+   "used_by": [
+    "lt-kernave",
+    "lt-perkunas"
+   ],
+   "commons_file": "Perkunas of Kernavės.jpg",
+   "author": "Society for the Protection of Monuments and Local History of the Lithuanian SSR",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Perkunas_of_Kernav%C4%97s.jpg",
+   "date": "circa 13th century",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-pole-shrines.webp",
+   "used_by": [
+    "lt-pole-shrines"
+   ],
+   "commons_file": "Koplytsulpis netoli Auksūdžio - panoramio.jpg",
+   "author": "Rytis",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Koplytsulpis_netoli_Auks%C5%ABd%C5%BEio_-_panoramio.jpg",
+   "date": "2 May 2008 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-prakorimas.webp",
+   "used_by": [
+    "lt-prakorimas"
+   ],
+   "commons_file": "Brahmahahn (cropped).png",
+   "author": "Timo Kösters",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Brahmahahn_(cropped).png",
+   "date": "2006-09",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-ragana.webp",
+   "used_by": [
+    "lt-ragana"
+   ],
+   "commons_file": "Magpie (6045299595).jpg",
+   "author": "Tony Hisgett from Birmingham, UK",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Magpie_(6045299595).jpg",
+   "date": "2011-08-15 11:48",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-saules-dukros.webp",
+   "used_by": [
+    "lt-saules-dukros"
+   ],
+   "commons_file": "Apeiginė saulė.jpg",
+   "author": "Welnias at English Wikipedia",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Apeigin%C4%97_saul%C4%97.jpg",
+   "date": "24 July 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-seimos-dievas.webp",
+   "used_by": [
+    "lt-seimos-dievas"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Aukštaitija 13.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_Auk%C5%A1taitija_13.jpg",
+   "date": "2019-05-30 14:12:03",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-skalsa.webp",
+   "used_by": [
+    "lt-skalsa"
+   ],
+   "commons_file": "Lithuanian traditional bread.jpg",
+   "author": "Bearas",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuanian_traditional_bread.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-slogutis.webp",
+   "used_by": [
+    "lt-slogutis"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Dzukija 24.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_Dzukija_24.jpg",
+   "date": "2019-05-30 14:02:02",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-stelmuze.webp",
+   "used_by": [
+    "lt-stelmuze"
+   ],
+   "commons_file": "Stelmužė oak.jpg",
+   "author": "Algirdas Svid",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Stelmu%C5%BE%C4%97_oak.jpg",
+   "date": "2007-05-06",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-sulininis.webp",
+   "used_by": [
+    "lt-sulininis"
+   ],
+   "commons_file": "Sulinys. 2007-04-22.jpg",
+   "author": "Algirdas at Lithuanian Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sulinys._2007-04-22.jpg",
+   "date": "30 April 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-sun-hammer.webp",
+   "used_by": [
+    "lt-sun-hammer"
+   ],
+   "commons_file": "Lombard goldsmith's grave goods from Brno-Kotlářská, Czech Republic.jpg",
+   "author": "James Steakley",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lombard_goldsmith%27s_grave_goods_from_Brno-Kotl%C3%A1%C5%99sk%C3%A1,_Czech_Republic.jpg",
+   "date": "6 th century",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-sutvaras.webp",
+   "used_by": [
+    "lt-sutvaras"
+   ],
+   "commons_file": "2010 09 04 19NAkmene2.JPG",
+   "author": "Rimantas Lazdynas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2010_09_04_19NAkmene2.JPG",
+   "date": "2010-09-04",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-sventaragis-valley.webp",
+   "used_by": [
+    "lt-sventaragis"
+   ],
+   "commons_file": "Vaizdas į Katedrą iš Varpinės 2.jpg",
+   "author": "Stela",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vaizdas_%C4%AF_Katedr%C4%85_i%C5%A1_Varpin%C4%97s_2.jpg",
+   "date": "2023-09-13 13:36:48",
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "lt-sventpaukstinis.webp",
+   "used_by": [
+    "lt-sventpaukstinis"
+   ],
+   "commons_file": "A farm shed, Rumsiskes, Lithuania, 2008 - Flickr - PhillipC.jpg",
+   "author": "Phillip Capper from Wellington, New Zealand",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_farm_shed,_Rumsiskes,_Lithuania,_2008_-_Flickr_-_PhillipC.jpg",
+   "date": "Taken on 11 September 2008, 23:59",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-teliavelis.webp",
+   "used_by": [
+    "lt-teliavelis"
+   ],
+   "commons_file": "Smith-gripper hg.jpg",
+   "author": "Hannes Grobe",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Smith-gripper_hg.jpg",
+   "date": "2010-08-09",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-upinis.webp",
+   "used_by": [
+    "lt-upinis"
+   ],
+   "commons_file": "Kernave Neris.jpg",
+   "author": "Dmitry A. Mottl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kernave_Neris.jpg",
+   "date": "2008-07",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-vakarine.webp",
+   "used_by": [
+    "lt-vakarine"
+   ],
+   "commons_file": "Ventės Ragas a západ slunce na Kuršské kose.jpg",
+   "author": "Fry72",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vent%C4%97s_Ragas_a_z%C3%A1pad_slunce_na_Kur%C5%A1sk%C3%A9_kose.jpg",
+   "date": "Taken on 11 July 2023, 21:48:46",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-valdytojos.webp",
+   "used_by": [
+    "lt-valdytojos"
+   ],
+   "commons_file": "Traditional Lithuanian weaving, Rumsiskes, 2008 - Flickr - PhillipC.jpg",
+   "author": "Phillip Capper from Wellington, New Zealand",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Traditional_Lithuanian_weaving,_Rumsiskes,_2008_-_Flickr_-_PhillipC.jpg",
+   "date": "Taken on 12 September 2008, 00:32",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-vejopatis.webp",
+   "used_by": [
+    "lt-vejopatis"
+   ],
+   "commons_file": "110Vėtrungė.jpg",
+   "author": "Lazdynas at Lithuanian Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:110V%C4%97trung%C4%97.jpg",
+   "date": "20 September 2006 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-veles.webp",
+   "used_by": [
+    "lt-veles"
+   ],
+   "commons_file": "Minor Lithuania. Lithuanian cemetery in Minor Lithuania, illustration, 1902.jpg",
+   "author": "Author not named",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Minor_Lithuania._Lithuanian_cemetery_in_Minor_Lithuania,_illustration,_1902.jpg",
+   "date": "1902",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-velnias.webp",
+   "used_by": [
+    "lt-velnias"
+   ],
+   "commons_file": "Pavasaris members at Puntukas.jpeg",
+   "author": "Unknown author",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pavasaris_members_at_Puntukas.jpeg",
+   "date": "Taken on 8 September 1938",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-world-tree.webp",
+   "used_by": [
+    "lt-world-tree"
+   ],
+   "commons_file": "2020, Šventragių ąžuolas.JPG",
+   "author": "Vilensija",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2020,_%C5%A0ventragi%C5%B3_%C4%85%C5%BEuolas.JPG",
+   "date": "2020-09-20",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-zelius.webp",
+   "used_by": [
+    "lt-zelius"
+   ],
+   "commons_file": "Fields of Gold (30372354813).jpg",
+   "author": "Paulius Malinovskis from Uppsala, Sweden",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Fields_of_Gold_(30372354813).jpg",
+   "date": "Taken on 16 July 2016, 19:45",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-zemepatis.webp",
+   "used_by": [
+    "lt-zemepatis"
+   ],
+   "commons_file": "Etnografinė pajūrio žvejo sodyba, Smyltinė, Litva 02.jpg",
+   "author": "Fry72, Karel Frydrýšek",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Etnografin%C4%97_paj%C5%ABrio_%C5%BEvejo_sodyba,_Smyltin%C4%97,_Litva_02.jpg",
+   "date": "Taken on 30 December 2022, 13:02:40",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-zemyna.webp",
+   "used_by": [
+    "lt-zemyna"
+   ],
+   "commons_file": "DauksaMikalojus.JPG",
+   "author": "Rimantas Lazdynas",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:DauksaMikalojus.JPG",
+   "date": "2008-09-06",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-ziburinis.webp",
+   "used_by": [
+    "lt-ziburinis"
+   ],
+   "commons_file": "Bubiu-Padubysio miskai 08.jpg",
+   "author": "Mindaugas Macaitis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bubiu-Padubysio_miskai_08.jpg",
+   "date": "2013-12-30 21:36:18",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lt-zvoruna.webp",
+   "used_by": [
+    "lt-zvoruna"
+   ],
+   "commons_file": "Ignalinos sen., Lithuania - panoramio (46).jpg",
+   "author": "VietovesLt",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ignalinos_sen.,_Lithuania_-_panoramio_(46).jpg",
+   "date": "Taken on 16 February 2015",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-auseklis.webp",
+   "used_by": [
+    "lv-auseklis"
+   ],
+   "commons_file": "Auseklis.jpg",
+   "author": "Олег Р. Вязьмитин",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Auseklis.jpg",
+   "date": "2010-06-18",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-cela-mate.webp",
+   "used_by": [
+    "lv-cela-mate"
+   ],
+   "commons_file": "Skogsväg i Junejelgava.jpg",
+   "author": "Johan Jönsson (Julle)",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Skogsv%C3%A4g_i_Junejelgava.jpg",
+   "date": "2016-07-11",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-creation.webp",
+   "used_by": [
+    "lv-creation"
+   ],
+   "commons_file": "Rits - panoramio.jpg",
+   "author": "Dmitrijs Purgalvis",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rits_-_panoramio.jpg",
+   "date": "Taken on 28 August 2010",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-darza-mate.webp",
+   "used_by": [
+    "lv-darza-mate"
+   ],
+   "commons_file": "Mazirbe - panoramio (6).jpg",
+   "author": "Laima Gūtmane (simka…",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mazirbe_-_panoramio_(6).jpg",
+   "date": "Taken on 13 September 2015",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-debeskalns.webp",
+   "used_by": [
+    "lv-debeskalns"
+   ],
+   "commons_file": "Morning fog in Kemeri.jpg",
+   "author": "VolodyaVoronin",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Morning_fog_in_Kemeri.jpg",
+   "date": "2019-04-27 04:55:59",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-dekla.webp",
+   "used_by": [
+    "lv-dekla"
+   ],
+   "commons_file": "Suvalkieciu lopsys, 2007-04-22.jpg",
+   "author": "Algirdas at Lithuanian Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Suvalkieciu_lopsys,_2007-04-22.jpg",
+   "date": "29 May 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-dieva-deli.webp",
+   "used_by": [
+    "lv-dieva-deli"
+   ],
+   "commons_file": "Pferdeköpfe Dachschmuck.png",
+   "author": "Richard Andree (1901), uploaded by Axel Hindemith",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pferdek%C3%B6pfe_Dachschmuck.png",
+   "date": "1 January 2006 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-dievs.webp",
+   "used_by": [
+    "lv-dievs"
+   ],
+   "commons_file": "Tablet-woven sash (TXB-1009).jpg",
+   "author": "Adaniel",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Tablet-woven_sash_(TXB-1009).jpg",
+   "date": "2025-08-12 13:58:34",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-jani-fire.webp",
+   "used_by": [
+    "lv-jani"
+   ],
+   "commons_file": "P119, Alsungas novads, LV-3306, Latvia - panoramio.jpg",
+   "author": "Silvija Dalge Tetere",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:P119,_Alsungas_novads,_LV-3306,_Latvia_-_panoramio.jpg",
+   "date": "2010-06-23",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-jani.webp",
+   "used_by": [
+    "lv-jani"
+   ],
+   "commons_file": "Jāņu vakars Muižeļa namā 1793.jpg",
+   "author": "Johann Christoph Brotze",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:J%C4%81%C5%86u_vakars_Mui%C5%BEe%C4%BCa_nam%C4%81_1793.jpg",
+   "date": "1793",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-janis.webp",
+   "used_by": [
+    "lv-janis"
+   ],
+   "commons_file": "Gatherin flowers in midsummer eve meadow.jpg",
+   "author": "Dace Kiršpile",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gatherin_flowers_in_midsummer_eve_meadow.jpg",
+   "date": "2013-06-21 08:14:20",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-jods.webp",
+   "used_by": [
+    "lv-jods"
+   ],
+   "commons_file": "Aurore boréale à Saariselkä, Laponie 2019 (46344165275).jpg",
+   "author": "Nicolas Buffler from Guilherand Granges, France",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Aurore_bor%C3%A9ale_%C3%A0_Saariselk%C3%A4,_Laponie_2019_(46344165275).jpg",
+   "date": "2019-02-20 23:13",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-jumis.webp",
+   "used_by": [
+    "lv-jumis"
+   ],
+   "commons_file": "Jumis.JPG",
+   "author": "Xil",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jumis.JPG",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-juras-mate.webp",
+   "used_by": [
+    "lv-juras-mate"
+   ],
+   "commons_file": "Coast And Boat Boja - panoramio.jpg",
+   "author": "---=XEON=---",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Coast_And_Boat_Boja_-_panoramio.jpg",
+   "date": "Taken on 6 July 2014",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-kapu-mate.webp",
+   "used_by": [
+    "lv-kapu-mate"
+   ],
+   "commons_file": "Kolka, Kolkas pagasts, Dundagas novads, Latvia - panoramio.jpg",
+   "author": "M.Strīķis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kolka,_Kolkas_pagasts,_Dundagas_novads,_Latvia_-_panoramio.jpg",
+   "date": "Taken on 26 May 2012",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-karta.webp",
+   "used_by": [
+    "lv-karta"
+   ],
+   "commons_file": "Laimas krusts Lielvardes josta.jpg",
+   "author": "Andreja Pumpura Lielvārdes muzejs",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Laimas_krusts_Lielvardes_josta.jpg",
+   "date": "2018-01-10 15:54:45",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-lacplesis.webp",
+   "used_by": [
+    "lv-lacplesis"
+   ],
+   "commons_file": "Lacplesis.jpg",
+   "author": "Author of the cover not named",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lacplesis.jpg",
+   "date": "1883-06-20",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-laima.webp",
+   "used_by": [
+    "lv-laima",
+    "lv-pirtizas"
+   ],
+   "commons_file": "Old Latvian bathhouse with a pond.jpg",
+   "author": "Dezidor",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Old_Latvian_bathhouse_with_a_pond.jpg",
+   "date": "2008",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-lauka-mate.webp",
+   "used_by": [
+    "lv-lauka-mate"
+   ],
+   "commons_file": "Rudens,varavīksnes - panoramio.jpg",
+   "author": "Guntars Mednis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rudens,varav%C4%ABksnes_-_panoramio.jpg",
+   "date": "Taken on 1 December 2015",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-lauma.webp",
+   "used_by": [
+    "lv-lauma"
+   ],
+   "commons_file": "Lotyšské etnografické muzeum v přírodě (110).jpg",
+   "author": "Dezidor",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Loty%C5%A1sk%C3%A9_etnografick%C3%A9_muzeum_v_p%C5%99%C3%ADrod%C4%9B_(110).jpg",
+   "date": "2008",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-lietuvens.webp",
+   "used_by": [
+    "lv-lietuvens"
+   ],
+   "commons_file": "Lotyšské etnografické muzeum v přírodě (58).jpg",
+   "author": "Dezidor",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Loty%C5%A1sk%C3%A9_etnografick%C3%A9_muzeum_v_p%C5%99%C3%ADrod%C4%9B_(58).jpg",
+   "date": "2008",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-lopu-mate.webp",
+   "used_by": [
+    "lv-lopu-mate"
+   ],
+   "commons_file": "Jaunsvirlauka parish - panoramio (15).jpg",
+   "author": "Ainars Brūvelis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jaunsvirlauka_parish_-_panoramio_(15).jpg",
+   "date": "Taken on 1 October 2011",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-majas-kungs.webp",
+   "used_by": [
+    "lv-majas-kungs"
+   ],
+   "commons_file": "Ezernieku Velna akmens - bedrīšakmens.jpg",
+   "author": "Evita wiki",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ezernieku_Velna_akmens_-_bedr%C4%AB%C5%A1akmens.jpg",
+   "date": "2017-09-16 16:32:09",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-mara.webp",
+   "used_by": [
+    "lv-mara"
+   ],
+   "commons_file": "Zila govs.jpg",
+   "author": "Thomas W. Wyrwoll",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zila_govs.jpg",
+   "date": "2011-02-16",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-martini-mummers.webp",
+   "used_by": [
+    "lv-martini"
+   ],
+   "commons_file": "Maskas Mārtiņos un Katrīnās.jpg",
+   "author": "Spekozols",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Maskas_M%C4%81rti%C5%86os_un_Katr%C4%ABn%C4%81s.jpg",
+   "date": "2017-11-25 12:38:36",
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "lv-meness.webp",
+   "used_by": [
+    "lv-meness"
+   ],
+   "commons_file": "Brass pin (7-8th century).jpeg",
+   "author": "Biržų krašto muziejus „Sėla“ / Biržai Region Museum \"Sėla\"",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Brass_pin_(7-8th_century).jpeg",
+   "date": "Jewelry dated to 7-8th century AD",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-meza-mate.webp",
+   "used_by": [
+    "lv-meza-mate"
+   ],
+   "commons_file": "Krauja, Latvia, 2016.jpg",
+   "author": "SkyFfs",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Krauja,_Latvia,_2016.jpg",
+   "date": "2016-07-14 06:43:59",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-mothers.webp",
+   "used_by": [
+    "lv-mothers"
+   ],
+   "commons_file": "Historia Lettica.jpg",
+   "author": "Paul Einhorn",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Historia_Lettica.jpg",
+   "date": "1649",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-perkons.webp",
+   "used_by": [
+    "lv-perkons"
+   ],
+   "commons_file": "Zibens - panoramio.jpg",
+   "author": "Dmitrijs Purgalvis",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zibens_-_panoramio.jpg",
+   "date": "17 December 2010 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-pirts-mate.webp",
+   "used_by": [
+    "lv-pirts-mate"
+   ],
+   "commons_file": "Rauchsauna Bank.jpg",
+   "author": "Snugdoc",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rauchsauna_Bank.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-pukis.webp",
+   "used_by": [
+    "lv-pukis"
+   ],
+   "commons_file": "Meteor, 8.5.2016.jpg",
+   "author": "Michael Eberth",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Meteor,_8.5.2016.jpg",
+   "date": "2016-05-08 22:25:55",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-ragana.webp",
+   "used_by": [
+    "lv-ragana"
+   ],
+   "commons_file": "20130519-14(Sēra dīķi Raganu purvā).jpg",
+   "author": "Karlis Ustups",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:20130519-14(S%C4%93ra_d%C4%AB%C4%B7i_Raganu_purv%C4%81).jpg",
+   "date": "2013-05-19",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-saule.webp",
+   "used_by": [
+    "lv-saule"
+   ],
+   "commons_file": "Latvians. Sakta is a female breast clasp. Part of the bride's costume. Kurland province, Ventspils district. Early 19th century.jpg",
+   "author": "Vaija",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Latvians._Sakta_is_a_female_breast_clasp._Part_of_the_bride%27s_costume._Kurland_province,_Ventspils_district._Early_19th_century.jpg",
+   "date": "2020-11-29 14:58:54",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-saules-meitas.webp",
+   "used_by": [
+    "lv-saules-meitas"
+   ],
+   "commons_file": "Latvian maid by Brotze.jpg",
+   "author": "Johann Christoph Brotze",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Latvian_maid_by_Brotze.jpg",
+   "date": "2010-07-12",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-signs.webp",
+   "used_by": [
+    "lv-signs"
+   ],
+   "commons_file": "Lielvārdes jostas fragments - panoramio.jpg",
+   "author": "Laima Gūtmane (simka…",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lielv%C4%81rdes_jostas_fragments_-_panoramio.jpg",
+   "date": "Taken on 11 July 2008",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-sumpurni.webp",
+   "used_by": [
+    "lv-sumpurni"
+   ],
+   "commons_file": "Page 46 of Story of geographical discovery (Jacobs).png",
+   "author": "Author not named (in Joseph Jacobs, 1915)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Page_46_of_Story_of_geographical_discovery_(Jacobs).png",
+   "date": "1916, c1915",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-sun-tree.webp",
+   "used_by": [
+    "lv-sun-tree"
+   ],
+   "commons_file": "Lake Araisi, Latvia (15603914750).jpg",
+   "author": "Liga Eglite from Cesis, Latvia",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Araisi,_Latvia_(15603914750).jpg",
+   "date": "2014-10-18 08:14",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-udens-mate.webp",
+   "used_by": [
+    "lv-udens-mate"
+   ],
+   "commons_file": "Rudņa river.jpg",
+   "author": "alinco_fan",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rud%C5%86a_river.jpg",
+   "date": "Unknown date",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-uguns-mate.webp",
+   "used_by": [
+    "lv-uguns-mate"
+   ],
+   "commons_file": "Pūdeles iedegšana.jpg",
+   "author": "Heinrihsons",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:P%C5%ABdeles_iedeg%C5%A1ana.jpg",
+   "date": "2014-06-23",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-usins.webp",
+   "used_by": [
+    "lv-usins"
+   ],
+   "commons_file": "Лето - panoramio (17).jpg",
+   "author": "alinco_fan",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D1%82%D0%BE_-_panoramio_(17).jpg",
+   "date": "14 June 2012 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-vadatajs.webp",
+   "used_by": [
+    "lv-vadatajs"
+   ],
+   "commons_file": "The mist is just playing with the sunrise here (45073207764).jpg",
+   "author": "Rojs Rozentāls from Riga, Latvia",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_mist_is_just_playing_with_the_sunrise_here_(45073207764).jpg",
+   "date": "2018-09-16 07:09",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-veja-mate.webp",
+   "used_by": [
+    "lv-veja-mate"
+   ],
+   "commons_file": "Kolka Kolkarags 05.JPG",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kolka_Kolkarags_05.JPG",
+   "date": "2014-05-13 17:35:43",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-veli.webp",
+   "used_by": [
+    "lv-veli"
+   ],
+   "commons_file": "- panoramio (4710).jpg",
+   "author": "Paul Berzinn",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:-_panoramio_(4710).jpg",
+   "date": "Taken on 11 April 2010",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-velns.webp",
+   "used_by": [
+    "lv-velns"
+   ],
+   "commons_file": "Voļģu velnakmens.jpg",
+   "author": "Romualdsb",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vo%C4%BC%C4%A3u_velnakmens.jpg",
+   "date": "2010-08-17 14:24:56",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-velu-mate.webp",
+   "used_by": [
+    "lv-velu-mate"
+   ],
+   "commons_file": "Priedes cena.jpg",
+   "author": "Karlisjm",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Priedes_cena.jpg",
+   "date": "Taken on 13 July 2020, 05:50:20",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-vilkacis.webp",
+   "used_by": [
+    "lv-vilkacis"
+   ],
+   "commons_file": "Two wolves eating carcass in Kuhmo 07-2013. HD SDR 02.png",
+   "author": "Jukka Lämsä",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Two_wolves_eating_carcass_in_Kuhmo_07-2013._HD_SDR_02.png",
+   "date": "2021-11-08",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-vinsaule.webp",
+   "used_by": [
+    "lv-vinsaule"
+   ],
+   "commons_file": "Evening - panoramio - Ainars Brūvelis (2).jpg",
+   "author": "Ainars Brūvelis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Evening_-_panoramio_-_Ainars_Br%C5%ABvelis_(2).jpg",
+   "date": "Taken on 30 May 2009",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-zalktis.webp",
+   "used_by": [
+    "lv-zalktis"
+   ],
+   "commons_file": "Ringelnatter I.jpg",
+   "author": "GreenieII",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ringelnatter_I.jpg",
+   "date": "1 May 2017, 13:20:47",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-zemes-mate.webp",
+   "used_by": [
+    "lv-zemes-mate"
+   ],
+   "commons_file": "Zemgales āres. Fields at Zemgale. September, 2012 - Ivars Indāns - Panoramio.jpg",
+   "author": "Ivars Indāns",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zemgales_%C4%81res._Fields_at_Zemgale._September,_2012_-_Ivars_Ind%C4%81ns_-_Panoramio.jpg",
+   "date": "16 September 2012 (upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "lv-zilaiskalns-photo.webp",
+   "used_by": [
+    "lv-zilaiskalns"
+   ],
+   "commons_file": "Zilaiskalns - Guntars Mednis - Panoramio.jpg",
+   "author": "Guntars Mednis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zilaiskalns_-_Guntars_Mednis_-_Panoramio.jpg",
+   "date": "23 September 2011 (upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-auschauts.webp",
+   "used_by": [
+    "pr-auschauts"
+   ],
+   "commons_file": "Flowers Velichovky Hypericum perforatum.jpg",
+   "author": "MOs810",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Flowers_Velichovky_Hypericum_perforatum.jpg",
+   "date": "2019-07-02 09:31:41",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-autrimpus.webp",
+   "used_by": [
+    "pr-autrimpus"
+   ],
+   "commons_file": "Palanga. Wellen (2).jpg",
+   "author": "Inga Tomane",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palanga._Wellen_(2).jpg",
+   "date": "2017-07-21 20:23:03",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-bardoayts.webp",
+   "used_by": [
+    "pr-bardoayts"
+   ],
+   "commons_file": "Kurenkahn mit Wimpel (2011).JPG",
+   "author": "Brunswyk",
+   "licence": "CC BY-SA 3.0 de",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kurenkahn_mit_Wimpel_(2011).JPG",
+   "date": "2011-08",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-barstucke.webp",
+   "used_by": [
+    "pr-barstucke"
+   ],
+   "commons_file": "Atlas roslin pl Bez czarny 1362 7861.jpg",
+   "author": "Marek Kluszczyński",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Bez_czarny_1362_7861.jpg",
+   "date": "2019-05-10",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-curche.webp",
+   "used_by": [
+    "pr-curche"
+   ],
+   "commons_file": "Wieniec Muzeum Etnograficzne w Warszawie 2015-02-28.jpg",
+   "author": "Agnieszka Kwiecień, Nova",
+   "licence": "CC BY-SA 3.0 pl",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Wieniec_Muzeum_Etnograficzne_w_Warszawie_2015-02-28.jpg",
+   "date": "2015-02-28",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-deiws.webp",
+   "used_by": [
+    "pr-deiws"
+   ],
+   "commons_file": "Palanga. Sunset (5).jpg",
+   "author": "Inga Tomane",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palanga._Sunset_(5).jpg",
+   "date": "2017-07-10 22:15:35",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-goat-offering.webp",
+   "used_by": [
+    "pr-goat-offering",
+    "yo-sudovian-gods"
+   ],
+   "commons_file": "Sudovian Book - sacrifice of goat.jpg",
+   "author": "Unknown author",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sudovian_Book_-_sacrifice_of_goat.jpg",
+   "date": "16 th century",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-grunau-triad.webp",
+   "used_by": [
+    "pr-grunau-triad",
+    "pr-romowe"
+   ],
+   "commons_file": "Romuva sanctuary.jpg",
+   "author": "Christoph Hartknoch",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Romuva_sanctuary.jpg",
+   "date": "1684",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-krivule.webp",
+   "used_by": [
+    "pr-krivule"
+   ],
+   "commons_file": "Kriwe by Matthäus Prätorius.JPG",
+   "author": "Matthäus Prätorius (c. 1635 – c. 1704)",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kriwe_by_Matth%C3%A4us_Pr%C3%A4torius.JPG",
+   "date": "17 th century",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-list-1530.webp",
+   "used_by": [
+    "pr-list-1530"
+   ],
+   "commons_file": "Bockheiligung.jpg",
+   "author": "Christoph Hartknoch",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bockheiligung.jpg",
+   "date": "1684",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-markopole.webp",
+   "used_by": [
+    "pr-markopole"
+   ],
+   "commons_file": "Atlas roslin pl Bez czarny 683 7861.jpg",
+   "author": "Joanna Boisse",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Bez_czarny_683_7861.jpg",
+   "date": "2019-05-10",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-occopirmus.webp",
+   "used_by": [
+    "pr-occopirmus"
+   ],
+   "commons_file": "Lazdininkai windmill silhouette at night.jpg",
+   "author": "Topperis",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lazdininkai_windmill_silhouette_at_night.jpg",
+   "date": "Taken on 21 April 2023, 23:23:02",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-pergrubrius.webp",
+   "used_by": [
+    "pr-pergrubrius"
+   ],
+   "commons_file": "Atlas roslin pl Brzoza brodawkowata 3439 6470.jpg",
+   "author": "Joanna Boisse",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Brzoza_brodawkowata_3439_6470.jpg",
+   "date": "2019-05-10",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-perkuns.webp",
+   "used_by": [
+    "pr-patollo",
+    "pr-perkuns",
+    "pr-potrimpus"
+   ],
+   "commons_file": "Prussian gods (Peckols, Perkunas, Potrimpo).jpg",
+   "author": "Caspar Hennenberger / After Simon Grunau",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Prussian_gods_(Peckols,_Perkunas,_Potrimpo).jpg",
+   "date": "1584",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-pilnitis.webp",
+   "used_by": [
+    "pr-pilnitis"
+   ],
+   "commons_file": "Rye DSC 4530 b.jpg",
+   "author": "Alupus",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rye_DSC_4530_b.jpg",
+   "date": "2011-06-27",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-pocols.webp",
+   "used_by": [
+    "pr-pocols"
+   ],
+   "commons_file": "Шпакі. Камяні на яцьвяскім пахаваньні — Špaki.Jpeg",
+   "author": "Renessaince",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BF%D0%B0%D0%BA%D1%96._%D0%9A%D0%B0%D0%BC%D1%8F%D0%BD%D1%96_%D0%BD%D0%B0_%D1%8F%D1%86%D1%8C%D0%B2%D1%8F%D1%81%D0%BA%D1%96%D0%BC_%D0%BF%D0%B0%D1%85%D0%B0%D0%B2%D0%B0%D0%BD%D1%8C%D0%BD%D1%96_%E2%80%94_%C5%A0paki.Jpeg",
+   "date": "2012-08-04 13:41:08",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-puschkaits.webp",
+   "used_by": [
+    "pr-puschkaits"
+   ],
+   "commons_file": "Holunder Grunewald LSG-38.jpg",
+   "author": "IgorCalzone1",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Holunder_Grunewald_LSG-38.jpg",
+   "date": "2024-05-10 19:41:47",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-rambynas-photo.webp",
+   "used_by": [
+    "pr-rambynas"
+   ],
+   "commons_file": "Lithuania Rambynas hill.jpg",
+   "author": "Wojsyl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuania_Rambynas_hill.jpg",
+   "date": "Taken on 12 June 2005",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-rambynas.webp",
+   "used_by": [
+    "pr-rambynas"
+   ],
+   "commons_file": "Rambynas - sacred place of Lithuanians, the illustration by Eduard Gisevius, ca. 1835.jpg",
+   "author": "Eduard Gisevius",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rambynas_-_sacred_place_of_Lithuanians,_the_illustration_by_Eduard_Gisevius,_ca._1835.jpg",
+   "date": "1835",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-road-of-dead.webp",
+   "used_by": [
+    "pr-road-of-dead"
+   ],
+   "commons_file": "Lithuanian religion. Map of the influence of highest priest of Prussians and Lithuanians by Matthaeus Praetorius, Deliciae Prussicae, oder Preussische Schaubühne, 1691.png",
+   "author": "Matthaeus Praetorius",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuanian_religion._Map_of_the_influence_of_highest_priest_of_Prussians_and_Lithuanians_by_Matthaeus_Praetorius,_Deliciae_Prussicae,_oder_Preussische_Schaub%C3%BChne,_1691.png",
+   "date": "1691",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-stone-babas.webp",
+   "used_by": [
+    "pr-stone-babas"
+   ],
+   "commons_file": "Prussian Hag.JPG",
+   "author": "WereSpielChequers",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Prussian_Hag.JPG",
+   "date": "2010-07-09",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-swayxtix.webp",
+   "used_by": [
+    "pr-swayxtix"
+   ],
+   "commons_file": "Den kuriske landtunge Curonian Spit (54171037712).jpg",
+   "author": "Harald Groven from Tromsø, Norway",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Den_kuriske_landtunge_Curonian_Spit_(54171037712).jpg",
+   "date": "2024-11-29 12:47",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-truso-house.webp",
+   "used_by": [
+    "pr-truso"
+   ],
+   "commons_file": "Truso rekonstrukcja chaty.jpg",
+   "author": "Aleksander Durkiewicz",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Truso_rekonstrukcja_chaty.jpg",
+   "date": "2020-01-30 13:27:53",
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "pr-truso-map.webp",
+   "used_by": [
+    "pr-truso"
+   ],
+   "commons_file": "A Map of Europe for the Illustration of King Alfred's Anglo-Saxon translation of Orosius. Engraved by J. Bayly.jpg",
+   "author": "Johann Reinhold and Georg Forster",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_Map_of_Europe_for_the_Illustration_of_King_Alfred%27s_Anglo-Saxon_translation_of_Orosius._Engraved_by_J._Bayly.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "pr-widewuto-flag.webp",
+   "used_by": [
+    "pr-widewuto-flag"
+   ],
+   "commons_file": "Hartk-vaidev-veliav.jpg",
+   "author": "Christoph Hartknoch",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hartk-vaidev-veliav.jpg",
+   "date": "1684",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "pr-wurschayto.webp",
+   "used_by": [
+    "pr-wurschayto"
+   ],
+   "commons_file": "Naujasėdžių ąžuolai.JPG",
+   "author": "Hugo.arg",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Naujas%C4%97d%C5%BEi%C5%B3_%C4%85%C5%BEuolai.JPG",
+   "date": "2023-06-20",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-aitvaras.webp",
+   "used_by": [
+    "sa-aitvaras"
+   ],
+   "commons_file": "Tähesadu 2016 - Meteor shower 2016.jpg",
+   "author": "Kristian Pikner",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:T%C3%A4hesadu_2016_-_Meteor_shower_2016.jpg",
+   "date": "2016-08-10 00:48:01",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-alabathis.webp",
+   "used_by": [
+    "sa-alabathis"
+   ],
+   "commons_file": "104 Musée du Léon.jpg",
+   "author": "Moreau.henri",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:104_Mus%C3%A9e_du_L%C3%A9on.jpg",
+   "date": "2016-09-10 16:22:00",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-algis.webp",
+   "used_by": [
+    "sa-algis"
+   ],
+   "commons_file": "Kranich63ib.jpg",
+   "author": "PeterRohrbeck",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kranich63ib.jpg",
+   "date": "2016-05-22",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-apideme.webp",
+   "used_by": [
+    "sa-apideme"
+   ],
+   "commons_file": "Open-Air Museum of Lithuania 22.jpg",
+   "author": "Derbrauni",
+   "licence": "CC BY 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Open-Air_Museum_of_Lithuania_22.jpg",
+   "date": "2023-06-21 12:06:12",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-audros.webp",
+   "used_by": [
+    "sa-audros"
+   ],
+   "commons_file": "Witkiewicz Baltic in Palanga.jpg",
+   "author": "Stanisław Witkiewicz",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Witkiewicz_Baltic_in_Palanga.jpg",
+   "date": "1885",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-aukstejas.webp",
+   "used_by": [
+    "sa-aukstejas"
+   ],
+   "commons_file": "Riešės piliakalnis.JPG",
+   "author": "Šarūnas Šimkus-Kalvaitis",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rie%C5%A1%C4%97s_piliakalnis.JPG",
+   "date": "2015-04-17",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-ausra.webp",
+   "used_by": [
+    "sa-ausra"
+   ],
+   "commons_file": "Bridvaišis - panoramio.jpg",
+   "author": "Renatas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bridvai%C5%A1is_-_panoramio.jpg",
+   "date": "Taken on 24 June 2011",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-austeja.webp",
+   "used_by": [
+    "sa-austeja"
+   ],
+   "commons_file": "Bienen auf Honigwabe (cropped).jpg",
+   "author": "Axel Hindemith",
+   "licence": "CC0",
+   "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bienen_auf_Honigwabe_(cropped).jpg",
+   "date": "taken circa 1995",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-bentis.webp",
+   "used_by": [
+    "sa-bentis"
+   ],
+   "commons_file": "Kvartaline1 Ubagyno miske, 2005-08-23 resize resize.JPG",
+   "author": "Algirdas at Lithuanian Wikipedia",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kvartaline1_Ubagyno_miske,_2005-08-23_resize_resize.JPG",
+   "date": "3 January 2006 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-bezleja.webp",
+   "used_by": [
+    "sa-bezleja"
+   ],
+   "commons_file": "Klaipeda (122).jpg",
+   "author": "SofiRussia",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Klaipeda_(122).jpg",
+   "date": "2013-08-06",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-birute-chapel.webp",
+   "used_by": [
+    "sa-birute"
+   ],
+   "commons_file": "Birutės kalnas.JPG",
+   "author": "Karmen",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Birut%C4%97s_kalnas.JPG",
+   "date": "27 May 2009 (original upload date)",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-birute-hill.webp",
+   "used_by": [
+    "sa-birute"
+   ],
+   "commons_file": "Birute Hill.jpg",
+   "author": "Julius",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Birute_Hill.jpg",
+   "date": null,
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-breksta.webp",
+   "used_by": [
+    "sa-breksta"
+   ],
+   "commons_file": "Palanga, Lithuania - panoramio (15).jpg",
+   "author": "biovital",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Palanga,_Lithuania_-_panoramio_(15).jpg",
+   "date": "Taken on 10 July 2010",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-bubilas.webp",
+   "used_by": [
+    "sa-bubilas"
+   ],
+   "commons_file": "Barć pszczela.jpg",
+   "author": "Amikosik",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bar%C4%87_pszczela.jpg",
+   "date": "2011-08-18",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-budintoja.webp",
+   "used_by": [
+    "sa-budintoja"
+   ],
+   "commons_file": "A rooster in nature.jpg",
+   "author": "Filo gèn'",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_rooster_in_nature.jpg",
+   "date": "2020-04-14 15:38:23",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-datanus.webp",
+   "used_by": [
+    "sa-datanus"
+   ],
+   "commons_file": "Lithuanian bread with Sunflowers.jpg",
+   "author": "Bearas",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuanian_bread_with_Sunflowers.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-derintojas.webp",
+   "used_by": [
+    "sa-derintojas"
+   ],
+   "commons_file": "Ølkrus, Norsk Folkemuseum, NF.1923-0194, bilde 2.jpg",
+   "author": "Norwegian Museum of Cultural History",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C3%98lkrus,_Norsk_Folkemuseum,_NF.1923-0194,_bilde_2.jpg",
+   "date": "circa 1923",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-dugnai.webp",
+   "used_by": [
+    "sa-dugnai"
+   ],
+   "commons_file": "Hammerherrn-Lunz 1866.JPG",
+   "author": "Karl Gruber",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Hammerherrn-Lunz_1866.JPG",
+   "date": "2017-06-22",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-ezagulis.webp",
+   "used_by": [
+    "sa-ezagulis"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 33.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_33.jpg",
+   "date": "2019-05-30 16:44:55",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-ezerinis.webp",
+   "used_by": [
+    "sa-ezerinis"
+   ],
+   "commons_file": "Lithuania Plateliai lake.jpg",
+   "author": "Wojsyl",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuania_Plateliai_lake.jpg",
+   "date": "18 June 2005 (according to Exif data)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-family-gods.webp",
+   "used_by": [
+    "sa-family-gods"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 58.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_58.jpg",
+   "date": "2019-05-30 16:58:43",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-gardunytis.webp",
+   "used_by": [
+    "sa-gardunytis"
+   ],
+   "commons_file": "Dūkštų sen., Lithuania - panoramio (179).jpg",
+   "author": "VietovesLt",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:D%C5%ABk%C5%A1t%C5%B3_sen.,_Lithuania_-_panoramio_(179).jpg",
+   "date": "Taken on 23 June 2014",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-gondu.webp",
+   "used_by": [
+    "sa-gondu"
+   ],
+   "commons_file": "Ruta graveolens 2.jpg",
+   "author": "Franz Xaver",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ruta_graveolens_2.jpg",
+   "date": "2012-06-07",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-karvaitis.webp",
+   "used_by": [
+    "sa-karvaitis"
+   ],
+   "commons_file": "Žagare - panoramio - Laima Gūtmane (simka….jpg",
+   "author": "Laima Gūtmane (simka…",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C5%BDagare_-_panoramio_-_Laima_G%C5%ABtmane_(simka%E2%80%A6.jpg",
+   "date": "Taken on 27 August 2016",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-kaukai.webp",
+   "used_by": [
+    "sa-kaukai"
+   ],
+   "commons_file": "Klaipėda Kopgalis muzea bieno - grenejo.jpg",
+   "author": "ThomasPusch",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Klaip%C4%97da_Kopgalis_muzea_bieno_-_grenejo.jpg",
+   "date": "21 February 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-kerpycius.webp",
+   "used_by": [
+    "sa-kerpycius"
+   ],
+   "commons_file": "PolytrichumSpec2.jpg",
+   "author": "Christian Fischer",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:PolytrichumSpec2.jpg",
+   "date": "2010-08-21",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-kirnis.webp",
+   "used_by": [
+    "sa-kirnis"
+   ],
+   "commons_file": "Prunus cerasus višeň obecná 1.jpg",
+   "author": "Karelj",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Prunus_cerasus_vi%C5%A1e%C5%88_obecn%C3%A1_1.jpg",
+   "date": "2011-04",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-kremata.webp",
+   "used_by": [
+    "sa-kremata"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 50.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_50.jpg",
+   "date": "2019-05-30 16:55:50",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-krikstas.webp",
+   "used_by": [
+    "sa-krikstas"
+   ],
+   "commons_file": "Preilos etnografinės kapinės.JPG",
+   "author": "Vilensija",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Preilos_etnografin%C4%97s_kapin%C4%97s.JPG",
+   "date": "2013-08-06",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-krukis.webp",
+   "used_by": [
+    "sa-krukis"
+   ],
+   "commons_file": "Verpelét kovácsműhely.jpg",
+   "author": "Zemszo",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Verpel%C3%A9t_kov%C3%A1csm%C5%B1hely.jpg",
+   "date": "2016-09-03",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-lasicki-gods.webp",
+   "used_by": [
+    "sa-lasicki-gods"
+   ],
+   "commons_file": "Jan Łasicki - De Diis Samagitarum (1868 edition) title page.jpg",
+   "author": "Jan Łasicki",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Jan_%C5%81asicki_-_De_Diis_Samagitarum_(1868_edition)_title_page.jpg",
+   "date": "1868",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-laukpatis.webp",
+   "used_by": [
+    "sa-laukpatis"
+   ],
+   "commons_file": "02019 0705 (2) Rekonstruktion eines Hackenpflugs mit einer Pflugschar, Krakau.jpg",
+   "author": "Silar",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:02019_0705_(2)_Rekonstruktion_eines_Hackenpflugs_mit_einer_Pflugschar,_Krakau.jpg",
+   "date": "2016-11-14 15:31:22",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-lazdona.webp",
+   "used_by": [
+    "sa-lazdona"
+   ],
+   "commons_file": "(ms) Corylus avellana 11.jpg",
+   "author": "Hladac",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:(ms)_Corylus_avellana_11.jpg",
+   "date": "2021-03-06",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-ligicius.webp",
+   "used_by": [
+    "sa-ligicius"
+   ],
+   "commons_file": "A NORWEGIAN BURR-BIRCH TANKARD.jpg",
+   "author": "Hardyplants",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_NORWEGIAN_BURR-BIRCH_TANKARD.jpg",
+   "date": "2018-09-03 18:09:33",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-luibegeldas.webp",
+   "used_by": [
+    "sa-luibegeldas"
+   ],
+   "commons_file": "Acorns of Quercus robur, Eichel der Stieleiche 11.JPG",
+   "author": "böhringer friedrich",
+   "licence": "CC BY-SA 3.0 at",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Acorns_of_Quercus_robur,_Eichel_der_Stieleiche_11.JPG",
+   "date": "2012-09-21",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-matergabia.webp",
+   "used_by": [
+    "sa-matergabia"
+   ],
+   "commons_file": "Lithuanian Bread with Seeds.jpg",
+   "author": "Bearas",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lithuanian_Bread_with_Seeds.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-medvegalis-air.webp",
+   "used_by": [
+    "sa-medvegalis"
+   ],
+   "commons_file": "Medvegalio kalnas 20100705.jpg",
+   "author": "Watas Arunas Gineitis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Medvegalio_kalnas_20100705.jpg",
+   "date": "2010-07-05",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-medvegalis.webp",
+   "used_by": [
+    "sa-medvegalis"
+   ],
+   "commons_file": "Medvegalis.jpg",
+   "author": "Qwarc at Lithuanian Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Medvegalis.jpg",
+   "date": "19 June 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-numeias.webp",
+   "used_by": [
+    "sa-numeias"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 27.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_27.jpg",
+   "date": "2019-05-30 16:43:47",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-orthus.webp",
+   "used_by": [
+    "sa-orthus"
+   ],
+   "commons_file": "Plateliu ezeras.Zem.2007-08-06.jpg",
+   "author": "Algėrds at Wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Plateliu_ezeras.Zem.2007-08-06.jpg",
+   "date": "2 October 2007 (original upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-perkunatete.webp",
+   "used_by": [
+    "sa-perkunatete"
+   ],
+   "commons_file": "Totoriškių ežeras vakare.JPG",
+   "author": "Šarūnas Šimkus",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Totori%C5%A1ki%C5%B3_e%C5%BEeras_vakare.JPG",
+   "date": "2015-06-13",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-pesseias.webp",
+   "used_by": [
+    "sa-pesseias"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 38.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_38.jpg",
+   "date": "2019-05-30 16:47:12",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-pizius.webp",
+   "used_by": [
+    "sa-pizius"
+   ],
+   "commons_file": "Ancient days in Merkinė, a woman and a man dressed up in Dzūkija national clothes, photographed in the town square, 1935, Merkinė, Lithuania.jpg",
+   "author": "unknown",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ancient_days_in_Merkin%C4%97,_a_woman_and_a_man_dressed_up_in_Dz%C5%ABkija_national_clothes,_photographed_in_the_town_square,_1935,_Merkin%C4%97,_Lithuania.jpg",
+   "date": "1935",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-polengabia.webp",
+   "used_by": [
+    "sa-polengabia"
+   ],
+   "commons_file": "Gluehende Kohle (CloseUp) 001.JPG",
+   "author": "Andreas Fink",
+   "licence": "CC BY-SA 2.5",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Gluehende_Kohle_(CloseUp)_001.JPG",
+   "date": "2006-07-29",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-prigirstytis.webp",
+   "used_by": [
+    "sa-prigirstytis"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 35.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_35.jpg",
+   "date": "2019-05-30 16:45:14",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-priparsis.webp",
+   "used_by": [
+    "sa-priparsis"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 42.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_42.jpg",
+   "date": "2019-05-30 16:51:56",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-ragaina.webp",
+   "used_by": [
+    "sa-ragaina"
+   ],
+   "commons_file": "Varnabūdės giria, 2.JPG",
+   "author": "Šarūnas Šimkus",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Varnab%C5%ABd%C4%97s_giria,_2.JPG",
+   "date": "2018-08-19",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-ratainycia.webp",
+   "used_by": [
+    "sa-ratainycia"
+   ],
+   "commons_file": "Les races chevalines BHL22833207 (cropped).jpg",
+   "author": "N. Bunin, in Les races chevalines",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:Les_races_chevalines_BHL22833207_(cropped).jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-raugo-zemepatis.webp",
+   "used_by": [
+    "sa-raugo-zemepatis"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 52.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_52.jpg",
+   "date": "2019-05-30 16:56:23",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-satrija-hill.webp",
+   "used_by": [
+    "sa-satrija"
+   ],
+   "commons_file": "Šatrijos piliakalnis.jpg",
+   "author": "Sigiuks",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0atrijos_piliakalnis.jpg",
+   "date": "10 June 2007 (original upload date)",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-silinytis.webp",
+   "used_by": [
+    "sa-silinytis"
+   ],
+   "commons_file": "Degučių sen., Lithuania - panoramio (160).jpg",
+   "author": "VietovesLt",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Degu%C4%8Di%C5%B3_sen.,_Lithuania_-_panoramio_(160).jpg",
+   "date": "Taken on 29 August 2014",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-srutis.webp",
+   "used_by": [
+    "sa-srutis"
+   ],
+   "commons_file": "Plantefarget garn.jpg",
+   "author": "Monica Ferreira Ask",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Plantefarget_garn.jpg",
+   "date": "2023-07-02 15:28:33",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-tavalas.webp",
+   "used_by": [
+    "sa-tavalas"
+   ],
+   "commons_file": "Zuiderzeemuseum Enkhuizen - Smederij.jpg",
+   "author": "Uberprutser",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Zuiderzeemuseum_Enkhuizen_-_Smederij.jpg",
+   "date": "2014-09-19 16:52:52",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-trotytojas.webp",
+   "used_by": [
+    "sa-trotytojas"
+   ],
+   "commons_file": "2013-06-12 23-01-22-braises.jpg",
+   "author": "Thomas Bresson",
+   "licence": "CC BY 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2013-06-12_23-01-22-braises.jpg",
+   "date": "2013-06-12 23:01:22",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-ublanycia.webp",
+   "used_by": [
+    "sa-ublanycia"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 44.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_44.jpg",
+   "date": "2019-05-30 16:52:32",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-uzpelene.webp",
+   "used_by": [
+    "sa-uzpelene"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 51.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_51.jpg",
+   "date": "2019-05-30 16:56:07",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-vaizgantas.webp",
+   "used_by": [
+    "sa-vaizgantas"
+   ],
+   "commons_file": "Field of flax (nick-od) 2.jpg",
+   "author": "nickodoherty",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Field_of_flax_(nick-od)_2.jpg",
+   "date": "2009-06-21 14:58",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-valgina.webp",
+   "used_by": [
+    "sa-valgina"
+   ],
+   "commons_file": "Karvių banda Jonavos rajone.JPG",
+   "author": "Bearas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Karvi%C5%B3_banda_Jonavos_rajone.JPG",
+   "date": "2012-04-17",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-veliona.webp",
+   "used_by": [
+    "sa-veliona"
+   ],
+   "commons_file": "Rumšiškes Lietuvos Liaudies Buities Muziejus Žemaitija 28.jpg",
+   "author": "Zairon",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rum%C5%A1i%C5%A1kes_Lietuvos_Liaudies_Buities_Muziejus_%C5%BDemaitija_28.jpg",
+   "date": "2019-05-30 16:43:57",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-warpulis.webp",
+   "used_by": [
+    "sa-warpulis"
+   ],
+   "commons_file": "Mammatus clouds in Lithuania.jpg",
+   "author": "Monikamat",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mammatus_clouds_in_Lithuania.jpg",
+   "date": "2019-07-06",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sa-zemininkas.webp",
+   "used_by": [
+    "sa-zemininkas"
+   ],
+   "commons_file": "Lit. Freilichtmuseum Interieur.jpg",
+   "author": "Barnos",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lit._Freilichtmuseum_Interieur.jpg",
+   "date": "2022-11-12 17:45:54",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "se-selpils-photo.webp",
+   "used_by": [
+    "se-selpils"
+   ],
+   "commons_file": "Sēlpils pilskalns un viduslaiku pils.jpg",
+   "author": "Evita wiki",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:S%C4%93lpils_pilskalns_un_viduslaiku_pils.jpg",
+   "date": "2017-09-16 15:29:26",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "se-selpils.webp",
+   "used_by": [
+    "se-selpils"
+   ],
+   "commons_file": "SAPUNOV(1893) -71- p579.jpg",
+   "author": "A. Sapunov (1893), British Library Mechanical Curator collection",
+   "licence": "Public domain",
+   "licence_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:SAPUNOV(1893)_-71-_p579.jpg",
+   "date": "1893",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sg-mezotne-photo.webp",
+   "used_by": [
+    "sg-mezotne"
+   ],
+   "commons_file": "Mezotne castle mound , view from Mezotne palace - ainars brūvelis - Panoramio.jpg",
+   "author": "ainars brūvelis",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mezotne_castle_mound_,_view_from_Mezotne_palace_-_ainars_br%C5%ABvelis_-_Panoramio.jpg",
+   "date": "23 September 2007 (upload date)",
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "sg-tervete-hill.webp",
+   "used_by": [
+    "sg-tervete"
+   ],
+   "commons_file": "2010 09 04 7Tervete37.JPG",
+   "author": "Rimantas Lazdynas",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:2010_09_04_7Tervete37.JPG",
+   "date": "2010-09-04",
+   "retrieved": "2026-12-26",
+   "changes": "cropped, resized, saved as WebP"
+  },
+  {
+   "file": "yo-szurpily-hill.webp",
+   "used_by": [
+    "yo-szurpily"
+   ],
+   "commons_file": "Šiurpilio piliakalnis iš pietų.jpg",
+   "author": "Donatas Vertelka",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0iurpilio_piliakalnis_i%C5%A1_piet%C5%B3.jpg",
+   "date": "21 May 2023 (original upload date)",
+   "retrieved": "2026-12-27",
+   "changes": "resized, saved as WebP"
+  },
+  {
+   "file": "yo-szwajcaria-photo.webp",
+   "used_by": [
+    "yo-szwajcaria"
+   ],
+   "commons_file": "Cmentarzysko Jacwingow, Suwalszczyzna, Aug 2004 A.jpg",
+   "author": "Przemysław 'Blueshade' Idzkiewicz",
+   "licence": "CC BY-SA 1.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/1.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Cmentarzysko_Jacwingow,_Suwalszczyzna,_Aug_2004_A.jpg",
+   "date": null,
+   "retrieved": "2026-12-26",
+   "changes": "resized, saved as WebP"
+  }
+ ]
+}

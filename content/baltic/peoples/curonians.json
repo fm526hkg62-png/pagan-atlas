@@ -1,0 +1,457 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "curonians",
+  "order": 8,
+  "name": "Curonians",
+  "native": "Kurši",
+  "forms": [
+   "Cori (Rimbert, c. 875)",
+   "Curi, Curland (Adam of Bremen)",
+   "Kúrir (Norse sagas)",
+   "Curones (Henry of Livonia)"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic (with Finnic-speaking neighbours in northern Courland)",
+  "span": "7th century to 1267; the free 'Curonian Kings' keep their grove and customs to the 19th century",
+  "years": [
+   650,
+   1850
+  ],
+  "lands": "The Baltic coast from the Nemunas delta to the Gulf of Riga: western Latvia (Kurzeme) and north-west Lithuania.",
+  "centre": {
+   "lat": 56.6,
+   "lon": 21.6
+  },
+  "summary": "The Curonians were the seafarers of the Balts, rivals and partners of the Vikings, whose fleets raided Denmark and Sweden and whose diviners, Adam of Bremen heard, were consulted from as far away as Spain and Greece. They held out against the Livonian Order until 1267. One group of their free chieftains' descendants, the Curonian Kings of seven villages near Kuldīga, kept their privileges, their sacred grove and a midwinter hunting feast for six hundred years more.",
+  "witnesses": [
+   "Rimbert (c. 875) and the sagas: the Viking-age wars.",
+   "Adam of Bremen (c. 1075): gold, horses and soothsayers.",
+   "Ghillebert de Lannoy (1413): cremation as he heard of it on the spot.",
+   "Reinhold Lubenau (1585) and later visitors: the grove of the Curonian Kings.",
+   "Archaeology: cremation cemeteries with miniature and ritually broken weapons."
+  ],
+  "timeline": [
+   {
+    "when": "c. 650-850",
+    "year": 650,
+    "text": "A Scandinavian colony flourishes at Grobiņa among the Curonians."
+   },
+   {
+    "when": "c. 854",
+    "year": 854,
+    "text": "Danes and then Swedes attack Seeburg and Apulia."
+   },
+   {
+    "when": "c. 1075",
+    "year": 1075,
+    "text": "Adam of Bremen describes Courland's diviners."
+   },
+   {
+    "when": "1230-1267",
+    "year": 1230,
+    "text": "Treaties with the papal legate, risings and final submission to the Livonian Order."
+   },
+   {
+    "when": "1320",
+    "year": 1320,
+    "text": "First surviving charter for the free 'Curonian Kings'."
+   },
+   {
+    "when": "1413",
+    "year": 1413,
+    "text": "Lannoy reports cremation on oak pyres."
+   },
+   {
+    "when": "1585",
+    "year": 1585,
+    "text": "Lubenau visits the sacred grove of the Curonian Kings."
+   }
+  ],
+  "absences": {
+   "god": "No Curonian god is named in the sources. Their descendants shared the gods of the Latvian dainas (Dievs, Pērkons, Laima, the Mothers), described under the Latvians.",
+   "lore": "No account of the world picture of this people survives under their own name. The Cosmos and Lore of their neighbours and kin, named in the summary, shows the world they shared."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      21.0,
+      55.7
+     ],
+     [
+      21.05,
+      56.3
+     ],
+     [
+      21.0,
+      56.8
+     ],
+     [
+      21.4,
+      57.4
+     ],
+     [
+      22.3,
+      57.7
+     ],
+     [
+      22.7,
+      57.3
+     ],
+     [
+      22.6,
+      56.7
+     ],
+     [
+      22.3,
+      56.3
+     ],
+     [
+      21.9,
+      55.9
+     ],
+     [
+      21.4,
+      55.7
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "cu-elka-feast",
+   "cat": "festival",
+   "name": "The midwinter hunt of the Curonian Kings",
+   "line": "Once a year, at midwinter, the free Curonians hunted in their sacred grove, where on every other day not a twig might be broken.",
+   "text": "Reinhold Lubenau visited the Curonian Kings in 1585 and was taken to their holy wood. No one, he was told, might cut or break anything there. At Christmas they hunted in it, and what they took, roe deer and hare, they skinned, roasted and set on a long table with many wax and tallow candles \"for their fathers' and mothers', children's and kinsmen's souls\"; then they ate and drank and drummed on a hollow log, men, women and children dancing round the table all night. Offerings of bread and beer were set out for the dead. Later travellers describe the same grove and feast into the nineteenth century, and the Elka grove of Ķoniņi still stands under protection.",
+   "when": "Midwinter (Christmas, in the 16th-century account)",
+   "describes": "16th-19th century; of older origin",
+   "recorded": "1585",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "midnight",
+   "place": {
+    "name": "The Elka grove at Ķoniņi, Turlava parish, Latvia",
+    "lat": 56.83,
+    "lon": 21.83,
+    "exact": true
+   },
+   "scene": "A snowbound grove of old limes and oaks under winter stars. In a clearing a long plank table carries roast game and dozens of small candles; a man beats a hollow log drum and a ring of people in sheepskins and bright sashes dances round it. Snow falls slowly through the candlelight; the trees stand untouched all around.",
+   "elements": [
+    "site: the inviolable grove, the game laid out with candles for the souls, the log drum and the dance (Lubenau 1585)",
+    "people: dress of the Curonian Kings (later descriptions)",
+    "infill: the layout of the clearing"
+   ],
+   "sources": [
+    "lubenau"
+   ],
+   "scholarship": [
+    "Šturms 1936",
+    "Dunsdorfs 1964",
+    "Vaitkevičius 2004"
+   ],
+   "links": [
+    "cu-elka",
+    "lv-velu-laiks"
+   ],
+   "years": [
+    1500,
+    1900
+   ]
+  },
+  {
+   "id": "cu-elka",
+   "cat": "site",
+   "name": "The Elka grove of Ķoniņi",
+   "forms": [
+    "Elka, Elkas birze (from elks, 'sacred place, idol'; Lithuanian alkas)"
+   ],
+   "line": "A sacred grove kept inviolate by the Curonian Kings from the Middle Ages to the present.",
+   "text": "Elks is the Latvian form of the common Baltic word for a holy place, and \"Elka\" groves, hills and fields are recorded across Courland. The best known belongs to Ķoniņi, the chief village of the Curonian Kings, free peasants whose rights were confirmed by the Livonian Order from 1320. Their grove of limes and oaks was fenced by custom: nothing might be cut or even picked up there, a rule Lubenau recorded in 1585 and visitors confirmed in the nineteenth century. It matches word for word what Dusburg says of Prussian sacred woods, and it survives. A lime of the grove is a protected natural monument.",
+   "describes": "14th-19th century; of older origin",
+   "recorded": "1585; 18th-19th century descriptions",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "Ķoniņi, Turlava parish, Kuldīga district, Latvia",
+    "lat": 56.83,
+    "lon": 21.83,
+    "exact": true
+   },
+   "scene": "A stand of very old limes and oaks on a rise among fields in summer morning light, deadwood lying where it fell, deep moss, flowers in the uncut grass. At the boundary a man removes his cap before entering; a child is stopped from picking up a fallen branch. Light shafts, pollen, birdsong.",
+   "elements": [
+    "site: the grove where nothing may be cut or gathered (Lubenau; later accounts)",
+    "infill: the figures and boundary"
+   ],
+   "sources": [
+    "lubenau",
+    "archaeology: survey of Elka sites in Kurzeme"
+   ],
+   "scholarship": [
+    "Šturms 1936",
+    "Urtāns 1993",
+    "Vaitkevičius 2004"
+   ],
+   "links": [
+    "cu-elka-feast",
+    "pr-sacred-groves",
+    "sa-medvegalis"
+   ],
+   "image": {
+    "file": "Kurische Könige Postkarte.jpg",
+    "shows": "The Curonian Kings on an old postcard.",
+    "relation": "depiction",
+    "licence": "Public domain",
+    "credit": "Unknown authorUnknown author",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Kurische_K%C3%B6nige_Postkarte.jpg",
+    "verified": true
+   },
+   "photo": {
+    "need": "A photograph of the Elka grove (Elku liepa or Elka birzs) at Ķoniņi from Commons; if none exists, commission or locate a freely licensed image."
+   },
+   "years": [
+    1300,
+    1900
+   ]
+  },
+  {
+   "id": "cu-apuole",
+   "cat": "site",
+   "name": "Apuolė",
+   "forms": [
+    "Apulia (Rimbert, c. 875)"
+   ],
+   "line": "The great Curonian hillfort besieged by a Swedish army about 854, the first place in Lithuania named in writing.",
+   "text": "Rimbert relates that the Swedish king Olaf sailed against the Curonians, burned Seeburg, and marched five days inland to Apulia, where fifteen thousand fighting men were gathered. After eight days of fruitless assault the Swedes cast lots to learn which god would help them; the lot favoured Christ, they attacked with new heart, and the defenders offered ransom and hostages. The hillfort stands at the meeting of two streams, with a rampart still eight metres high. Excavations in 1928-32 by Eduards Volters and Birger Nerman found the timber defences and some 150 Scandinavian-type arrowheads lodged in the rampart, the siege itself in the ground.",
+   "describes": "9th century",
+   "recorded": "c. 875; excavated 1928-1932",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "Apuolė hillfort, Skuodas district, Lithuania",
+    "lat": 56.245,
+    "lon": 21.672,
+    "exact": true
+   },
+   "scene": "A massive earth rampart crowned with a log wall above a stream junction, in the amber light of a late summer evening. Defenders line the wall with bows and spears; in the meadow below, the tents and dragon-prowed standards of a Norse army, and a knot of men bent over lots cast on a cloak. Smoke from cooking fires on both sides.",
+   "elements": [
+    "site: the rampart and timber wall; arrowheads in the bank (Nerman and Volters excavations); the siege and the casting of lots (Rimbert)",
+    "people: Curonian and Swedish arms of the 9th century",
+    "infill: the camp layout"
+   ],
+   "sources": [
+    "rimbert ch. 30",
+    "archaeology: Nerman & Volters, Apuolė excavations 1928-1932"
+   ],
+   "scholarship": [
+    "Nerman 1958",
+    "Zabiela 2009"
+   ],
+   "links": [
+    "cu-grobina"
+   ],
+   "image": {
+    "file": "Apuolėspiliakalnis6.JPG",
+    "shows": "Apuolė hillfort.",
+    "relation": "depiction",
+    "licence": "CC BY-SA 3.0",
+    "credit": "Rimantas Lazdynas",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Apuol%C4%97spiliakalnis6.JPG",
+    "verified": true
+   },
+   "photo": {
+    "file": "Apuole10-2009-08-22.jpg",
+    "shows": "Apuolė hillfort today.",
+    "licence": "CC BY-SA 3.0",
+    "credit": "Algirdas at Lithuanian Wikipedia",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Apuole10-2009-08-22.jpg",
+    "verified": true
+   },
+   "years": [
+    800,
+    900
+   ]
+  },
+  {
+   "id": "cu-grobina",
+   "cat": "site",
+   "name": "Grobiņa (Seeburg)",
+   "forms": [
+    "Seeburg (Rimbert)"
+   ],
+   "line": "A Scandinavian trading colony among the Curonians, with barrow fields and a carved picture-stone.",
+   "text": "Around Grobiņa lie a Curonian hillfort and three large cemeteries of the seventh to ninth centuries with some three thousand burials, excavated by Birger Nerman in 1929-30: flat graves of Gotland type and barrows of central Swedish type, the earliest Scandinavian settlement east of the Baltic. In 1987 a Gotlandic picture-stone carved with a ship was found in a barrow. Curonians and incomers lived side by side for two centuries, and the site is very probably the Seeburg that the Danes failed to take and the Swedes burned about 854. The ensemble was inscribed on the UNESCO tentative list as a monument of the Viking Age.",
+   "describes": "7th-9th century",
+   "recorded": "c. 875; excavated 1929-1930 and later",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "Grobiņa, Latvia",
+    "lat": 56.535,
+    "lon": 21.167,
+    "exact": true
+   },
+   "scene": "A field of low grassy barrows beside a slow river at dusk, a timber hillfort beyond. At a fresh mound a carved stone slab showing a ship under sail is being set upright; mourners in Scandinavian and Curonian dress stand together. A violet sky, the river like metal, a single ship drawn up on the bank.",
+   "elements": [
+    "site: barrows, flat graves, the ship picture-stone (Nerman; Petrenko excavations)",
+    "people: Gotlandic and Curonian dress ornaments from the graves",
+    "infill: the funeral gathering"
+   ],
+   "sources": [
+    "rimbert ch. 30",
+    "archaeology: Nerman, Grobiņa excavations 1929-1930; Petrenko 1984-1989"
+   ],
+   "scholarship": [
+    "Nerman 1958",
+    "Petrenko & Urtāns 1995"
+   ],
+   "links": [
+    "cu-apuole",
+    "pr-truso"
+   ],
+   "image": {
+    "need": "A photograph of the Grobiņa picture-stone (Liepāja Museum) from Commons.",
+    "relation": "artifact"
+   },
+   "photo": {
+    "file": "Grobiņa castle ruins (2).jpg",
+    "shows": "Grobiņa today.",
+    "note": "Prefer a photograph of the barrow field if one is on Commons.",
+    "licence": "CC BY-SA 3.0",
+    "credit": "simka",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Grobi%C5%86a_castle_ruins_(2).jpg",
+    "verified": true
+   },
+   "years": [
+    600,
+    900
+   ]
+  },
+  {
+   "id": "cu-diviners",
+   "cat": "rite",
+   "name": "The diviners of Courland",
+   "line": "Every house full of soothsayers, augurs and necromancers, sought out for oracles from the ends of the earth.",
+   "text": "Adam of Bremen, writing from Danish reports about 1075, says of Courland that gold is very plentiful and the horses the best, and that \"all the houses are full of diviners, augurs and necromancers, who are even dressed in monastic habit. Oracles are sought there from the whole world, especially by Spaniards and Greeks.\" The three Latin terms cover telling the future by inspiration, by the flight of birds and by the dead; the \"monastic habit\" suggests a distinctive long robe. Adam's wonder is itself the evidence: across the Baltic, Courland was famous for its seers, as the Finns were in the sagas. Henry of Livonia and the Rhymed Chronicle later show Curonians and their neighbours casting lots before every campaign.",
+   "describes": "11th century",
+   "recorded": "c. 1075",
+   "evidence": [
+    "chronicle"
+   ],
+   "confidence": "well",
+   "quotes": [
+    {
+     "src": "adam",
+     "at": "IV.16",
+     "lang": "Latin",
+     "orig": "divinis, auguribus atque nigromanticis omnes domus sunt plenae",
+     "en": "all the houses are full of diviners, augurs and necromancers",
+     "checked": false
+    }
+   ],
+   "mood": "midnight",
+   "place": {
+    "name": "A coastal settlement near Palanga-Liepāja, Courland",
+    "lat": 56.35,
+    "lon": 21.05,
+    "exact": false
+   },
+   "scene": "The interior of a long timber house by firelight. A seer in a long dark hooded robe sits before the hearth, eyes closed, hands over a bowl of water; foreign merchants in cloaks of eastern cut wait on the benches with gifts. Through the open door, masts on the beach and a sky thick with stars above the sea.",
+   "elements": [
+    "site: diviners in every house, robed like monks, consulted by foreigners (Adam of Bremen IV.16)",
+    "people: Curonian house construction and dress (archaeology)",
+    "infill: the method of divination shown"
+   ],
+   "sources": [
+    "adam IV.16"
+   ],
+   "scholarship": [
+    "Bojtár 1999",
+    "Mugurēvičs 1987"
+   ],
+   "links": [
+    "yo-skomond",
+    "sa-sacrificer"
+   ],
+   "years": [
+    1000,
+    1100
+   ]
+  },
+  {
+   "id": "cu-cremation",
+   "cat": "rite",
+   "name": "The oak pyre and the smoke",
+   "line": "The dead were burned in their finest dress on a pyre of pure oak; if the smoke rose straight, the soul was saved.",
+   "text": "Passing through Courland in the winter of 1413-14, Ghillebert de Lannoy noted that although the Curonians were Christians by force, \"a sect\" among them still had their dead burned instead of buried, \"dressed and adorned each with their best ornaments, in a wood or forest near them, on a fire made of pure oak wood; and they believe that if the smoke goes straight up to heaven the soul is saved, but if it blows aside the soul is lost\". Curonian cemeteries bear him out to the letter: cremation was their rite from the eighth century, and graves of the eleventh to fourteenth centuries are filled with burned ornaments, miniature tools and weapons, and swords bent or broken so that they could follow their owner.",
+   "describes": "8th-15th century",
+   "recorded": "1413-1414",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "quotes": [
+    {
+     "src": "lannoy",
+     "at": "journey of 1413-1414, Courland",
+     "lang": "Middle French",
+     "orig": "et croyent, se la fumière va droit ou ciel, que l'âme est sauvée",
+     "en": "and they believe that if the smoke goes straight up to heaven, the soul is saved",
+     "checked": false
+    }
+   ],
+   "mood": "dusk",
+   "place": {
+    "name": "A forest clearing near Kuldīga, Courland, Latvia",
+    "lat": 56.97,
+    "lon": 21.95,
+    "exact": false
+   },
+   "scene": "A winter clearing in an oak wood at dusk. A pyre of squared oak logs burns steadily; on it a figure wrapped in a blue cloak glinting with bronze. Kinsfolk in furs watch the smoke, which stands in a straight grey column into a still violet sky. A bent sword lies on a cloth beside the pyre.",
+   "elements": [
+    "site: cremation in best dress on oak, the omen of the smoke (Lannoy)",
+    "people: bent swords and burned ornaments (Curonian cremation graves)",
+    "infill: the clearing and mourners"
+   ],
+   "sources": [
+    "lannoy",
+    "archaeology: Curonian cremation cemeteries, 8th-14th century"
+   ],
+   "scholarship": [
+    "Mugurēvičs 1987",
+    "Bliujienė 2011",
+    "Žulkus 2004"
+   ],
+   "links": [
+    "pr-cremation",
+    "lt-ducal-cremation",
+    "lt-sovijus"
+   ],
+   "years": [
+    700,
+    1500
+   ]
+  }
+ ]
+}

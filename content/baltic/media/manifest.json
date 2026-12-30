@@ -1,0 +1,3783 @@
+{
+ "schema": "atlas-media/2",
+ "entries": {
+  "ae-amber": [
+   {
+    "src": "media/ae-amber-photo.webp",
+    "width": 1280,
+    "height": 800,
+    "caption": "The Baltic shore at Svetlogorsk (once Rauschen) on the northern coast of Sambia, the old amber coast, 2017.",
+    "note": "The Yantarny shore lies on the west coast.",
+    "large": {
+     "src": "media/large/ae-amber-photo.webp",
+     "width": 1920,
+     "height": 1200
+    }
+   }
+  ],
+  "ae-mother": [
+   {
+    "src": "media/ae-mother.webp",
+    "width": 1200,
+    "height": 1006,
+    "caption": "Willem Blaeu's map of ancient Germania after Tacitus and Ptolemy (1645), which places the Aestii on the Baltic shore.",
+    "note": "A map of the people who honoured her; no image of the Mother of the Gods is known.",
+    "large": {
+     "src": "media/large/ae-mother.webp",
+     "width": 1920,
+     "height": 1609
+    }
+   }
+  ],
+  "cu-apuole": [
+   {
+    "src": "media/cu-apuole-2016.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Inside the hillfort of Apuolė, ringed by its rampart, 2016."
+   },
+   {
+    "src": "media/cu-apuole-foot.webp",
+    "width": 1200,
+    "height": 919,
+    "caption": "The hillfort of Apuolė, seen from its foot.",
+    "large": {
+     "src": "media/large/cu-apuole-foot.webp",
+     "width": 1786,
+     "height": 1368
+    }
+   }
+  ],
+  "cu-elka": [
+   {
+    "src": "media/cu-elka-photo.webp",
+    "width": 1280,
+    "height": 902,
+    "caption": "The village of the Curonian Kings with its trees, drawn by Wilhelm Siegfried Stavenhagen in the 1860s.",
+    "note": "The grove itself is not identified in the view."
+   }
+  ],
+  "cu-grobina": [
+   {
+    "src": "media/cu-grobina-hill.webp",
+    "width": 1280,
+    "height": 721,
+    "caption": "The hillfort of Grobiņa, called Skabārža kalns, beside the river Ālande, 2016.",
+    "large": {
+     "src": "media/large/cu-grobina-hill.webp",
+     "width": 1920,
+     "height": 1082
+    }
+   }
+  ],
+  "es-aiatar": [
+   {
+    "src": "media/es-aiatar.webp",
+    "width": 869,
+    "height": 665,
+    "caption": "Old-growth forest in Estonia, in a photograph from before 1937.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-companions": [
+   {
+    "src": "media/es-companions.webp",
+    "width": 607,
+    "height": 493,
+    "caption": "Three men on a hilltop: a sketch for \"The Oath of Viru\" by Kristjan Raud, from the Art Museum of Estonia.",
+    "note": "A later artistic work by Raud (1865-1943), not an old image of the two heroes."
+   }
+  ],
+  "es-creation": [
+   {
+    "src": "media/es-creation.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A blackbird's nest with three eggs.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/es-creation.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-ebavere": [
+   {
+    "src": "media/es-ebavere-hill.webp",
+    "width": 1200,
+    "height": 878,
+    "caption": "Winter forest on Ebavere hill, December 2018.",
+    "large": {
+     "src": "media/large/es-ebavere-hill.webp",
+     "width": 1517,
+     "height": 1110
+    }
+   }
+  ],
+  "es-ehaema": [
+   {
+    "src": "media/es-ehaema.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Sunset over the Mädara river in Pärnu County, 2017.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-eksitaja": [
+   {
+    "src": "media/es-eksitaja.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "A forest road in Harku, Estonia.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-eksitaja.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-great-oak": [
+   {
+    "src": "media/es-great-oak.webp",
+    "width": 1280,
+    "height": 936,
+    "caption": "The sacred oak of Võlla, photographed among the corn stooks by Johannes Pääsuke in 1913.",
+    "note": "A real grove tree, shown as an emblem for the oak of the songs."
+   }
+  ],
+  "es-hall": [
+   {
+    "src": "media/es-hall.webp",
+    "width": 889,
+    "height": 550,
+    "caption": "Autumn mist over the hills of Rebasemõisa, Valga County.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-harjapolvlane": [
+   {
+    "src": "media/es-harjapolvlane.webp",
+    "width": 1280,
+    "height": 881,
+    "caption": "Cattle on the coastal meadow at Kassari, Hiiumaa.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-harjapolvlane.webp",
+     "width": 1920,
+     "height": 1322
+    }
+   }
+  ],
+  "es-hiis": [
+   {
+    "src": "media/es-hiis-photo.webp",
+    "width": 1200,
+    "height": 803,
+    "caption": "The sacred grove (hiis) of Maardu in north Estonia, 2009.",
+    "large": {
+     "src": "media/large/es-hiis-photo.webp",
+     "width": 1920,
+     "height": 1285
+    }
+   },
+   {
+    "src": "media/es-hiis.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Ribbons and yarn tied to the oak of the Vana-Vigala hiis, 2015.",
+    "large": {
+     "src": "media/large/es-hiis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-hingeliblikas": [
+   {
+    "src": "media/es-hingeliblikas.webp",
+    "width": 1280,
+    "height": 839,
+    "caption": "A female emperor moth (Saturnia pavonia).",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-ilmatutar": [
+   {
+    "src": "media/es-ilmatutar.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "High rippled clouds (cirrocumulus) over Tartu, 2010.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-jaanipaev": [
+   {
+    "src": "media/es-jaanipaev-swing.webp",
+    "width": 482,
+    "height": 714,
+    "caption": "The village swing at Sadrametsa in south Estonia, 1910. Swings like this were the gathering place of midsummer night."
+   }
+  ],
+  "es-jarvevana": [
+   {
+    "src": "media/es-jarvevana.webp",
+    "width": 960,
+    "height": 720,
+    "caption": "Bog pools in Pärnu County, Estonia.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-jumal": [
+   {
+    "src": "media/es-jumal.webp",
+    "width": 1200,
+    "height": 801,
+    "caption": "The stars wheeling over a forest in Latvia, in a long exposure from August 2016.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-jumal.webp",
+     "width": 1920,
+     "height": 1282
+    }
+   }
+  ],
+  "es-juta": [
+   {
+    "src": "media/es-juta.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Männikjärv, a lake in the Endla nature reserve.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-juta.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-kaali": [
+   {
+    "src": "media/es-kaali-photo.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The main Kaali crater and its lake, August 2005.",
+    "large": {
+     "src": "media/large/es-kaali-photo.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   },
+   {
+    "src": "media/es-kaali-air.webp",
+    "width": 1200,
+    "height": 579,
+    "caption": "The Kaali crater and its lake from above.",
+    "large": {
+     "src": "media/large/es-kaali-air.webp",
+     "width": 2200,
+     "height": 1062
+    }
+   },
+   {
+    "src": "media/es-kaali-trees.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "The rim and inner slope of the main crater.",
+    "large": {
+     "src": "media/large/es-kaali-trees.webp",
+     "width": 2200,
+     "height": 1467
+    }
+   }
+  ],
+  "es-kalevipoeg": [
+   {
+    "src": "media/es-kalevipoeg.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "The hillfort at Salu, Tartu parish, known in folk tradition as Kalevipoeg's bed.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/es-kalevipoeg.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "es-kalm": [
+   {
+    "src": "media/es-kalm.webp",
+    "width": 1200,
+    "height": 797,
+    "caption": "A burial mound under tall trees at Rahumäe, a protected ancient monument.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-kalm.webp",
+     "width": 1920,
+     "height": 1275
+    }
+   }
+  ],
+  "es-katk": [
+   {
+    "src": "media/es-katk.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "An old stone cross in Pühalepa churchyard, Hiiumaa, dated 1838.",
+    "note": "A village grave cross of later date, not a plague cross. Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-kirivoo": [
+   {
+    "src": "media/es-kirivoo.webp",
+    "width": 1280,
+    "height": 854,
+    "caption": "A patterned belt (kirivöö) from Vastseliina, in the Estonian National Museum (ERM A 24:45)."
+   }
+  ],
+  "es-kodukaija": [
+   {
+    "src": "media/es-kodukaija.webp",
+    "width": 1280,
+    "height": 825,
+    "caption": "An Estonian farmyard with its sweep well, early 20th century, photographed by Aadu Treufeldt.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-kodukaija.webp",
+     "width": 1920,
+     "height": 1238
+    }
+   }
+  ],
+  "es-koerakoonlased": [
+   {
+    "src": "media/es-koerakoonlased.webp",
+    "width": 978,
+    "height": 1440,
+    "caption": "A dog-headed man, woodcut from Ulisse Aldrovandi's Monstrorum historia (1642).",
+    "note": "A European book image of the same kind of being, not an Estonian one. Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-koit-hamarik": [
+   {
+    "src": "media/es-koit-hamarik.webp",
+    "width": 1280,
+    "height": 849,
+    "caption": "Noctilucent clouds in the pale midsummer night near the northern tip of Estonia, 2014.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-koit-hamarik.webp",
+     "width": 1920,
+     "height": 1273
+    }
+   }
+  ],
+  "es-kratt": [
+   {
+    "src": "media/es-kratt.webp",
+    "width": 800,
+    "height": 651,
+    "caption": "\"Kratt the Carrier\" by Kristjan Raud, 1927, drawn after Estonian folk legend.",
+    "note": "A later artistic rendering."
+   }
+  ],
+  "es-kulmking": [
+   {
+    "src": "media/es-kulmking.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Saueaugu bog in deep winter, Harju County.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-kulmking.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "es-kuu": [
+   {
+    "src": "media/es-kuu.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A sacred stone on Saaremaa under the moon, 2023.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-kuu.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "es-laurits": [
+   {
+    "src": "media/es-laurits.webp",
+    "width": 528,
+    "height": 600,
+    "caption": "\"The Hearth\" by Kristjan Raud, Art Museum of Estonia.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-leiger": [
+   {
+    "src": "media/es-leiger.webp",
+    "width": 743,
+    "height": 556,
+    "caption": "A figure on a stony shore in the fog, Estonia, 2018.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-libahunt": [
+   {
+    "src": "media/es-libahunt.webp",
+    "width": 1280,
+    "height": 697,
+    "caption": "A wolf running over snow at Kuhmo in eastern Finland.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-libahunt.webp",
+     "width": 1920,
+     "height": 1046
+    }
+   }
+  ],
+  "es-linda": [
+   {
+    "src": "media/es-linda.webp",
+    "width": 1200,
+    "height": 1171,
+    "caption": "\"Linda Carrying a Stone\" by Oskar Kallis, 1917.",
+    "note": "A later artistic rendering after the Kalevipoeg epic."
+   }
+  ],
+  "es-luupainaja": [
+   {
+    "src": "media/es-luupainaja.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The threshing barn of Mihkli farm on Saaremaa.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-luupainaja.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-maa-alused": [
+   {
+    "src": "media/es-maa-alused.webp",
+    "width": 500,
+    "height": 391,
+    "caption": "Mist and mirrored trees on Paukjärv lake, October 2003.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-maaema": [
+   {
+    "src": "media/es-maaema.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The offering lime tree of Sipa with a stone at its foot, 2008.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-maaema.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-majahaldjas": [
+   {
+    "src": "media/es-majahaldjas.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "A hollowed offering stone at Uugla in western Estonia.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-majahaldjas.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-majauss": [
+   {
+    "src": "media/es-majauss.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A grass snake (Natrix natrix) with its yellow collar.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-majauss.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "es-marras": [
+   {
+    "src": "media/es-marras.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Fog over a field at Vana-Koiola, south-east Estonia.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-marras.webp",
+     "width": 1920,
+     "height": 1279
+    }
+   }
+  ],
+  "es-mereveised": [
+   {
+    "src": "media/es-mereveised.webp",
+    "width": 1280,
+    "height": 846,
+    "caption": "Cattle at the water's edge on the islet of Kõbajalaid, 2023.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-mereveised.webp",
+     "width": 1920,
+     "height": 1269
+    }
+   }
+  ],
+  "es-metshaldjas": [
+   {
+    "src": "media/es-metshaldjas.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Misty spruce forest at Mädara, 2017.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-metsik": [
+   {
+    "src": "media/es-metsik.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "A leafy Estonian wood in summer.",
+    "note": "Metsik's straw figure was carried out to the forest edge. Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-metsik.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "es-murueit": [
+   {
+    "src": "media/es-murueit.webp",
+    "width": 1280,
+    "height": 555,
+    "caption": "A meadow at a misty forest edge in Estonia, 2015.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-murueit.webp",
+     "width": 1920,
+     "height": 832
+    }
+   }
+  ],
+  "es-nail-hat": [
+   {
+    "src": "media/es-nail-hat.webp",
+    "width": 886,
+    "height": 1200,
+    "caption": "A Livonian man's knitted cap of the 1850s, collected at Lielirbe; National Museum of Finland.",
+    "note": "An ordinary cap from the neighbouring Livonian coast, standing in for the hat of the tale. Shown as an emblem."
+   }
+  ],
+  "es-nakk": [
+   {
+    "src": "media/es-nakk.webp",
+    "width": 840,
+    "height": 1113,
+    "caption": "\"The Water Spirit\" by Oskar Kallis, 1908.",
+    "note": "A later artistic rendering."
+   }
+  ],
+  "es-olev": [
+   {
+    "src": "media/es-olev.webp",
+    "width": 960,
+    "height": 1440,
+    "caption": "The spire of St Olaf's Church in Tallinn, the building of the legend.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/es-olev.webp",
+     "width": 1733,
+     "height": 2600
+    }
+   }
+  ],
+  "es-paike": [
+   {
+    "src": "media/es-paike.webp",
+    "width": 706,
+    "height": 742,
+    "caption": "\"The Sun. Maestoso\" by Oskar Kallis, 1917.",
+    "note": "A later artwork, shown as an emblem."
+   }
+  ],
+  "es-peko": [
+   {
+    "src": "media/es-peko.webp",
+    "width": 958,
+    "height": 1440,
+    "caption": "A carved figure of Peko in the Seto museum at Radaja, photographed in 2016.",
+    "note": "A museum figure; the original household images were kept hidden.",
+    "large": {
+     "src": "media/large/es-peko.webp",
+     "width": 1729,
+     "height": 2600
+    }
+   }
+  ],
+  "es-pikne": [
+   {
+    "src": "media/es-pikne.webp",
+    "width": 832,
+    "height": 1440,
+    "caption": "A rhombic stone battle-axe, about 2900-2000 BCE, shown at Pärnu Museum.",
+    "note": "Ancient stone axes were kept in later centuries as thunderbolts."
+   }
+  ],
+  "es-piret": [
+   {
+    "src": "media/es-piret.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The stone-heaped stove of a smoke sauna at Leppoja.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-piret.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-rebala": [
+   {
+    "src": "media/es-rebala-graves.webp",
+    "width": 1280,
+    "height": 477,
+    "caption": "The stone-cist graves of Rebala at Jõelähtme.",
+    "note": "They were moved and rebuilt here in the 1980s.",
+    "large": {
+     "src": "media/large/es-rebala-graves.webp",
+     "width": 2200,
+     "height": 819
+    }
+   },
+   {
+    "src": "media/es-rebala-photo.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "A stone-cist grave of the Lastekangrud group at Rebala, 2020.",
+    "large": {
+     "src": "media/large/es-rebala-photo.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-rougutaja": [
+   {
+    "src": "media/es-rougutaja.webp",
+    "width": 597,
+    "height": 1263,
+    "caption": "An ear of rye.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-salme": [
+   {
+    "src": "media/es-salme.webp",
+    "width": 303,
+    "height": 363,
+    "caption": "\"Young Woman of Muhu in Folk Costume\" by Oskar Kallis (1892-1918), Estonian National Museum.",
+    "note": "A later artwork, shown as an emblem of the bride."
+   }
+  ],
+  "es-sky": [
+   {
+    "src": "media/es-sky.webp",
+    "width": 591,
+    "height": 600,
+    "caption": "\"Ilmarine Hammering Stars into the Vault of Heaven\" by Oskar Kallis, 1912-1913.",
+    "note": "A later artistic rendering."
+   }
+  ],
+  "es-surm": [
+   {
+    "src": "media/es-surm.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The open stone cist of a prehistoric grave at Rebala.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-surm.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-suur-toll": [
+   {
+    "src": "media/es-suur-toll.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The great boulder of Tammiski on the shore of Muhu, beside Saaremaa.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-suur-toll.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "es-taht": [
+   {
+    "src": "media/es-taht.webp",
+    "width": 736,
+    "height": 612,
+    "caption": "\"Under the Stars\" by Kristjan Raud (1865-1943).",
+    "note": "A later artwork, shown as an emblem."
+   }
+  ],
+  "es-tharapita": [
+   {
+    "src": "media/es-tharapita.webp",
+    "width": 940,
+    "height": 1300,
+    "caption": "A manuscript page of Henry's Chronicle of Livonia, the source that names Tharapita.",
+    "note": "No old image of the god is known."
+   }
+  ],
+  "es-thunder-prayer": [
+   {
+    "src": "media/es-vohandu.webp",
+    "width": 569,
+    "height": 488,
+    "caption": "The prayer as Johann Gutslaff printed it in 1644 (pages 362-363), in Estonian with his German translation."
+   }
+  ],
+  "es-tonn": [
+   {
+    "src": "media/es-tonn.webp",
+    "width": 800,
+    "height": 673,
+    "caption": "\"A Granary on Muhu\" by Oskar Kallis, 1914. Tõnn's offering box was kept in the granary.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-tont": [
+   {
+    "src": "media/es-tont.webp",
+    "width": 720,
+    "height": 623,
+    "caption": "\"The Goblin\" by Aleksander Promet, about 1906.",
+    "note": "A later artistic rendering."
+   }
+  ],
+  "es-tooni": [
+   {
+    "src": "media/es-tooni.webp",
+    "width": 1200,
+    "height": 811,
+    "caption": "\"The Gate of Manala\" by Oskar Kallis, 1915.",
+    "note": "A later artistic rendering.",
+    "large": {
+     "src": "media/large/es-tooni.webp",
+     "width": 1805,
+     "height": 1219
+    }
+   }
+  ],
+  "es-tuuleema": [
+   {
+    "src": "media/es-tuuleema.webp",
+    "width": 1280,
+    "height": 961,
+    "caption": "Evening wind on Palli beach, Hiiumaa, 2022.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-tuuleema.webp",
+     "width": 1920,
+     "height": 1442
+    }
+   }
+  ],
+  "es-tuulispask": [
+   {
+    "src": "media/es-tuulispask.webp",
+    "width": 1280,
+    "height": 701,
+    "caption": "A storm front over Estonian fields, 12 August 2017.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-tuulispask.webp",
+     "width": 1920,
+     "height": 1052
+    }
+   }
+  ],
+  "es-uku": [
+   {
+    "src": "media/es-uku.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "The Hiiekivi (grove stone) at Põikma, a protected sacred stone in north Estonia.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-uku.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "es-vakk": [
+   {
+    "src": "media/es-vakk.webp",
+    "width": 800,
+    "height": 627,
+    "caption": "\"Still Life\" by Kristjan Raud, 1896-1899: a bentwood box, a bowl and a cup from a farm table.",
+    "note": "Shown as an emblem."
+   }
+  ],
+  "es-valjala": [
+   {
+    "src": "media/es-valjala-rampart.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The limestone rampart of the Valjala stronghold, seen from within, 2005.",
+    "large": {
+     "src": "media/large/es-valjala-rampart.webp",
+     "width": 2048,
+     "height": 1536
+    }
+   }
+  ],
+  "es-vanapagan": [
+   {
+    "src": "media/es-vanapagan.webp",
+    "width": 1200,
+    "height": 797,
+    "caption": "The Kuradikivi (Devil's Stone) at Ratla on Saaremaa, a protected offering stone.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-vanapagan.webp",
+     "width": 1920,
+     "height": 1275
+    }
+   }
+  ],
+  "es-vanemuine": [
+   {
+    "src": "media/es-vanemuine.webp",
+    "width": 1031,
+    "height": 815,
+    "caption": "\"Vanemuine Coming from the Underworld\" by Oskar Kallis (1892-1918).",
+    "note": "A later artistic rendering."
+   }
+  ],
+  "es-veteema": [
+   {
+    "src": "media/es-veteema.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Sandstone cliffs on the Võhandu, the holy river, 2005.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/es-veteema.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "es-virmalised": [
+   {
+    "src": "media/es-virmalised.webp",
+    "width": 1280,
+    "height": 854,
+    "caption": "Northern lights over a frozen lake in Finland, February 2016.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "es-vohandu": [
+   {
+    "src": "media/es-vohandu-bend.webp",
+    "width": 1200,
+    "height": 1046,
+    "caption": "The Võhandu beneath a red sandstone bank.",
+    "large": {
+     "src": "media/large/es-vohandu-bend.webp",
+     "width": 2200,
+     "height": 1919
+    }
+   },
+   {
+    "src": "media/es-vohandu.webp",
+    "width": 569,
+    "height": 488,
+    "caption": "The thunder prayer of Vihtla Jürgen in Johann Gutslaff's book on the holy river (Dorpat, 1644, pages 362-363), in Estonian with Gutslaff's German translation."
+   }
+  ],
+  "lg-ceroklis": [
+   {
+    "src": "media/lg-ceroklis.webp",
+    "width": 1280,
+    "height": 823,
+    "caption": "Green rye coming into ear.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lg-jersika": [
+   {
+    "src": "media/lg-jersika-photo.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The castle hill of Jersika, 2013.",
+    "large": {
+     "src": "media/large/lg-jersika-photo.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lg-moschel": [
+   {
+    "src": "media/lg-moschel.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "A cow in the meadows of Idzepole near Kaunata, Rēzekne district, 2009.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lg-moschel.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lg-moschel-ceroklis": [
+   {
+    "src": "media/lg-moschel-ceroklis.webp",
+    "width": 1080,
+    "height": 1440,
+    "caption": "The dress and ornaments of a 12th-century Latgalian woman, reconstructed in the National History Museum of Latvia.",
+    "note": "It shows the people whose gods the Jesuits described, not the gods.",
+    "large": {
+     "src": "media/large/lg-moschel-ceroklis.webp",
+     "width": 1920,
+     "height": 2560
+    }
+   }
+  ],
+  "li-gods-of-henry": [
+   {
+    "src": "media/es-tharapita.webp",
+    "width": 940,
+    "height": 1300,
+    "caption": "A manuscript page of Henry's Chronicle of Livonia, the source for these gods."
+   }
+  ],
+  "li-gutmanala": [
+   {
+    "src": "media/li-gutmanala-cave.webp",
+    "width": 1200,
+    "height": 707,
+    "caption": "The Gutmann cave (Gūtmaņala) in its sandstone cliff, 2023.",
+    "note": "The names were cut by later visitors.",
+    "large": {
+     "src": "media/large/li-gutmanala-cave.webp",
+     "width": 2200,
+     "height": 1295
+    }
+   },
+   {
+    "src": "media/li-gutmanala-photo.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "The Gutmann cave (Gūtmaņala) today.",
+    "large": {
+     "src": "media/large/li-gutmanala-photo.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   },
+   {
+    "src": "media/li-gutmanala.webp",
+    "width": 1200,
+    "height": 818,
+    "caption": "The view from the Gutmann cave, 19th-century lithograph by Louis Höflinger.",
+    "large": {
+     "src": "media/large/li-gutmanala.webp",
+     "width": 1920,
+     "height": 1308
+    }
+   }
+  ],
+  "li-mier-ama": [
+   {
+    "src": "media/li-mier-ama.webp",
+    "width": 962,
+    "height": 1300,
+    "caption": "Fritz Kleiberg in his fisherman's suit at Mazirbe on the Livonian coast, photographed by Vilho Setälä in 1912; National Museum of Finland.",
+    "note": "It shows the fishing people who honoured the Sea Mother.",
+    "large": {
+     "src": "media/large/li-mier-ama.webp",
+     "width": 1920,
+     "height": 2594
+    }
+   }
+  ],
+  "li-mo-ama": [
+   {
+    "src": "media/li-mo-ama.webp",
+    "width": 1280,
+    "height": 942,
+    "caption": "Wet meadow between the dunes at Lielirbe on the Livonian coast, photographed by Vilho Setälä in 1912; National Museum of Finland.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/li-mo-ama.webp",
+     "width": 1920,
+     "height": 1413
+    }
+   }
+  ],
+  "li-motsa-iza": [
+   {
+    "src": "media/li-motsa-iza.webp",
+    "width": 1200,
+    "height": 675,
+    "caption": "Young pine forest at Cape Kolka, the tip of the Livonian coast, 2013.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/li-motsa-iza.webp",
+     "width": 1920,
+     "height": 1080
+    }
+   }
+  ],
+  "li-pitkiz": [
+   {
+    "src": "media/li-pitkiz.webp",
+    "width": 1280,
+    "height": 856,
+    "caption": "Storm clouds over the dunes at Cape Kolka, 2011.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/li-pitkiz.webp",
+     "width": 1920,
+     "height": 1283
+    }
+   }
+  ],
+  "li-tul-ama": [
+   {
+    "src": "media/li-tul-ama.webp",
+    "width": 1024,
+    "height": 768,
+    "caption": "The ribs of an old boat in the dunes at Mazirbe, on the Livonian coast, 2000.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "li-turaida": [
+   {
+    "src": "media/li-turaida-photo.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Turaida castle, built on the site of the Livonian fort.",
+    "large": {
+     "src": "media/large/li-turaida-photo.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "li-upurala": [
+   {
+    "src": "media/li-upurala-photo.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The Svētupe at Kuiķule, near the offering caves, 2017.",
+    "note": "The caves themselves are not shown.",
+    "large": {
+     "src": "media/large/li-upurala-photo.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "li-viez-iza": [
+   {
+    "src": "media/li-viez-iza.webp",
+    "width": 800,
+    "height": 600,
+    "caption": "The landing place at Lielirbe, by the mouth of the Irbe river.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-ausrine": [
+   {
+    "src": "media/lt-ausrine.webp",
+    "width": 667,
+    "height": 1000,
+    "caption": "The morning star over the sea at Palanga, 2010.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-bangputys": [
+   {
+    "src": "media/lt-bangputys.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Waves breaking at Palanga, 2017.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-bangputys.webp",
+     "width": 1920,
+     "height": 1279
+    }
+   }
+  ],
+  "lt-baubas": [
+   {
+    "src": "media/lt-baubas.webp",
+    "width": 1280,
+    "height": 841,
+    "caption": "The stove room of an old Aukštaitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-baubas.webp",
+     "width": 1920,
+     "height": 1261
+    }
+   }
+  ],
+  "lt-bicbirbis": [
+   {
+    "src": "media/lt-bicbirbis.webp",
+    "width": 1200,
+    "height": 795,
+    "caption": "A hollow-log beehive on the Musteika bee-keeping trail in Dzūkija, 2020.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-bicbirbis.webp",
+     "width": 1920,
+     "height": 1272
+    }
+   }
+  ],
+  "lt-birds-way": [
+   {
+    "src": "media/lt-birds-way.webp",
+    "width": 1000,
+    "height": 667,
+    "caption": "Cranes crossing the evening sky.",
+    "note": "Shown as an emblem."
+   }
+  ],
+  "lt-birzulis": [
+   {
+    "src": "media/lt-birzulis.webp",
+    "width": 1056,
+    "height": 804,
+    "caption": "A drop of birch sap in spring.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-creation": [
+   {
+    "src": "media/lt-creation.webp",
+    "width": 649,
+    "height": 1440,
+    "caption": "A flat-bottomed fishing boat (kurėnas) on the still Curonian Lagoon, 2023.",
+    "note": "Shown as an emblem."
+   }
+  ],
+  "lt-dalia": [
+   {
+    "src": "media/lt-dalia.webp",
+    "width": 1080,
+    "height": 1440,
+    "caption": "A Lithuanian spinning wheel.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-dausos": [
+   {
+    "src": "media/lt-dausos.webp",
+    "width": 1280,
+    "height": 851,
+    "caption": "A castle mound at Kernavė, 2008.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/lt-dausos.webp",
+     "width": 1920,
+     "height": 1276
+    }
+   }
+  ],
+  "lt-dievas": [
+   {
+    "src": "media/lt-dievas.webp",
+    "width": 959,
+    "height": 1440,
+    "caption": "A leaf of the Hypatian Codex (about 1425).",
+    "note": "This is the manuscript whose Galician-Volhynian chronicle names the Lithuanian gods; the leaf shown is its opening."
+   }
+  ],
+  "lt-dievo-suneliai": [
+   {
+    "src": "media/lt-dievo-suneliai.webp",
+    "width": 929,
+    "height": 1103,
+    "caption": "A fisherman's house at Gilija in Lithuania Minor, 1930s, with crossed horse-heads on its gable.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-dimstipatis": [
+   {
+    "src": "media/lt-dimstipatis.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The open hearth of an old Lithuanian farmhouse, 2007.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-dirvolika": [
+   {
+    "src": "media/lt-dirvolika.webp",
+    "width": 720,
+    "height": 540,
+    "caption": "A field road near Daugirdiškės, 2019.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-diviriks": [
+   {
+    "src": "media/lt-diviriks.webp",
+    "width": 823,
+    "height": 1300,
+    "caption": "A leaf of the Hypatian Codex (about 1425).",
+    "note": "This is the manuscript whose Galician-Volhynian chronicle names Diviriks; the leaf shown is an earlier one, on the calling of the Varangians."
+   }
+  ],
+  "lt-drebkulis": [
+   {
+    "src": "media/lt-drebkulis.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Heavy storm cloud at Šlepečiai, Lithuania, 2014.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-drebkulis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-egle": [
+   {
+    "src": "media/lt-egle.webp",
+    "width": 986,
+    "height": 1300,
+    "caption": "Title page of \"Eglė, Queen of the Serpents\", an opera by Mikas Petrauskas, 1924.",
+    "note": "A later artistic work based on the folk tale.",
+    "large": {
+     "src": "media/large/lt-egle.webp",
+     "width": 1920,
+     "height": 2533
+    }
+   }
+  ],
+  "lt-fern-flower": [
+   {
+    "src": "media/lt-fern-flower.webp",
+    "width": 975,
+    "height": 1300,
+    "caption": "Male fern (Dryopteris filix-mas) in a shaded wood.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/lt-fern-flower.webp",
+     "width": 1920,
+     "height": 2560
+    }
+   }
+  ],
+  "lt-gabija": [
+   {
+    "src": "media/lt-gabija.webp",
+    "width": 1280,
+    "height": 591,
+    "caption": "Lithuanians honouring fire, a tree and a serpent, woodcut from Olaus Magnus (1555).",
+    "note": "An early image made at second hand; the fire altar is Gabija's part of it."
+   }
+  ],
+  "lt-gabjaujis": [
+   {
+    "src": "media/lt-gabjaujis.webp",
+    "width": 1280,
+    "height": 984,
+    "caption": "Inside an old Lithuanian threshing barn; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-gabjaujis.webp",
+     "width": 1920,
+     "height": 1476
+    }
+   }
+  ],
+  "lt-ganiklis": [
+   {
+    "src": "media/lt-ganiklis.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Herdsmen's horns and pipes; National History Museum of Latvia.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-ganiklis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-giltine": [
+   {
+    "src": "media/lt-giltine.webp",
+    "width": 560,
+    "height": 400,
+    "caption": "Wooden grave markers (krikštai) from a Lithuanian fishing cemetery, open-air museum in Königsberg, 1937.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-gota": [
+   {
+    "src": "media/lt-gota.webp",
+    "width": 979,
+    "height": 734,
+    "caption": "Cows at the village of Svirkančiai, northern Lithuania, 2006.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-gulbis": [
+   {
+    "src": "media/lt-gulbis.webp",
+    "width": 1280,
+    "height": 920,
+    "caption": "A mute swan in flight.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-gulbis.webp",
+     "width": 1920,
+     "height": 1380
+    }
+   }
+  ],
+  "lt-iron-wolf": [
+   {
+    "src": "media/lt-iron-wolf-hill.webp",
+    "width": 1280,
+    "height": 539,
+    "caption": "Gediminas Hill in Vilnius, where the legend sets the dream, seen from the Neris, 2021.",
+    "large": {
+     "src": "media/large/lt-iron-wolf-hill.webp",
+     "width": 2200,
+     "height": 927
+    }
+   }
+  ],
+  "lt-jauciu-baubis": [
+   {
+    "src": "media/lt-jauciu-baubis.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Free-roaming cattle by Lake Engure in Latvia, 2020.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-jauciu-baubis.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lt-javine": [
+   {
+    "src": "media/lt-javine.webp",
+    "width": 1280,
+    "height": 823,
+    "caption": "Grain bins in a Samogitian granary; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-javine.webp",
+     "width": 1920,
+     "height": 1234
+    }
+   }
+  ],
+  "lt-jievaras": [
+   {
+    "src": "media/lt-jievaras.webp",
+    "width": 1080,
+    "height": 1440,
+    "caption": "Ears of rye.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-jievaras.webp",
+     "width": 1920,
+     "height": 2560
+    }
+   }
+  ],
+  "lt-jurate": [
+   {
+    "src": "media/lt-jurate.webp",
+    "width": 1280,
+    "height": 1021,
+    "caption": "A piece of amber on the sand of the Courland coast, 2008.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-kauriraris": [
+   {
+    "src": "media/lt-kauriraris.webp",
+    "width": 1280,
+    "height": 856,
+    "caption": "Žemaitukai, the old Lithuanian horse breed: foal, mare and stallion, 2008.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-keliu-dievas": [
+   {
+    "src": "media/lt-keliu-dievas.webp",
+    "width": 1280,
+    "height": 753,
+    "caption": "The road through Pazapsiai under a stormy sky, southern Lithuania, 2024.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-keliu-dievas.webp",
+     "width": 1920,
+     "height": 1129
+    }
+   }
+  ],
+  "lt-kernave": [
+   {
+    "src": "media/lt-kernave-photo.webp",
+    "width": 855,
+    "height": 642,
+    "caption": "The castle mounds of Kernavė, 2009."
+   },
+   {
+    "src": "media/lt-perkunas.webp",
+    "width": 1029,
+    "height": 1440,
+    "caption": "The small bronze figure found at Kernavė, known as the Perkūnas of Kernavė.",
+    "note": "Whether it shows Perkūnas is disputed; it may be part of a medieval candlestick.",
+    "large": {
+     "src": "media/large/lt-perkunas.webp",
+     "width": 1859,
+     "height": 2600
+    }
+   }
+  ],
+  "lt-krumine": [
+   {
+    "src": "media/lt-krumine.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Rye in full ear.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-krumine.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lt-lado": [
+   {
+    "src": "media/lt-lado.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A flowering meadow at Valerava near Kaunas, May 2009.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-lado.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-laima": [
+   {
+    "src": "media/lt-laima.webp",
+    "width": 1200,
+    "height": 675,
+    "caption": "Traditional Lithuanian woven textiles.",
+    "note": "The art of weaving belongs to Laima's world of fate and birth; this is not a picture of her.",
+    "large": {
+     "src": "media/large/lt-laima.webp",
+     "width": 1920,
+     "height": 1080
+    }
+   }
+  ],
+  "lt-lauksargis": [
+   {
+    "src": "media/lt-lauksargis.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "A field of ripening rye.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-lauksargis.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lt-laumes": [
+   {
+    "src": "media/lt-laumes.webp",
+    "width": 1280,
+    "height": 848,
+    "caption": "A double rainbow at Rezgiai, 2014. In Lithuanian the rainbow is the laumė's sash.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-laumes.webp",
+     "width": 1920,
+     "height": 1272
+    }
+   }
+  ],
+  "lt-lietuvonis": [
+   {
+    "src": "media/lt-lietuvonis.webp",
+    "width": 1280,
+    "height": 850,
+    "caption": "Rain clouds over a Lithuanian road, 2009.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-lietuvonis.webp",
+     "width": 1920,
+     "height": 1276
+    }
+   }
+  ],
+  "lt-magyla": [
+   {
+    "src": "media/lt-magyla.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "An open doorway in an old Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-magyla.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-maro-mergos": [
+   {
+    "src": "media/lt-maro-mergos.webp",
+    "width": 1072,
+    "height": 1440,
+    "caption": "A window in a dark Samogitian farmhouse room; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-maro-mergos.webp",
+     "width": 1920,
+     "height": 2578
+    }
+   }
+  ],
+  "lt-medeina": [
+   {
+    "src": "media/lt-medeina.webp",
+    "width": 1024,
+    "height": 768,
+    "caption": "A sunlit pine forest in Lithuania, 2011.",
+    "note": "No photograph of a stone linked to Medeina was found on Wikimedia Commons. Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-menuo": [
+   {
+    "src": "media/lt-menuo.webp",
+    "width": 1136,
+    "height": 1440,
+    "caption": "A neck-ring with crescent and pendants found at Tauragnai, lithograph from Eustachy Tyszkiewicz's book on antiquities (Vilnius, 1842).",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-menuo.webp",
+     "width": 1920,
+     "height": 2434
+    }
+   }
+  ],
+  "lt-narbutt": [
+   {
+    "src": "media/lt-narbutt.webp",
+    "width": 1280,
+    "height": 1050,
+    "caption": "Teodor Narbutt's own copy of his \"Lithuanian Mythology\" (Vilnius, 1835); Wroblewski Library.",
+    "large": {
+     "src": "media/large/lt-narbutt.webp",
+     "width": 1920,
+     "height": 1575
+    }
+   }
+  ],
+  "lt-pagirniai": [
+   {
+    "src": "media/lt-pagirniai.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "An old hand-quern; this one is in the Haskovo museum, Bulgaria.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-pagirniai.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lt-perkunas": [
+   {
+    "src": "media/lt-perkunas.webp",
+    "width": 1029,
+    "height": 1440,
+    "caption": "The so-called Perkūnas of Kernavė, a small bronze figure found at Kernavė.",
+    "note": "Whether it shows Perkūnas is disputed; it may be part of a medieval candlestick.",
+    "large": {
+     "src": "media/large/lt-perkunas.webp",
+     "width": 1859,
+     "height": 2600
+    }
+   }
+  ],
+  "lt-pole-shrines": [
+   {
+    "src": "media/lt-pole-shrines.webp",
+    "width": 634,
+    "height": 845,
+    "caption": "A roofed pole near Auksūdys with an iron sun at its top."
+   }
+  ],
+  "lt-prakorimas": [
+   {
+    "src": "media/lt-prakorimas.webp",
+    "width": 1280,
+    "height": 1281,
+    "caption": "A white cock.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-ragana": [
+   {
+    "src": "media/lt-ragana.webp",
+    "width": 1280,
+    "height": 907,
+    "caption": "A magpie.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-ragana.webp",
+     "width": 1920,
+     "height": 1361
+    }
+   }
+  ],
+  "lt-saule": [
+   {
+    "src": "media/ae-amber.webp",
+    "width": 1280,
+    "height": 1163,
+    "caption": "A Neolithic amber disc with a cross in a circle, 3096-2885 BCE, found in Lithuania.",
+    "note": "Often read as a sun sign. It is about three thousand years older than any written source and stands here as an emblem.",
+    "large": {
+     "src": "media/large/ae-amber.webp",
+     "width": 1920,
+     "height": 1744
+    }
+   }
+  ],
+  "lt-saules-dukros": [
+   {
+    "src": "media/lt-saules-dukros.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A carved wooden sun from Palūšė, early 20th century; National Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-saules-dukros.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-seimos-dievas": [
+   {
+    "src": "media/lt-seimos-dievas.webp",
+    "width": 1280,
+    "height": 809,
+    "caption": "The family table in an Aukštaitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-seimos-dievas.webp",
+     "width": 1920,
+     "height": 1214
+    }
+   }
+  ],
+  "lt-skalsa": [
+   {
+    "src": "media/lt-skalsa.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Lithuanian dark rye bread.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-skalsa.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-slogutis": [
+   {
+    "src": "media/lt-slogutis.webp",
+    "width": 1280,
+    "height": 961,
+    "caption": "A bed in an old Dzūkian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-slogutis.webp",
+     "width": 1920,
+     "height": 1441
+    }
+   }
+  ],
+  "lt-stelmuze": [
+   {
+    "src": "media/lt-stelmuze.webp",
+    "width": 640,
+    "height": 480,
+    "caption": "The Stelmužė oak, 2007."
+   }
+  ],
+  "lt-sulininis": [
+   {
+    "src": "media/lt-sulininis.webp",
+    "width": 1077,
+    "height": 1436,
+    "caption": "A wooden well at the Open-Air Museum of Lithuania, 2007.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-sun-hammer": [
+   {
+    "src": "media/lt-sun-hammer.webp",
+    "width": 1280,
+    "height": 810,
+    "caption": "Hammers, tongs and other tools from a 6th-century smith's grave at Brno, Czech Republic.",
+    "note": "From central Europe, shown as smith's tools of the early Middle Ages; no Lithuanian hammer was found on Wikimedia Commons.",
+    "large": {
+     "src": "media/large/lt-sun-hammer.webp",
+     "width": 1920,
+     "height": 1215
+    }
+   }
+  ],
+  "lt-sutvaras": [
+   {
+    "src": "media/lt-sutvaras.webp",
+    "width": 1280,
+    "height": 791,
+    "caption": "A herd at pasture by Naujoji Akmenė, 2010.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-sutvaras.webp",
+     "width": 1920,
+     "height": 1187
+    }
+   }
+  ],
+  "lt-sventaragis": [
+   {
+    "src": "media/lt-sventaragis-valley.webp",
+    "width": 951,
+    "height": 1300,
+    "caption": "Vilnius Cathedral with the castle hill behind it, in the valley of Šventaragis, 2023.",
+    "large": {
+     "src": "media/large/lt-sventaragis-valley.webp",
+     "width": 1872,
+     "height": 2560
+    }
+   },
+   {
+    "src": "media/lt-gabija.webp",
+    "width": 1280,
+    "height": 591,
+    "caption": "The Lithuanian worship of fire, trees and snakes, woodcut from Olaus Magnus (1555).",
+    "note": "Made at second hand; it does not show this valley in particular."
+   }
+  ],
+  "lt-sventpaukstinis": [
+   {
+    "src": "media/lt-sventpaukstinis.webp",
+    "width": 1200,
+    "height": 859,
+    "caption": "A thatched farm building with crossed gable-ends; Open-Air Museum of Lithuania, 2008.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-sventpaukstinis.webp",
+     "width": 1920,
+     "height": 1373
+    }
+   }
+  ],
+  "lt-teliavelis": [
+   {
+    "src": "media/lt-teliavelis.webp",
+    "width": 1280,
+    "height": 484,
+    "caption": "An old pair of smith's tongs.",
+    "note": "A later tool from outside Lithuania, shown for the smith's craft of the myth.",
+    "large": {
+     "src": "media/large/lt-teliavelis.webp",
+     "width": 1920,
+     "height": 726
+    }
+   }
+  ],
+  "lt-upinis": [
+   {
+    "src": "media/lt-upinis.webp",
+    "width": 1200,
+    "height": 675,
+    "caption": "The bends of the Neris at Kernavė, 2008.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-upinis.webp",
+     "width": 1920,
+     "height": 1080
+    }
+   }
+  ],
+  "lt-vakarine": [
+   {
+    "src": "media/lt-vakarine.webp",
+    "width": 1280,
+    "height": 961,
+    "caption": "Last light over the Curonian Lagoon from Ventė Cape, 2023.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-vakarine.webp",
+     "width": 1920,
+     "height": 1442
+    }
+   }
+  ],
+  "lt-valdytojos": [
+   {
+    "src": "media/lt-valdytojos.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A weaver at her loom; Open-Air Museum of Lithuania, 2008.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-valdytojos.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-vejopatis": [
+   {
+    "src": "media/lt-vejopatis.webp",
+    "width": 1280,
+    "height": 839,
+    "caption": "A carved weathervane (vėtrungė) from Nida on the Curonian Spit.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-vejopatis.webp",
+     "width": 1920,
+     "height": 1259
+    }
+   }
+  ],
+  "lt-veles": [
+   {
+    "src": "media/lt-veles.webp",
+    "width": 1200,
+    "height": 855,
+    "caption": "A Lithuanian graveyard in Lithuania Minor, illustration published in 1902.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-veles.webp",
+     "width": 1920,
+     "height": 1367
+    }
+   }
+  ],
+  "lt-velnias": [
+   {
+    "src": "media/lt-velnias.webp",
+    "width": 800,
+    "height": 502,
+    "caption": "The Puntukas boulder with visitors, 8 September 1938. Legend says the devil carried it here.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-world-tree": [
+   {
+    "src": "media/lt-world-tree.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The oak of Šventragiai, Kelmė district, 2020.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/lt-world-tree.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lt-zaltys": [
+   {
+    "src": "media/lt-gabija.webp",
+    "width": 1280,
+    "height": 591,
+    "caption": "Lithuanians honouring fire, a tree and a serpent, woodcut from Olaus Magnus (1555).",
+    "note": "An early image made at second hand; the serpent on its altar is the žaltys."
+   }
+  ],
+  "lt-zelius": [
+   {
+    "src": "media/lt-zelius.webp",
+    "width": 1200,
+    "height": 790,
+    "caption": "Evening sun over a rye field in Lithuania, 2016.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-zelius.webp",
+     "width": 1920,
+     "height": 1264
+    }
+   }
+  ],
+  "lt-zemepatis": [
+   {
+    "src": "media/lt-zemepatis.webp",
+    "width": 1200,
+    "height": 901,
+    "caption": "An old fisherman's farmstead at Smiltynė, 2022.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-zemepatis.webp",
+     "width": 1920,
+     "height": 1442
+    }
+   }
+  ],
+  "lt-zemyna": [
+   {
+    "src": "media/lt-zemyna.webp",
+    "width": 1029,
+    "height": 1440,
+    "caption": "The monument to Mikalojus Daukša at Varniai.",
+    "note": "Daukša's catechism of 1595 is the first text to name Žemyna. No free image of its page was found on Wikimedia Commons."
+   }
+  ],
+  "lt-ziburinis": [
+   {
+    "src": "media/lt-ziburinis.webp",
+    "width": 720,
+    "height": 1080,
+    "caption": "A forest swamp in the Bubiai-Padubysys woods, 2013.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lt-zvoruna": [
+   {
+    "src": "media/lt-zvoruna.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Sunset over the forest at Ignalina, 2015.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lt-zvoruna.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-auseklis": [
+   {
+    "src": "media/lv-auseklis.webp",
+    "width": 442,
+    "height": 442,
+    "caption": "The Auseklis sign, the eight-pointed star of Latvian weaving, in a modern drawing.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-cela-mate": [
+   {
+    "src": "media/lv-cela-mate.webp",
+    "width": 1200,
+    "height": 1200,
+    "caption": "A forest road near Jaunjelgava, 2016.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-cela-mate.webp",
+     "width": 1920,
+     "height": 1920
+    }
+   }
+  ],
+  "lv-creation": [
+   {
+    "src": "media/lv-creation.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Two people in a boat on a misty lake, 2010.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/lv-creation.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-darza-mate": [
+   {
+    "src": "media/lv-darza-mate.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "A house and garden at Mazirbe, 2015.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-darza-mate.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lv-debeskalns": [
+   {
+    "src": "media/lv-debeskalns.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Sunrise over the mist of Ķemeri bog, 2019.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/lv-debeskalns.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lv-dekla": [
+   {
+    "src": "media/lv-dekla.webp",
+    "width": 364,
+    "height": 687,
+    "caption": "A hanging cradle from a Suvalkian farmhouse in neighbouring Lithuania.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-dieva-deli": [
+   {
+    "src": "media/lv-dieva-deli.webp",
+    "width": 405,
+    "height": 389,
+    "caption": "Crossed horse-heads on a gable, drawing from Richard Andree's book on Brunswick folk life (1901).",
+    "note": "A north German example of the same house ornament. Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-dievs": [
+   {
+    "src": "media/lv-dievs.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A tablet-woven sash from the Preiļi museum in Latgale.",
+    "note": "Traditional weaving, not a picture of Dievs.",
+    "large": {
+     "src": "media/large/lv-dievs.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lv-jani": [
+   {
+    "src": "media/lv-jani.webp",
+    "width": 800,
+    "height": 497,
+    "caption": "St John's Eve at Muiželis's house, across the Daugava from Riga, drawn by Johann Christoph Brotze in 1793."
+   },
+   {
+    "src": "media/lv-jani-fire.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A fire on 23 June, the eve of Jāņi, at Alsunga in Latvia, 2010.",
+    "large": {
+     "src": "media/large/lv-jani-fire.webp",
+     "width": 2200,
+     "height": 1467
+    }
+   }
+  ],
+  "lv-janis": [
+   {
+    "src": "media/lv-janis.webp",
+    "width": 1280,
+    "height": 1186,
+    "caption": "Gathering flowers in a wreath on midsummer eve, Latvia, 2013.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-janis.webp",
+     "width": 1920,
+     "height": 1779
+    }
+   }
+  ],
+  "lv-jods": [
+   {
+    "src": "media/lv-jods.webp",
+    "width": 1280,
+    "height": 854,
+    "caption": "Northern lights over a winter forest at Saariselkä, Finland, 2019.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-jods.webp",
+     "width": 1920,
+     "height": 1282
+    }
+   }
+  ],
+  "lv-jumis": [
+   {
+    "src": "media/lv-jumis.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Crossed roof-ends in the form of the Jumis sign on a Courland farm building, Latvian Ethnographic Open-Air Museum.",
+    "large": {
+     "src": "media/large/lv-jumis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-juras-mate": [
+   {
+    "src": "media/lv-juras-mate.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "A boat drawn up on the Baltic shore in Kurzeme, 2014.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-juras-mate.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-kapu-mate": [
+   {
+    "src": "media/lv-kapu-mate.webp",
+    "width": 1200,
+    "height": 797,
+    "caption": "White sand at Kolka, 2012.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-kapu-mate.webp",
+     "width": 1920,
+     "height": 1275
+    }
+   }
+  ],
+  "lv-karta": [
+   {
+    "src": "media/lv-karta.webp",
+    "width": 975,
+    "height": 1300,
+    "caption": "Part of a Lielvārde belt with its layered pattern; Andrejs Pumpurs Museum, Lielvārde.",
+    "note": "Its hooked crosses are an old Baltic weaving sign, far older than any modern use. Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-lacplesis": [
+   {
+    "src": "media/lv-lacplesis.webp",
+    "width": 565,
+    "height": 875,
+    "caption": "The first edition of Andrejs Pumpurs's epic \"Lāčplēsis\", 1888; National Library of Latvia."
+   }
+  ],
+  "lv-laima": [
+   {
+    "src": "media/lv-laima.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "An old Latvian bathhouse (pirts) by its pond, in the Ethnographic Open-Air Museum.",
+    "note": "The bathhouse was the place of birth and of Laima's offerings; no old image of her is known.",
+    "large": {
+     "src": "media/large/lv-laima.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-lauka-mate": [
+   {
+    "src": "media/lv-lauka-mate.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A rainbow over an autumn field in Latvia, 2015.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-lauka-mate.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lv-lauma": [
+   {
+    "src": "media/lv-lauma.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A spinning wheel in the Latvian Ethnographic Open-Air Museum.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-lauma.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-lietuvens": [
+   {
+    "src": "media/lv-lietuvens.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "An old farm building in the Latvian Ethnographic Open-Air Museum.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-lietuvens.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-lopu-mate": [
+   {
+    "src": "media/lv-lopu-mate.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Cattle on the road at Jaunsvirlauka, 2011.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-majas-kungs": [
+   {
+    "src": "media/lv-majas-kungs.webp",
+    "width": 1200,
+    "height": 676,
+    "caption": "The Ezernieki Devil's Stone, a moss-covered cup stone and protected monument.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-majas-kungs.webp",
+     "width": 1920,
+     "height": 1081
+    }
+   }
+  ],
+  "lv-mara": [
+   {
+    "src": "media/lv-mara.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A Latvian blue cow, the old breed of the Kurzeme coast. Māra is guardian of cows in the songs.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-mara.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lv-martini": [
+   {
+    "src": "media/lv-martini-mummers.webp",
+    "width": 595,
+    "height": 480,
+    "caption": "Masked mummers of the Mārtiņi and Katrīnas season, 2017."
+   }
+  ],
+  "lv-meness": [
+   {
+    "src": "media/lv-meness.webp",
+    "width": 381,
+    "height": 800,
+    "caption": "A brass pin with a crescent pendant, 7th-8th century; Biržai Region Museum \"Sėla\", Lithuania.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-meza-mate": [
+   {
+    "src": "media/lv-meza-mate.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Misty forest at Krauja, 2016.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-mothers": [
+   {
+    "src": "media/lv-mothers.webp",
+    "width": 354,
+    "height": 450,
+    "caption": "Title page of Paul Einhorn's \"Historia Lettica\" (Dorpat, 1649), the book that names the Mothers."
+   }
+  ],
+  "lv-perkons": [
+   {
+    "src": "media/lv-perkons.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Lightning over a Latvian lake.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-pirtizas": [
+   {
+    "src": "media/lv-laima.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "An old Latvian bathhouse beside its pond, in the Ethnographic Open-Air Museum.",
+    "note": "The kind of bathhouse in which pirtīžas was held; the rite itself is not shown.",
+    "large": {
+     "src": "media/large/lv-laima.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-pirts-mate": [
+   {
+    "src": "media/lv-pirts-mate.webp",
+    "width": 480,
+    "height": 640,
+    "caption": "The bench of a smoke sauna.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-pukis": [
+   {
+    "src": "media/lv-pukis.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A bright meteor, 8 May 2016.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-pukis.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lv-ragana": [
+   {
+    "src": "media/lv-ragana.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Dawn at the Raganu purvs, the Witches' Bog, near Ķemeri, 2013.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-ragana.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "lv-saule": [
+   {
+    "src": "media/lv-saule.webp",
+    "width": 1080,
+    "height": 1440,
+    "caption": "A round brooch (sakta) from a bride's costume, Ventspils district, early 19th century.",
+    "note": "Its round, rayed form is often linked with the sun.",
+    "large": {
+     "src": "media/large/lv-saule.webp",
+     "width": 1920,
+     "height": 2560
+    }
+   }
+  ],
+  "lv-saules-meitas": [
+   {
+    "src": "media/lv-saules-meitas.webp",
+    "width": 329,
+    "height": 840,
+    "caption": "A Latvian maiden drawn by Johann Christoph Brotze about 1800.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-signs": [
+   {
+    "src": "media/lv-signs.webp",
+    "width": 865,
+    "height": 1300,
+    "caption": "The woven signs of a Lielvārde belt, 2008."
+   }
+  ],
+  "lv-sumpurni": [
+   {
+    "src": "media/lv-sumpurni.webp",
+    "width": 1280,
+    "height": 902,
+    "caption": "\"Geographical monsters\" from an early edition of Mandeville's Travels, with a dog-headed man on the right.",
+    "note": "A European book image of the same kind of being, not a Latvian one. Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-sun-tree": [
+   {
+    "src": "media/lv-sun-tree.webp",
+    "width": 1280,
+    "height": 835,
+    "caption": "Autumn dawn on Lake Āraiši, 2014.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/lv-sun-tree.webp",
+     "width": 1920,
+     "height": 1253
+    }
+   }
+  ],
+  "lv-udens-mate": [
+   {
+    "src": "media/lv-udens-mate.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The Rudņa, a forest river flowing to the Daugava.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-udens-mate.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-uguns-mate": [
+   {
+    "src": "media/lv-uguns-mate.webp",
+    "width": 1280,
+    "height": 850,
+    "caption": "Lighting the pūdele, the tar torch of Jāņi night, 2014.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-uguns-mate.webp",
+     "width": 1920,
+     "height": 1275
+    }
+   }
+  ],
+  "lv-usins": [
+   {
+    "src": "media/lv-usins.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "A horse at summer pasture in Latvia.",
+    "note": "Ūsiņš is guardian of horses. No free photograph of medieval horse gear was found on Wikimedia Commons. Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-usins.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-vadatajs": [
+   {
+    "src": "media/lv-vadatajs.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A boardwalk vanishing into the mist at sunrise, Latvia, 2018.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-veja-mate": [
+   {
+    "src": "media/lv-veja-mate.webp",
+    "width": 1200,
+    "height": 891,
+    "caption": "A wind-bent pine at Cape Kolka, 2014.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-veja-mate.webp",
+     "width": 1920,
+     "height": 1426
+    }
+   }
+  ],
+  "lv-veli": [
+   {
+    "src": "media/lv-veli.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Bare trees in fog, Latvia, April 2010.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-veli.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-velns": [
+   {
+    "src": "media/lv-velns.webp",
+    "width": 1200,
+    "height": 802,
+    "caption": "The Voļģi Devil's Stone, a protected monument in Latvia.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-velns.webp",
+     "width": 1920,
+     "height": 1282
+    }
+   }
+  ],
+  "lv-velu-mate": [
+   {
+    "src": "media/lv-velu-mate.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A lone pine in the mist of Cena bog, 2020.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-velu-mate.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-vilkacis": [
+   {
+    "src": "media/lv-vilkacis.webp",
+    "width": 1280,
+    "height": 712,
+    "caption": "A wolf at the foot of a tree, Kuhmo, eastern Finland.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "lv-vinsaule": [
+   {
+    "src": "media/lv-vinsaule.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A swan on evening water in Latvia, 2009.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/lv-vinsaule.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-zalktis": [
+   {
+    "src": "media/lv-zalktis.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "A grass snake (Natrix natrix), the zalktis itself.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-zalktis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "lv-zemes-mate": [
+   {
+    "src": "media/lv-zemes-mate.webp",
+    "width": 1280,
+    "height": 763,
+    "caption": "Ploughed fields in Zemgale, 2012.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/lv-zemes-mate.webp",
+     "width": 1920,
+     "height": 1144
+    }
+   }
+  ],
+  "lv-zilaiskalns": [
+   {
+    "src": "media/lv-zilaiskalns-photo.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Zilaiskalns, the Blue Hill, seen across the fields.",
+    "large": {
+     "src": "media/large/lv-zilaiskalns-photo.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "pr-auschauts": [
+   {
+    "src": "media/pr-auschauts.webp",
+    "width": 1080,
+    "height": 1440,
+    "caption": "St John's wort in flower, a healing herb.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-auschauts.webp",
+     "width": 1920,
+     "height": 2560
+    }
+   }
+  ],
+  "pr-autrimpus": [
+   {
+    "src": "media/pr-autrimpus.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Surf at Palanga on the Baltic coast, 2017.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-autrimpus.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "pr-bardoayts": [
+   {
+    "src": "media/pr-bardoayts.webp",
+    "width": 1049,
+    "height": 1440,
+    "caption": "A kurėnas, the old fishing boat of the Curonian Lagoon, under sail at Nida, 2011.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "pr-barstucke": [
+   {
+    "src": "media/pr-barstucke.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Elder (Sambucus nigra), the tree under which offerings were laid.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "pr-curche": [
+   {
+    "src": "media/pr-curche.webp",
+    "width": 912,
+    "height": 1440,
+    "caption": "A harvest wreath from Poland, made in 2011; National Ethnographic Museum, Warsaw.",
+    "note": "A later folk custom from the neighbouring region, shown as a parallel.",
+    "large": {
+     "src": "media/large/pr-curche.webp",
+     "width": 1647,
+     "height": 2600
+    }
+   }
+  ],
+  "pr-deiws": [
+   {
+    "src": "media/pr-deiws.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Sunset over the Baltic at Palanga, 2017.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-deiws.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "pr-goat-offering": [
+   {
+    "src": "media/pr-goat-offering.webp",
+    "width": 944,
+    "height": 1403,
+    "caption": "The Wourschaity, the Sudovian elder, blessing the he-goat; drawing from a 16th-century manuscript of the Sudovian Book."
+   }
+  ],
+  "pr-grunau-triad": [
+   {
+    "src": "media/pr-grunau-triad.webp",
+    "width": 1100,
+    "height": 968,
+    "caption": "The sanctuary of Romowe with its oak and three gods, engraving from Christoph Hartknoch's \"Alt- und Neues Preussen\" (1684).",
+    "note": "A later image, made after Simon Grunau's disputed 16th-century account."
+   }
+  ],
+  "pr-krivule": [
+   {
+    "src": "media/pr-krivule.webp",
+    "width": 499,
+    "height": 754,
+    "caption": "A man with the crooked staff (krivūlė), drawing from Matthäus Prätorius's manuscript \"Deliciae Prussicae\", 17th century."
+   }
+  ],
+  "pr-list-1530": [
+   {
+    "src": "media/pr-list-1530.webp",
+    "width": 640,
+    "height": 576,
+    "caption": "The blessing of the goat, engraving from Christoph Hartknoch's \"Alt- und Neues Preussen\" (1684).",
+    "note": "A later image of the rite in which these gods were called on."
+   }
+  ],
+  "pr-markopole": [
+   {
+    "src": "media/pr-markopole.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Elder (Sambucus nigra) in flower.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "pr-occopirmus": [
+   {
+    "src": "media/pr-occopirmus.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "The night sky over the Lazdininkai windmill, near the Baltic coast of Lithuania, 2023.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-occopirmus.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "pr-patollo": [
+   {
+    "src": "media/pr-perkuns.webp",
+    "width": 1117,
+    "height": 719,
+    "caption": "The three gods Peckols, Perkunas and Potrimpo, engraving published by Caspar Hennenberger in 1584 after Simon Grunau.",
+    "note": "A later image; Patollo is the bearded elder."
+   }
+  ],
+  "pr-pergrubrius": [
+   {
+    "src": "media/pr-pergrubrius.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A birch in first leaf.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "pr-perkuns": [
+   {
+    "src": "media/pr-perkuns.webp",
+    "width": 1117,
+    "height": 719,
+    "caption": "The three gods Peckols, Perkunas and Potrimpo, engraving published by Caspar Hennenberger in 1584 after Simon Grunau.",
+    "note": "A later image; Perkunas is the figure in the middle, his hair like flames."
+   }
+  ],
+  "pr-pilnitis": [
+   {
+    "src": "media/pr-pilnitis.webp",
+    "width": 1280,
+    "height": 851,
+    "caption": "Ripe rye.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-pilnitis.webp",
+     "width": 1920,
+     "height": 1277
+    }
+   }
+  ],
+  "pr-pocols": [
+   {
+    "src": "media/pr-pocols.webp",
+    "width": 867,
+    "height": 1300,
+    "caption": "Standing stones in the old cemetery at Špaki, held to be Yotvingian, 2012.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-pocols.webp",
+     "width": 1733,
+     "height": 2600
+    }
+   }
+  ],
+  "pr-potrimpus": [
+   {
+    "src": "media/pr-perkuns.webp",
+    "width": 1117,
+    "height": 719,
+    "caption": "The three gods Peckols, Perkunas and Potrimpo, engraving published by Caspar Hennenberger in 1584 after Simon Grunau.",
+    "note": "A later image; Potrimpo is the youth crowned with ears of grain."
+   }
+  ],
+  "pr-puschkaits": [
+   {
+    "src": "media/pr-puschkaits.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Elder (Sambucus nigra) in flower, the sacred tree beneath which Puschkaits was said to dwell.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-puschkaits.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "pr-rambynas": [
+   {
+    "src": "media/pr-rambynas.webp",
+    "width": 500,
+    "height": 297,
+    "caption": "Rambynas with its great stone, drawn by Eduard Gisevius about 1835, after the stone had been broken up in 1811."
+   },
+   {
+    "src": "media/pr-rambynas-photo.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Modern altar wall and carved stone on Rambynas hill, 2005.",
+    "note": "This is not the old offering stone.",
+    "large": {
+     "src": "media/large/pr-rambynas-photo.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "pr-road-of-dead": [
+   {
+    "src": "media/pr-road-of-dead.webp",
+    "width": 1280,
+    "height": 997,
+    "caption": "Matthäus Prätorius's map of the realm of the high priest of the Prussians and Lithuanians, 1691.",
+    "note": "Shown as an emblem.",
+    "large": {
+     "src": "media/large/pr-road-of-dead.webp",
+     "width": 1920,
+     "height": 1495
+    }
+   }
+  ],
+  "pr-romowe": [
+   {
+    "src": "media/pr-grunau-triad.webp",
+    "width": 1100,
+    "height": 968,
+    "caption": "Romowe as imagined in Christoph Hartknoch's \"Alt- und Neues Preussen\" (1684), after Simon Grunau.",
+    "note": "A later image. The site itself has never been found, so there is no photograph of it."
+   }
+  ],
+  "pr-stone-babas": [
+   {
+    "src": "media/pr-stone-babas.webp",
+    "width": 975,
+    "height": 1300,
+    "caption": "An Old Prussian stone figure with a drinking horn, in Gdańsk, 2010.",
+    "note": "Its date is disputed.",
+    "large": {
+     "src": "media/large/pr-stone-babas.webp",
+     "width": 1920,
+     "height": 2560
+    }
+   }
+  ],
+  "pr-swayxtix": [
+   {
+    "src": "media/pr-swayxtix.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The sun over the beach of the Curonian Spit.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-swayxtix.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "pr-truso": [
+   {
+    "src": "media/pr-truso-map.webp",
+    "width": 691,
+    "height": 570,
+    "caption": "Detail of an 18th-century map made to illustrate King Alfred's Orosius, the text that preserves Wulfstan's voyage to Truso.",
+    "note": "Truso is marked beside the Ilfing."
+   },
+   {
+    "src": "media/pr-truso-house.webp",
+    "width": 881,
+    "height": 698,
+    "caption": "Modern reconstruction of a Truso house, 2020.",
+    "note": "It stands in a town yard, away from the site itself."
+   }
+  ],
+  "pr-widewuto-flag": [
+   {
+    "src": "media/pr-widewuto-flag.webp",
+    "width": 433,
+    "height": 392,
+    "caption": "The banner and arms of Widewuto, engraving from Christoph Hartknoch's \"Alt- und Neues Preussen\" (1684), after Simon Grunau."
+   }
+  ],
+  "pr-wurschayto": [
+   {
+    "src": "media/pr-wurschayto.webp",
+    "width": 1280,
+    "height": 736,
+    "caption": "Old oaks at Naujasėdžiai, south-east Lithuania, 2023.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/pr-wurschayto.webp",
+     "width": 1920,
+     "height": 1103
+    }
+   }
+  ],
+  "sa-aitvaras": [
+   {
+    "src": "media/sa-aitvaras.webp",
+    "width": 1280,
+    "height": 848,
+    "caption": "Meteors in the night sky over Estonia, August 2016.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-alabathis": [
+   {
+    "src": "media/sa-alabathis.webp",
+    "width": 1280,
+    "height": 607,
+    "caption": "A 19th-century flax comb with its flax; Musée du Léon, Brittany.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-alabathis.webp",
+     "width": 1920,
+     "height": 910
+    }
+   }
+  ],
+  "sa-algis": [
+   {
+    "src": "media/sa-algis.webp",
+    "width": 1000,
+    "height": 667,
+    "caption": "A crane in flight.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-apideme": [
+   {
+    "src": "media/sa-apideme.webp",
+    "width": 755,
+    "height": 1300,
+    "caption": "A farmhouse and its yard; Open-Air Museum of Lithuania, 2023.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-audros": [
+   {
+    "src": "media/sa-audros.webp",
+    "width": 766,
+    "height": 483,
+    "caption": "\"The Baltic at Palanga\" by Stanisław Witkiewicz, 1885.",
+    "note": "A later artwork, shown as an emblem of the storm."
+   }
+  ],
+  "sa-aukstejas": [
+   {
+    "src": "media/sa-aukstejas.webp",
+    "width": 1280,
+    "height": 745,
+    "caption": "Wide sky over the hillfort landscape at Riešė near Vilnius, 2015.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-aukstejas.webp",
+     "width": 1920,
+     "height": 1117
+    }
+   }
+  ],
+  "sa-ausra": [
+   {
+    "src": "media/sa-ausra.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "First light over the lake at Bridvaišis, Samogitia, 2011.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-ausra.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-austeja": [
+   {
+    "src": "media/sa-austeja.webp",
+    "width": 435,
+    "height": 482,
+    "caption": "Bees on the honeycomb.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-bentis": [
+   {
+    "src": "media/sa-bentis.webp",
+    "width": 392,
+    "height": 522,
+    "caption": "A forest path in the Ubagynė woods, Mažeikiai district, 2005.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-bezleja": [
+   {
+    "src": "media/sa-bezleja.webp",
+    "width": 960,
+    "height": 720,
+    "caption": "Evening sky over the Curonian Spit, 2013.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-birute": [
+   {
+    "src": "media/sa-birute-hill.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Birutė Hill at Palanga under its pines."
+   },
+   {
+    "src": "media/sa-birute-chapel.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The chapel of 1869 on the top of Birutė Hill.",
+    "large": {
+     "src": "media/large/sa-birute-chapel.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-breksta": [
+   {
+    "src": "media/sa-breksta.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Nightfall on the shore at Palanga, 2010.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-bubilas": [
+   {
+    "src": "media/sa-bubilas.webp",
+    "width": 867,
+    "height": 1300,
+    "caption": "A hollow-log beehive high in a tree, in the Suwałki region, 2011.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-bubilas.webp",
+     "width": 1733,
+     "height": 2600
+    }
+   }
+  ],
+  "sa-budintoja": [
+   {
+    "src": "media/sa-budintoja.webp",
+    "width": 1200,
+    "height": 1200,
+    "caption": "A cock in the farmyard.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-budintoja.webp",
+     "width": 1920,
+     "height": 1920
+    }
+   }
+  ],
+  "sa-datanus": [
+   {
+    "src": "media/sa-datanus.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Lithuanian rye bread.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-datanus.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-derintojas": [
+   {
+    "src": "media/sa-derintojas.webp",
+    "width": 1200,
+    "height": 1199,
+    "caption": "An 18th-century carved birch tankard; Norsk Folkemuseum, Oslo.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-dugnai": [
+   {
+    "src": "media/sa-dugnai.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "A wooden dough trough with baking tools; this one is in Lunz, Austria.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-dugnai.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "sa-ezagulis": [
+   {
+    "src": "media/sa-ezagulis.webp",
+    "width": 1280,
+    "height": 893,
+    "caption": "A table by the window in a Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-ezagulis.webp",
+     "width": 1920,
+     "height": 1339
+    }
+   }
+  ],
+  "sa-ezerinis": [
+   {
+    "src": "media/sa-ezerinis.webp",
+    "width": 1280,
+    "height": 876,
+    "caption": "Lake Plateliai in Samogitia, 2005.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-ezerinis.webp",
+     "width": 1920,
+     "height": 1314
+    }
+   }
+  ],
+  "sa-family-gods": [
+   {
+    "src": "media/sa-family-gods.webp",
+    "width": 1280,
+    "height": 640,
+    "caption": "A thatched Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-family-gods.webp",
+     "width": 1920,
+     "height": 960
+    }
+   }
+  ],
+  "sa-gardunytis": [
+   {
+    "src": "media/sa-gardunytis.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Sheep grazing on a green slope at Dūkštas, Lithuania, 2014.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-gardunytis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-gondu": [
+   {
+    "src": "media/sa-gondu.webp",
+    "width": 1104,
+    "height": 1440,
+    "caption": "Rue in flower, the plant of the Lithuanian bride's wreath.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-karvaitis": [
+   {
+    "src": "media/sa-karvaitis.webp",
+    "width": 1200,
+    "height": 801,
+    "caption": "Sheep by a farm at Žagarė, 2016.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-karvaitis.webp",
+     "width": 1920,
+     "height": 1281
+    }
+   }
+  ],
+  "sa-kaukai": [
+   {
+    "src": "media/sa-kaukai.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "An old thatched granary at the fishermen's farmstead, Klaipėda.",
+    "note": "Kaukai were said to live in such farm buildings.",
+    "large": {
+     "src": "media/large/sa-kaukai.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-kerpycius": [
+   {
+    "src": "media/sa-kerpycius.webp",
+    "width": 864,
+    "height": 1300,
+    "caption": "Haircap moss on the forest floor.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-kirnis": [
+   {
+    "src": "media/sa-kirnis.webp",
+    "width": 1280,
+    "height": 1132,
+    "caption": "Cherry blossom.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-kirnis.webp",
+     "width": 1920,
+     "height": 1698
+    }
+   }
+  ],
+  "sa-kremata": [
+   {
+    "src": "media/sa-kremata.webp",
+    "width": 1079,
+    "height": 1440,
+    "caption": "Pots over the open hearth of a Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-kremata.webp",
+     "width": 1920,
+     "height": 2562
+    }
+   }
+  ],
+  "sa-krikstas": [
+   {
+    "src": "media/sa-krikstas.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Wooden grave markers (krikštai) in the old cemetery of Preila, Curonian Spit, 2013.",
+    "large": {
+     "src": "media/large/sa-krikstas.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-krukis": [
+   {
+    "src": "media/sa-krukis.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "An old village smithy; this one is at Verpelét, Hungary.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-krukis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-lasicki-gods": [
+   {
+    "src": "media/sa-lasicki-gods.webp",
+    "width": 500,
+    "height": 699,
+    "caption": "Title page of Jan Łasicki's \"De diis Samagitarum\" in Wilhelm Mannhardt's edition (Riga, 1868).",
+    "note": "The first printing came out in Basel in 1615."
+   }
+  ],
+  "sa-laukpatis": [
+   {
+    "src": "media/sa-laukpatis.webp",
+    "width": 1280,
+    "height": 848,
+    "caption": "A reconstructed wooden hook-plough in a museum in Kraków.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-laukpatis.webp",
+     "width": 1920,
+     "height": 1272
+    }
+   }
+  ],
+  "sa-lazdona": [
+   {
+    "src": "media/sa-lazdona.webp",
+    "width": 1280,
+    "height": 1280,
+    "caption": "Ripe hazelnuts on the branch.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-ligicius": [
+   {
+    "src": "media/sa-ligicius.webp",
+    "width": 1280,
+    "height": 928,
+    "caption": "A 19th-century birchwood tankard from Norway, of the kind shared at a sealed bargain.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-ligicius.webp",
+     "width": 1920,
+     "height": 1392
+    }
+   }
+  ],
+  "sa-luibegeldas": [
+   {
+    "src": "media/sa-luibegeldas.webp",
+    "width": 1280,
+    "height": 850,
+    "caption": "Fallen acorns of the oak.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-luibegeldas.webp",
+     "width": 1920,
+     "height": 1275
+    }
+   }
+  ],
+  "sa-matergabia": [
+   {
+    "src": "media/sa-matergabia.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Lithuanian dark bread with seeds.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-matergabia.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-medvegalis": [
+   {
+    "src": "media/sa-medvegalis-air.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Medvėgalis hill from the air, 2010."
+   },
+   {
+    "src": "media/sa-medvegalis.webp",
+    "width": 1280,
+    "height": 330,
+    "caption": "Medvėgalis hill.",
+    "large": {
+     "src": "media/large/sa-medvegalis.webp",
+     "width": 1920,
+     "height": 495
+    }
+   }
+  ],
+  "sa-numeias": [
+   {
+    "src": "media/sa-numeias.webp",
+    "width": 1280,
+    "height": 932,
+    "caption": "A room in a Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-numeias.webp",
+     "width": 1920,
+     "height": 1398
+    }
+   }
+  ],
+  "sa-orthus": [
+   {
+    "src": "media/sa-orthus.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Lake Plateliai, 2007.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-perkunatete": [
+   {
+    "src": "media/sa-perkunatete.webp",
+    "width": 1280,
+    "height": 758,
+    "caption": "Sunset on Lake Totoriškės at Trakai, 2015.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-perkunatete.webp",
+     "width": 1920,
+     "height": 1138
+    }
+   }
+  ],
+  "sa-pesseias": [
+   {
+    "src": "media/sa-pesseias.webp",
+    "width": 1280,
+    "height": 961,
+    "caption": "The great stove of a Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-pesseias.webp",
+     "width": 1920,
+     "height": 1442
+    }
+   }
+  ],
+  "sa-pizius": [
+   {
+    "src": "media/sa-pizius.webp",
+    "width": 917,
+    "height": 1440,
+    "caption": "A couple in Dzūkian folk dress at Merkinė, 1935.",
+    "note": "Shown as an emblem; no old image is known."
+   }
+  ],
+  "sa-polengabia": [
+   {
+    "src": "media/sa-polengabia.webp",
+    "width": 1280,
+    "height": 853,
+    "caption": "Glowing embers under ash.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-polengabia.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "sa-prigirstytis": [
+   {
+    "src": "media/sa-prigirstytis.webp",
+    "width": 1280,
+    "height": 931,
+    "caption": "The porch doorway of a Samogitian house; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-prigirstytis.webp",
+     "width": 1920,
+     "height": 1397
+    }
+   }
+  ],
+  "sa-priparsis": [
+   {
+    "src": "media/sa-priparsis.webp",
+    "width": 1200,
+    "height": 735,
+    "caption": "A thatched farm building in a Samogitian farmstead; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-priparsis.webp",
+     "width": 1920,
+     "height": 1176
+    }
+   }
+  ],
+  "sa-ragaina": [
+   {
+    "src": "media/sa-ragaina.webp",
+    "width": 1200,
+    "height": 795,
+    "caption": "The Varnabūdė forest, Lithuania, 2018.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-ragaina.webp",
+     "width": 1920,
+     "height": 1272
+    }
+   }
+  ],
+  "sa-ratainycia": [
+   {
+    "src": "media/sa-ratainycia.webp",
+    "width": 1280,
+    "height": 914,
+    "caption": "A horse by a village road, plate from a 19th-century book on horse breeds.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-ratainycia.webp",
+     "width": 1920,
+     "height": 1371
+    }
+   }
+  ],
+  "sa-raugo-zemepatis": [
+   {
+    "src": "media/sa-raugo-zemepatis.webp",
+    "width": 1280,
+    "height": 900,
+    "caption": "Barrels in the store-room of a Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-raugo-zemepatis.webp",
+     "width": 1920,
+     "height": 1351
+    }
+   }
+  ],
+  "sa-satrija": [
+   {
+    "src": "media/sa-satrija-hill.webp",
+    "width": 1280,
+    "height": 885,
+    "caption": "Šatrija hill in low sun.",
+    "large": {
+     "src": "media/large/sa-satrija-hill.webp",
+     "width": 1920,
+     "height": 1327
+    }
+   }
+  ],
+  "sa-silinytis": [
+   {
+    "src": "media/sa-silinytis.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Mossy pine forest at Degučiai, Lithuania, 2014.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-silinytis.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-srutis": [
+   {
+    "src": "media/sa-srutis.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "Wool dyed with plant colours, hung out to dry.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-srutis.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "sa-tavalas": [
+   {
+    "src": "media/sa-tavalas.webp",
+    "width": 1200,
+    "height": 901,
+    "caption": "A smith's workshop with forge, anvils and tongs; Zuiderzee Museum, the Netherlands.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-tavalas.webp",
+     "width": 1920,
+     "height": 1442
+    }
+   }
+  ],
+  "sa-trotytojas": [
+   {
+    "src": "media/sa-trotytojas.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "Sparks flying from embers.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-trotytojas.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-ublanycia": [
+   {
+    "src": "media/sa-ublanycia.webp",
+    "width": 1280,
+    "height": 1336,
+    "caption": "Mortar, shovels and other wooden household gear; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-ublanycia.webp",
+     "width": 1920,
+     "height": 2005
+    }
+   }
+  ],
+  "sa-uzpelene": [
+   {
+    "src": "media/sa-uzpelene.webp",
+    "width": 1021,
+    "height": 1440,
+    "caption": "The mouth of a Samogitian farmhouse stove; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-uzpelene.webp",
+     "width": 1843,
+     "height": 2600
+    }
+   }
+  ],
+  "sa-vaizgantas": [
+   {
+    "src": "media/sa-vaizgantas.webp",
+    "width": 1200,
+    "height": 800,
+    "caption": "A field of flax in blue flower.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-vaizgantas.webp",
+     "width": 1920,
+     "height": 1280
+    }
+   }
+  ],
+  "sa-valgina": [
+   {
+    "src": "media/sa-valgina.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "Cattle at pasture in the Jonava district, 2012.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-valgina.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "sa-veliona": [
+   {
+    "src": "media/sa-veliona.webp",
+    "width": 1280,
+    "height": 905,
+    "caption": "A laid table in a Samogitian farmhouse; Open-Air Museum of Lithuania.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-veliona.webp",
+     "width": 1920,
+     "height": 1357
+    }
+   }
+  ],
+  "sa-warpulis": [
+   {
+    "src": "media/sa-warpulis.webp",
+    "width": 868,
+    "height": 1440,
+    "caption": "Thunder-laden mammatus clouds over Lithuania, 2016.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-warpulis.webp",
+     "width": 1568,
+     "height": 2600
+    }
+   }
+  ],
+  "sa-zemininkas": [
+   {
+    "src": "media/sa-zemininkas.webp",
+    "width": 1280,
+    "height": 960,
+    "caption": "The long table of an old Lithuanian farmhouse; Open-Air Museum of Lithuania, 2022.",
+    "note": "Shown as an emblem; no old image is known.",
+    "large": {
+     "src": "media/large/sa-zemininkas.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "se-selpils": [
+   {
+    "src": "media/se-selpils-photo.webp",
+    "width": 1280,
+    "height": 855,
+    "caption": "The castle mound of Sēlpils, now an island in the Daugava, 2017.",
+    "note": "The masonry is from the later stone castle.",
+    "large": {
+     "src": "media/large/se-selpils-photo.webp",
+     "width": 1920,
+     "height": 1282
+    }
+   },
+   {
+    "src": "media/se-selpils.webp",
+    "width": 1280,
+    "height": 1218,
+    "caption": "Plan of the castle of Sēlpils above the Daugava, from A. Sapunov's book of 1893."
+   }
+  ],
+  "sg-mezotne": [
+   {
+    "src": "media/sg-mezotne-photo.webp",
+    "width": 800,
+    "height": 600,
+    "caption": "The hillfort of Mežotne above the Lielupe, seen from the palace."
+   }
+  ],
+  "sg-tervete": [
+   {
+    "src": "media/sg-tervete-hill.webp",
+    "width": 1280,
+    "height": 859,
+    "caption": "The hillfort of Tērvete, 2010.",
+    "large": {
+     "src": "media/large/sg-tervete-hill.webp",
+     "width": 1897,
+     "height": 1273
+    }
+   }
+  ],
+  "yo-sudovian-gods": [
+   {
+    "src": "media/pr-goat-offering.webp",
+    "width": 944,
+    "height": 1403,
+    "caption": "The goat offering, woodcut from an early printing of the Sudovian Book, 16th century."
+   }
+  ],
+  "yo-szurpily": [
+   {
+    "src": "media/yo-szurpily-hill.webp",
+    "width": 1200,
+    "height": 900,
+    "caption": "The way up the hillfort of Szurpiły from the south, in autumn.",
+    "large": {
+     "src": "media/large/yo-szurpily-hill.webp",
+     "width": 1920,
+     "height": 1440
+    }
+   }
+  ],
+  "yo-szwajcaria": [
+   {
+    "src": "media/yo-szwajcaria-photo.webp",
+    "width": 640,
+    "height": 427,
+    "caption": "The Yotvingian barrow cemetery near Suwałki, August 2004."
+   }
+  ]
+ }
+}

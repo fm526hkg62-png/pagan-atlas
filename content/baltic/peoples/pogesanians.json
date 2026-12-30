@@ -1,0 +1,231 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "pogesanians",
+  "order": 2.2,
+  "name": "Pogesanians",
+  "native": "Paguddi",
+  "forms": [
+   "Pogesani (Peter of Dusburg)",
+   "Pogesania (the land)",
+   "Hoggerland"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic",
+  "span": "Antiquity to the 14th century",
+  "years": [
+   1,
+   1400
+  ],
+  "lands": "The land round Lake Drużno and the Elbląg upland, from the Vistula Lagoon south to Pasłęk and Morąg.",
+  "centre": {
+   "lat": 54.05,
+   "lon": 19.75
+  },
+  "summary": "The Pogesanians lived round the lake on whose shore stood Truso, the Viking Age market where Scandinavians and Prussians traded amber, furs and silver. The English traveller Wulfstan sailed there about 890 and described what he saw among the people of the coast: the dead kept unburned for a month or more among their kin with drinking and games, the dead man's wealth laid out in heaps along a mile and raced for on horseback, and then the burning with weapons and clothes. Peter of Dusburg lists Pogesania among the eleven Prussian lands. The Pogesanians joined the great rising of 1260 under their leader Auttume and held out among the last. The gods and rites they shared with the other Prussians are on the page of the Old Prussians.",
+  "witnesses": [
+   "Wulfstan's voyage, in the Old English Orosius (c. 890).",
+   "Peter of Dusburg, Chronicle of the Prussian Land (1326).",
+   "Excavations at Truso (Janów Pomorski) and the cemeteries round Elbląg."
+  ],
+  "timeline": [
+   {
+    "when": "c. 890",
+    "year": 890,
+    "text": "Wulfstan sails to Truso and describes the funerals of the coast."
+   },
+   {
+    "when": "1237",
+    "year": 1237,
+    "text": "The Teutonic Order founds Elbing on the edge of Pogesania."
+   },
+   {
+    "when": "1260-1274",
+    "year": 1260,
+    "text": "The Pogesanians rise under Auttume."
+   },
+   {
+    "when": "1277",
+    "year": 1277,
+    "text": "After a last rising many Pogesanians leave for Lithuania."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Pogesanians alone. The powers they honoured with their kin are on the page of the Old Prussians.",
+   "festival": "No feast is recorded from the Pogesanians under a name of its own. The year they kept with their kin is on the page of the Old Prussians.",
+   "lore": "No separate account of how the Pogesanians pictured the world has come down. What they shared with their kin is on the page of the Old Prussians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      19.1,
+      54.3
+     ],
+     [
+      19.1,
+      54.35
+     ],
+     [
+      19.5,
+      54.41
+     ],
+     [
+      19.7,
+      54.5
+     ],
+     [
+      19.73,
+      54.4
+     ],
+     [
+      20.0,
+      54.3
+     ],
+     [
+      20.3,
+      54.0
+     ],
+     [
+      20.3,
+      53.7
+     ],
+     [
+      19.9,
+      53.7
+     ],
+     [
+      19.88,
+      53.8
+     ],
+     [
+      19.73,
+      53.8
+     ],
+     [
+      19.69,
+      53.9
+     ],
+     [
+      19.3,
+      54.15
+     ],
+     [
+      19.27,
+      54.3
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "pr-truso",
+   "cat": "site",
+   "name": "Truso and the Aestian shore",
+   "forms": [
+    "Truso (Wulfstan, c. 890)"
+   ],
+   "line": "The trading port on Lake Drużno where Wulfstan learned how the Este kept, mourned and burned their dead.",
+   "text": "Wulfstan sailed for seven days from Hedeby to Truso, which stood on a lake from which the Ilfing flowed into the Vistula lagoon. Excavations at Janów Pomorski since 1982 by Marek Jagodziński have uncovered the emporium: a harbour, workshops for amber, glass and metal, weights and Arabic silver, in use from the late eighth to the early eleventh century, with a strongly Scandinavian material culture set in Prussian country. Truso is included as a site because it anchors the only eyewitness-style description of Prussian funerals to a place that can be visited.",
+   "describes": "8th-11th century",
+   "recorded": "c. 890; excavated from 1982",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "Janów Pomorski, near Elbląg, Poland",
+    "lat": 54.08,
+    "lon": 19.45,
+    "exact": true
+   },
+   "scene": "A summer morning on the reed-fringed lake shore: clinker-built boats drawn up, plank-walled houses, an amber worker's bench. Beyond the settlement, on rising ground, riders gather for the funeral race described in the linked rite.",
+   "elements": [
+    "site: harbour, long houses, amber working (excavations at Janów Pomorski)",
+    "people: mixed Scandinavian and Prussian dress of the 9th century",
+    "infill: exact layout and number of buildings"
+   ],
+   "sources": [
+    "wulfstan",
+    "archaeology: Jagodziński, Truso excavations 1982 onward"
+   ],
+   "scholarship": [
+    "Jagodziński 2010",
+    "Englert & Trakadas 2009"
+   ],
+   "links": [
+    "pr-wulfstan-funeral",
+    "ae-amber"
+   ],
+   "image": {
+    "file": "A Map of Europe for the Illustration of King Alfred's Anglo-Saxon translation of Orosius. Engraved by J. Bayly.jpg",
+    "shows": "An 18th-century map illustrating King Alfred's Orosius, the text that preserves Wulfstan's voyage.",
+    "relation": "artifact",
+    "licence": "Public domain",
+    "credit": "Drawn up by Johann Reinhold Forster and his son Georg Forster",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:A_Map_of_Europe_for_the_Illustration_of_King_Alfred%27s_Anglo-Saxon_translation_of_Orosius._Engraved_by_J._Bayly.jpg",
+    "verified": true
+   },
+   "photo": {
+    "file": "Truso rekonstrukcja chaty.jpg",
+    "shows": "Reconstructed house at the Truso site.",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Aleksander Durkiewicz",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Truso_rekonstrukcja_chaty.jpg",
+    "verified": true
+   },
+   "years": [
+    700,
+    1100
+   ]
+  },
+  {
+   "id": "pr-wulfstan-funeral",
+   "cat": "rite",
+   "name": "The funeral horse-race of the Este",
+   "line": "The dead lay unburned for a month or more while kin drank and played; then his goods were set out in heaps and raced for on horseback.",
+   "text": "Wulfstan told King Alfred that among the Este a dead man lies in his house, unburned, among kin and friends for a month or two, and kings and great men longer, sometimes half a year, with drinking and games until the day of burning. On that day what is left of his wealth is divided into five or six portions and laid out over a mile, the largest farthest from the town. All the men with the swiftest horses in the land race for them, and each takes the heap he reaches first. Then the dead man is carried out and burned with his weapons and clothes, and it is a disgrace if any bone is left unburned. He adds that one kindred among the Este knows how to make cold, which is how the dead lie so long without decay.",
+   "describes": "9th century",
+   "recorded": "c. 890",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "The country around Truso (Janów Pomorski, Poland)",
+    "lat": 54.1,
+    "lon": 19.48,
+    "exact": false
+   },
+   "scene": "A long green ridge above the lake on a bright summer day. Six heaps of goods, cloth, weapons, silver and amber, stand at intervals toward the horizon. A dozen riders on small strong horses burst from the edge of the settlement; behind them the house of the dead stands with its door open and mourners with drinking horns.",
+   "elements": [
+    "site: the heaps of goods, the race, the long lying-in-state (Wulfstan)",
+    "people: horse gear and weapons from 9th-century Prussian graves",
+    "infill: the terrain of the course"
+   ],
+   "sources": [
+    "wulfstan"
+   ],
+   "scholarship": [
+    "Bately & Englert 2007",
+    "Englert & Trakadas 2009"
+   ],
+   "links": [
+    "pr-truso",
+    "pr-cremation"
+   ],
+   "years": [
+    800,
+    900
+   ]
+  }
+ ]
+}

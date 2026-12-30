@@ -1,0 +1,104 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "jervians",
+  "order": 12.6,
+  "name": "Jervians",
+  "native": "Järvalased",
+  "forms": [
+   "Gerwanenses (Henry of Livonia)",
+   "Jerwia, Järvamaa (the land)"
+  ],
+  "family": "Finnic",
+  "branch": "Finnic",
+  "span": "Iron Age to the 19th century",
+  "years": [
+   1,
+   1900
+  ],
+  "lands": "The inland plain at the centre of Estonia, around Paide and Türi, with the small lands of Mõhu, Nurmekund, Vaiga and Alempois beside it.",
+  "centre": {
+   "lat": 58.95,
+   "lon": 25.6
+  },
+  "summary": "The Jervians lived in the middle of the country, a land of bogs, springs and open fields with few forts. Henry of Livonia names their village of Carethen as large and fair, and tells how armies crossed Jerwia again and again because every road in Estonia ran through it. The Jervians accepted baptism in 1217 to 1220 and in the rising of 1223 first sent their priests away unharmed and then joined the siege of the Danes at Tallinn. Around them lay several small lands that Henry names separately and that left no record of their own. The springs of the Pandivere edge, among the strongest in Estonia, were held holy, and coins and ornaments were dropped into them for healing into the nineteenth century. The gods and rites they shared with their kin are on the page of the Estonians.",
+  "witnesses": [
+   "Henry of Livonia, Chronicle (1220s).",
+   "Offering springs and holy groves recorded in the nineteenth and twentieth centuries."
+  ],
+  "timeline": [
+   {
+    "when": "1212",
+    "year": 1212,
+    "text": "A crusading army first reaches Jerwia."
+   },
+   {
+    "when": "1217-1220",
+    "year": 1217,
+    "text": "The Jervians accept baptism."
+   },
+   {
+    "when": "1223",
+    "year": 1223,
+    "text": "The Jervians send their priests away unharmed and later join the great rising."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Jervians alone. The powers they honoured with their kin are on the page of the Estonians.",
+   "festival": "No feast is recorded from the Jervians under a name of its own. The year they kept with their kin is on the page of the Estonians.",
+   "site": "No holy place is recorded as belonging to the Jervians alone. The holy places of their kin are on the page of the Estonians.",
+   "rite": "No rite is recorded as belonging to the Jervians alone. The rites they shared are on the page of the Estonians.",
+   "lore": "No separate account of how the Jervians pictured the world has come down. What they shared with their kin is on the page of the Estonians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      25.0,
+      58.75
+     ],
+     [
+      25.4,
+      59.3
+     ],
+     [
+      25.8,
+      59.3
+     ],
+     [
+      26.24,
+      58.94
+     ],
+     [
+      26.0,
+      58.95
+     ],
+     [
+      25.39,
+      58.85
+     ],
+     [
+      25.38,
+      58.61
+     ],
+     [
+      25.24,
+      58.6
+     ],
+     [
+      25.21,
+      58.68
+     ],
+     [
+      25.04,
+      58.7
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

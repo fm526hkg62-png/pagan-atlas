@@ -1,0 +1,255 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "aestii",
+  "order": 1,
+  "name": "Aestii",
+  "native": "Unknown. Aestii is the name used by Roman and Gothic writers.",
+  "forms": [
+   "Aestiorum gentes (Tacitus, 98 CE)",
+   "Hestis (Cassiodorus, c. 523-526)",
+   "Aesti (Jordanes, 551)",
+   "Este, Estum (Wulfstan, c. 890)"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic (probable ancestors of the Old Prussians and their neighbours)",
+  "span": "1st to 9th century CE in written sources; amber working on this coast from about 3000 BCE",
+  "years": [
+   -3000,
+   900
+  ],
+  "lands": "The amber coast of the south-eastern Baltic, centred on the Sambian peninsula and the Vistula lagoon.",
+  "centre": {
+   "lat": 54.8,
+   "lon": 20.2
+  },
+  "summary": "Aestii is the name under which the peoples of the amber coast first enter history. Tacitus heard of them through the Roman amber trade, a Gothic king corresponded with them, and an Anglo-Saxon seafarer described their funerals. Most scholars take them to be Baltic-speakers ancestral to the Old Prussians, though the name later passed to the unrelated Finnic Estonians. The Atlas treats the Aestii as the antique horizon of the Baltic region: three short texts spread over eight centuries, and an archaeological record that reaches back to Neolithic amber carving.",
+  "witnesses": [
+   "Tacitus (98 CE): second-hand, through traders, but precise.",
+   "Cassiodorus (c. 525): a royal letter of thanks for amber.",
+   "Wulfstan (c. 890): a traveller's report; see the Old Prussians.",
+   "Archaeology: amber workshops and richly furnished graves of the Roman period."
+  ],
+  "timeline": [
+   {
+    "when": "c. 3000 BCE",
+    "year": -3000,
+    "text": "Amber figurines and discs are carved on the Curonian and Sambian coast (the Juodkrantė and Šventoji finds)."
+   },
+   {
+    "when": "1st-4th century CE",
+    "year": 1,
+    "text": "The Amber Road carries Sambian amber to Aquileia and Rome."
+   },
+   {
+    "when": "98 CE",
+    "year": 98,
+    "text": "Tacitus describes the Aestii, their mother goddess and their boar emblems."
+   },
+   {
+    "when": "c. 523-526",
+    "year": 523,
+    "text": "Theodoric the Great thanks the Aesti for an embassy bringing amber."
+   },
+   {
+    "when": "c. 890",
+    "year": 890,
+    "text": "Wulfstan visits Truso and describes the Este."
+   }
+  ],
+  "absences": {
+   "festival": "No festival of the Aestii is described in any source.",
+   "lore": "No account of the world picture of this people survives under their own name. The Cosmos and Lore of their neighbours and kin, named in the summary, shows the world they shared."
+  },
+  "territory": {
+   "around": 100,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      19.2,
+      54.2
+     ],
+     [
+      19.4,
+      54.5
+     ],
+     [
+      19.9,
+      54.9
+     ],
+     [
+      20.9,
+      55.0
+     ],
+     [
+      21.3,
+      54.7
+     ],
+     [
+      21.0,
+      54.3
+     ],
+     [
+      20.0,
+      54.1
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "ae-mother",
+   "cat": "god",
+   "name": "The Mother of the Gods",
+   "forms": [
+    "mater deum (Tacitus)"
+   ],
+   "line": "The goddess of the amber-gatherers, whose boar emblem protected her worshipper even among enemies.",
+   "text": "Tacitus writes of the Aestii: \"They worship the mother of the gods. As the emblem of that belief they wear the shapes of wild boars; this, in place of arms and of any other protection, keeps the worshipper of the goddess safe even among enemies.\" The phrase \"mother of the gods\" is a Roman's translation, modelled on Cybele, of a native goddess whose name he did not know. She has been compared with the later Baltic earth mother (Žemyna, Zemes māte) and with Germanic Nerthus and Freyja, whose animal was the boar; a few boar-shaped fittings are known from Baltic and Germanic graves of the period.",
+   "describes": "1st century CE",
+   "recorded": "98 CE",
+   "evidence": [
+    "chronicle",
+    "reconstruction"
+   ],
+   "confidence": "attested",
+   "quotes": [
+    {
+     "src": "tacitus",
+     "at": "Germania 45",
+     "lang": "Latin",
+     "orig": "Matrem deum venerantur. Insigne superstitionis formas aprorum gestant",
+     "en": "They worship the mother of the gods. As the emblem of that belief they wear the shapes of wild boars",
+     "checked": false
+    }
+   ],
+   "sources": [
+    "tacitus 45"
+   ],
+   "scholarship": [
+    "Gimbutas 1963",
+    "Bojtár 1999",
+    "Rives 1999"
+   ],
+   "links": [
+    "lt-zemyna",
+    "lv-mothers"
+   ],
+   "image": {
+    "file": "Blaeu 1645 - Germaniae veteris typus.jpg",
+    "shows": "Willem Blaeu's 1645 map of ancient Germania after Tacitus and Ptolemy, placing the Aestii on the Baltic shore.",
+    "relation": "artifact",
+    "note": "A map, not a depiction; a boar-shaped fitting from a museum collection would be better if one can be found on Commons.",
+    "licence": "Public domain",
+    "credit": "",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Blaeu_1645_-_Germaniae_veteris_typus.jpg",
+    "verified": true
+   },
+   "years": [
+    1,
+    100
+   ]
+  },
+  {
+   "id": "ae-amber",
+   "cat": "site",
+   "name": "The amber coast of Sambia",
+   "forms": [
+    "glesum (the Aestian word for amber, in Tacitus)"
+   ],
+   "line": "The shore where, Tacitus says, the Aestii alone of all peoples gather amber in the shallows and on the beach.",
+   "text": "\"They also search the sea, and alone of all peoples gather amber, which they call glesum, in the shallows and on the shore itself,\" says Tacitus, adding that they did not know or care what it was until Roman luxury gave it a name and a price. The Sambian peninsula holds the world's largest amber deposit, and Roman-period graves of the Dollkeim-Kovrovo culture there are rich in imported bronze, glass and coins. Long before, about 3000 BCE, craftsmen on the same coast carved amber into discs with rayed crosses, animal heads and human figures, known from the Juodkrantė hoard and the Šventoji settlements. Their meaning is unknown, but they are the oldest religious art of the region, and amber kept its protective reputation into modern folk custom.",
+   "describes": "c. 3000 BCE to 5th century CE",
+   "recorded": "98 CE; finds from the 19th century onward",
+   "evidence": [
+    "chronicle",
+    "archaeology"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "The coast near Yantarny (Palmnicken), Sambian peninsula, Kaliningrad Oblast",
+    "lat": 54.87,
+    "lon": 19.94,
+    "exact": true
+   },
+   "scene": "A wide Baltic beach under sand cliffs on a bright morning after a storm. Men and women in belted wool wade in the surf with hand nets and pick honey-coloured lumps from the weed line. A trader with a pack mule waits on the dunes. Low sun, sea mist, gulls.",
+   "elements": [
+    "site: amber gathered in the shallows and on the shore (Tacitus)",
+    "people: dress and ornaments of the Roman-period Sambian graves",
+    "infill: the trader; gathering by net is documented only later"
+   ],
+   "sources": [
+    "tacitus 45",
+    "cassiodorus",
+    "archaeology: Dollkeim-Kovrovo culture graves; Juodkrantė hoard; Šventoji settlements"
+   ],
+   "scholarship": [
+    "Gimbutas 1963",
+    "Bliujienė 2011",
+    "Rimantienė 2005"
+   ],
+   "links": [
+    "pr-truso"
+   ],
+   "image": {
+    "file": "Amber disk, Neolithic period, 3096-2885 BC, Lithuania.jpg",
+    "shows": "Neolithic amber disc with cross ornament.",
+    "relation": "artifact",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Ke an",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Amber_disk,_Neolithic_period,_3096-2885_BC,_Lithuania.jpg",
+    "verified": true
+   },
+   "photo": {
+    "need": "A photograph of the Baltic shore at Yantarny or of the Sambian cliffs, from Commons."
+   },
+   "years": [
+    -3000,
+    500
+   ]
+  },
+  {
+   "id": "ae-boar",
+   "cat": "rite",
+   "name": "Wearing the boar",
+   "line": "A boar-shaped token worn as the goddess's sign, trusted more than weapons.",
+   "text": "The boar emblem is the only Aestian religious practice Tacitus describes. He treats it as an amulet that makes its wearer inviolable, in the same breath noting that the Aestii rarely use iron and fight with clubs. Boar imagery on helmets and fittings is well known among Germanic neighbours, and Tacitus himself says the Aestii resemble the Suebi in rites and dress, so the custom may have been shared around the Baltic. An Aestian example has yet to be excavated.",
+   "describes": "1st century CE",
+   "recorded": "98 CE",
+   "evidence": [
+    "chronicle"
+   ],
+   "confidence": "thin",
+   "mood": "dusk",
+   "place": {
+    "name": "A settlement on the Sambian peninsula, Kaliningrad Oblast",
+    "lat": 54.9,
+    "lon": 20.2,
+    "exact": false
+   },
+   "scene": "A threshold at dusk: a woman fastens a small bronze boar to the cloak of a man about to leave with a pack of amber. Behind them a hearth glows inside a timber house; beyond, pine forest and the last light on the sea.",
+   "elements": [
+    "people: the boar emblem worn for protection (Tacitus)",
+    "infill: the form of the emblem as a bronze brooch; the scene of departure"
+   ],
+   "sources": [
+    "tacitus 45"
+   ],
+   "scholarship": [
+    "Rives 1999",
+    "Bojtár 1999"
+   ],
+   "links": [
+    "ae-mother"
+   ],
+   "years": [
+    1,
+    100
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "sambians",
+  "order": 2.5,
+  "name": "Sambians",
+  "native": "Sembi",
+  "forms": [
+   "Sembi, Sambi (Adam of Bremen)",
+   "Sambite (Peter of Dusburg)",
+   "Samland, Sambia (the land)"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic",
+  "span": "Antiquity to the 17th century",
+  "years": [
+   1,
+   1700
+  ],
+  "lands": "The Sambian peninsula between the Vistula and Curonian lagoons, the amber coast of the Baltic.",
+  "centre": {
+   "lat": 54.85,
+   "lon": 20.4
+  },
+  "summary": "The Sambians lived on the amber coast, and theirs is the best recorded of all the Prussian lands. Adam of Bremen wrote about 1075 that the Sembi were a most humane people who helped those in danger at sea, set no value on gold and furs, and let no Christian come near their groves and springs. Sambia was the richest and most populous Prussian land and the last of the coast to fall, in 1255. Here the old religion lasted longest. The Sudovian Book of the 1520s describes the gods and the goat offering of the Sudovians whom the Order had settled on the Sambian coast, and in 1520 the freeman Valtin Supplit of that coast offered a black bull on the shore, with the leave of the authorities, to keep an enemy fleet away. Prussian was preached in Sambian churches until the seventeenth century. The gods and rites they shared with the other Prussians are on the page of the Old Prussians.",
+  "witnesses": [
+   "Adam of Bremen, History of the Archbishops of Hamburg (c. 1075).",
+   "Peter of Dusburg, Chronicle of the Prussian Land (1326).",
+   "The Sudovian Book (c. 1520-1530) and the church visitations of Sambia.",
+   "The Prussian catechisms (1545, 1561), in the Sambian dialect."
+  ],
+  "timeline": [
+   {
+    "when": "c. 1075",
+    "year": 1075,
+    "text": "Adam of Bremen describes the Sembi and their forbidden groves."
+   },
+   {
+    "when": "1255",
+    "year": 1255,
+    "text": "A crusade led by King Ottokar of Bohemia conquers Sambia; Königsberg is founded."
+   },
+   {
+    "when": "1520",
+    "year": 1520,
+    "text": "Valtin Supplit offers a bull on the shore against a hostile fleet."
+   },
+   {
+    "when": "1561",
+    "year": 1561,
+    "text": "The Enchiridion is printed in Sambian Prussian."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Sambians alone. The powers they honoured with their kin are on the page of the Old Prussians.",
+   "festival": "No feast is recorded from the Sambians under a name of its own. The year they kept with their kin is on the page of the Old Prussians.",
+   "site": "No holy place is recorded as belonging to the Sambians alone. The holy places of their kin are on the page of the Old Prussians.",
+   "lore": "No separate account of how the Sambians pictured the world has come down. What they shared with their kin is on the page of the Old Prussians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      19.7,
+      54.5
+     ],
+     [
+      19.95,
+      54.76
+     ],
+     [
+      19.92,
+      54.89
+     ],
+     [
+      19.96,
+      54.96
+     ],
+     [
+      20.37,
+      54.95
+     ],
+     [
+      20.62,
+      55.02
+     ],
+     [
+      20.65,
+      54.96
+     ],
+     [
+      21.23,
+      54.9
+     ],
+     [
+      21.22,
+      54.7
+     ],
+     [
+      20.51,
+      54.68
+     ],
+     [
+      20.37,
+      54.6
+     ],
+     [
+      19.96,
+      54.6
+     ],
+     [
+      19.9,
+      54.5
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "pr-goat-offering",
+   "cat": "rite",
+   "name": "The goat offering of the Sudovians",
+   "forms": [
+    "Wourschaity, Wurschayt (the officiating elder)"
+   ],
+   "line": "A village's offering of a he-goat in a barn, with the gods named one by one and loaves tossed through the fire.",
+   "text": "The Sudovian Book describes how four or six villages together buy a he-goat and gather in a barn around a long fire. The elder, the Wourschaity, lays both hands on the goat and calls on the gods in order, naming what each gives. The men lift the goat while he prays, then he slaughters it, catches the blood and sprinkles the people and their cattle. The meat is boiled; meanwhile the women bring wheat dough, and the men, standing on either side of the fire, throw the loaves back and forth through the flames until they are baked. They eat and drink through the night from horns, and before dawn bury the bones and scraps outside the village so that no animal can reach them. A manuscript of the book has a drawing of the elder with the goat.",
+   "describes": "early 16th century, Sambia",
+   "recorded": "1520s; printed 1561 onward",
+   "evidence": [
+    "later"
+   ],
+   "confidence": "attested",
+   "mood": "midnight",
+   "place": {
+    "name": "A village barn in the 'Sudovian Corner' of Sambia (Kaliningrad Oblast)",
+    "lat": 54.9,
+    "lon": 19.98,
+    "exact": false
+   },
+   "scene": "The inside of a large thatched barn at night, doors open to fog and stars. A long fire burns down the middle. Men on either side toss flat loaves through the flames; at the head an old man in a wreath raises a horn. Firelight on faces, rafters and a cauldron, sparks rising through the smoke-hole.",
+   "elements": [
+    "site: the barn, the long fire, loaves thrown through the flames, horn drinking, the officiating elder (Sudovian Book)",
+    "people: early 16th-century Sambian peasant dress",
+    "infill: the barn's construction and number of people"
+   ],
+   "sources": [
+    "sudovian",
+    "maletius"
+   ],
+   "scholarship": [
+    "Mannhardt 1936",
+    "Vėlius 1996-2005"
+   ],
+   "links": [
+    "yo-sudovian-gods",
+    "pr-list-1530"
+   ],
+   "image": {
+    "file": "Sudovian Book - sacrifice of goat.jpg",
+    "shows": "Woodcut of the goat offering from an early printing of the Sudovian Book.",
+    "relation": "depiction",
+    "licence": "Public domain",
+    "credit": "AnonymousUnknown author",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Sudovian_Book_-_sacrifice_of_goat.jpg",
+    "verified": true
+   },
+   "years": [
+    1500,
+    1550
+   ]
+  }
+ ]
+}

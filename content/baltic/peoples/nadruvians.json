@@ -1,0 +1,245 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "nadruvians",
+  "order": 2.6,
+  "name": "Nadruvians",
+  "native": "Nadruvi",
+  "forms": [
+   "Nadrowite (Peter of Dusburg)",
+   "Nadrovia, Nadruva (the land)"
+  ],
+  "family": "Baltic",
+  "branch": "West Baltic",
+  "span": "Antiquity to the 13th century",
+  "years": [
+   1,
+   1300
+  ],
+  "lands": "The upper valley of the Pregel and its headwaters, around the later Insterburg and Gumbinnen.",
+  "centre": {
+   "lat": 54.65,
+   "lon": 21.9
+  },
+  "summary": "Nadruvia holds a special place among the Prussian lands, because Peter of Dusburg sets in it the most famous sanctuary of the Balts. In the middle of this people, he writes, was a place called Romow, and there lived the Criwe, whom Prussians, Lithuanians and the peoples of Livonia honoured as others honour a pope. His messenger, carrying his staff, was received with reverence by rulers and people alike, and an everlasting fire was kept there. A third of the spoil of every victory was sent to him to be burned. The Nadruvians were conquered in 1274 to 1275. Most submitted and a few went to Lithuania, and the chronicler says the land was left a wilderness. The gods and rites they shared with the other Prussians are on the page of the Old Prussians.",
+  "witnesses": [
+   "Peter of Dusburg, Chronicle of the Prussian Land (1326), book 3, chapter 5."
+  ],
+  "timeline": [
+   {
+    "when": "1274-1275",
+    "year": 1274,
+    "text": "The Teutonic Order conquers Nadruvia fort by fort."
+   },
+   {
+    "when": "1275",
+    "year": 1275,
+    "text": "Some Nadruvians leave for Lithuania."
+   },
+   {
+    "when": "1326",
+    "year": 1326,
+    "text": "Peter of Dusburg writes of Romow and the Criwe."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Nadruvians alone. The powers they honoured with their kin are on the page of the Old Prussians.",
+   "festival": "No feast is recorded from the Nadruvians under a name of its own. The year they kept with their kin is on the page of the Old Prussians.",
+   "rite": "No rite is recorded as belonging to the Nadruvians alone. The rites they shared are on the page of the Old Prussians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      21.1,
+      54.91
+     ],
+     [
+      21.24,
+      54.95
+     ],
+     [
+      22.35,
+      54.98
+     ],
+     [
+      22.43,
+      54.95
+     ],
+     [
+      22.5,
+      54.5
+     ],
+     [
+      22.33,
+      54.44
+     ],
+     [
+      22.25,
+      54.2
+     ],
+     [
+      21.7,
+      54.2
+     ],
+     [
+      21.65,
+      54.36
+     ],
+     [
+      21.3,
+      54.4
+     ],
+     [
+      21.29,
+      54.49
+     ],
+     [
+      21.2,
+      54.5
+     ],
+     [
+      21.23,
+      54.85
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "pr-romowe",
+   "cat": "site",
+   "name": "Romowe",
+   "forms": [
+    "Romow (Dusburg, 1326)",
+    "Rickoyott (Grunau)",
+    "Romuva (modern Lithuanian)"
+   ],
+   "line": "The sacred place in Nadrovia where, Dusburg says, a priest called the Criwe kept a perpetual fire and was obeyed like a pope.",
+   "text": "Peter of Dusburg writes that in the middle of the pagan nation, in Nadrovia, there was a place called Romow, \"which took its name from Rome\", where lived the Criwe, whom the Prussians, Lithuanians and the peoples of Livonia revered as the faithful revere the pope. His messenger, carrying his staff or another known sign, was honoured by kings and commoners alike. He kept a perpetual fire, \"as in the old law\", told the kin of the dead what the dead had looked like as they passed his house, and received a third of the spoils of victory, which he burned. Dusburg is the one medieval witness, and the site itself has not yet been found. Grunau later called it Rickoyott and described its oak and idols.",
+   "describes": "13th century",
+   "recorded": "1326",
+   "evidence": [
+    "chronicle",
+    "reconstruction"
+   ],
+   "confidence": "contested",
+   "contested": "Romowe rests on Dusburg alone, writing forty years after the conquest. S. C. Rowell suggests that he modelled it on the Church, with its own Rome and pope. Rasa Mažeika (2023) argues that he was neither inventing nor reporting literally, but retelling a legend about a powerful priest of the past, and notes that Old Prussian paps meant \"priest\". Details such as the third of the booty and the seers of the dead do have parallels in the Rhymed Chronicle and the Treaty of Christburg. A real regional sanctuary (an alkas) whose importance Dusburg inflated is the cautious middle reading. The name is more likely from a Baltic root ram-/rom-, \"calm, quiet\", than from Rome.",
+   "quotes": [
+    {
+     "src": "dusburg",
+     "at": "III.5",
+     "lang": "Latin",
+     "orig": "Fuit autem in medio nationis huius perversae scilicet in Nadrouia locus quidam dictus Romow",
+     "en": "There was, in the midst of this perverse nation, namely in Nadrovia, a certain place called Romow",
+     "checked": true
+    },
+    {
+     "src": "dusburg",
+     "at": "III.5",
+     "lang": "Latin",
+     "orig": "quem colebant pro papa, quia, sicut dominus papa regit universalem ecclesiam fidelium",
+     "en": "whom they revered as a pope, because, just as the lord pope rules the universal church of the faithful",
+     "checked": true
+    },
+    {
+     "src": "dusburg",
+     "at": "III.5",
+     "lang": "Latin",
+     "orig": "Fovebat etiam prout in lege veteri iugem ignem.",
+     "en": "He also kept, as in the old law, a perpetual fire.",
+     "checked": true
+    }
+   ],
+   "mood": "midnight",
+   "place": {
+    "name": "Unlocated. Marker placed in Nadrovia (around Chernyakhovsk, Kaliningrad Oblast) for orientation only",
+    "lat": 54.63,
+    "lon": 21.81,
+    "exact": false
+   },
+   "scene": "A clearing in old oak forest at midnight, deliberately without idols. A single fire burns on a ring of fieldstones under a great oak; a white-haired keeper feeds it. A messenger with a crooked staff waits at the edge of the light. Dense ground fog, embers rising into a sky of true stars.",
+   "elements": [
+    "site: the perpetual fire; the Criwe; the messenger with staff (Dusburg III.5)",
+    "people: sacred groves that none dared cut (Dusburg); oak as the thunder god's tree (regional)",
+    "infill: the form of the clearing and hearth. The scene follows Dusburg, who mentions no idols"
+   ],
+   "sources": [
+    "dusburg III.5",
+    "grunau"
+   ],
+   "scholarship": [
+    "Rowell 1994",
+    "Mažeika 2023",
+    "Mannhardt 1936",
+    "Bojtár 1999"
+   ],
+   "links": [
+    "pr-grunau-triad",
+    "pr-victory-offering",
+    "lt-sventaragis"
+   ],
+   "image": {
+    "file": "Romuva sanctuary.jpg",
+    "shows": "Romowe as imagined in 1684 after Grunau.",
+    "relation": "later-art",
+    "licence": "Public domain",
+    "credit": "Prussian historian Christophorus Hartknoch (1644-1687)",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Romuva_sanctuary.jpg",
+    "verified": true
+   },
+   "photo": {
+    "need": "None possible: the site has never been found. The panel shows the 1684 engraving beside the reconstruction and says so."
+   },
+   "years": [
+    1200,
+    1300
+   ]
+  },
+  {
+   "id": "pr-krivule",
+   "cat": "lore",
+   "name": "The staff of the Criwe",
+   "forms": [
+    "baculus (Dusburg, 1326)",
+    "krivūlė (Lithuanian, 'the crooked staff')"
+   ],
+   "line": "The crooked staff that carried the high priest's word from village to village.",
+   "text": "Dusburg writes that the Criwe's authority was so great that his messenger, carrying his staff or another known sign, was honoured by kings, nobles and common people wherever he went. The custom outlived the priest. In Lithuanian and Prussian Lithuanian villages a crooked stick called the krivūlė was passed from house to house, down to the twentieth century, to call the men to the village meeting; whoever received it had to carry it on at once. The word and the title Criwe share one root, meaning bent.",
+   "describes": "13th century; village custom to the 20th century",
+   "recorded": "1326; folk record 19th-20th century",
+   "evidence": [
+    "chronicle",
+    "folk"
+   ],
+   "confidence": "attested",
+   "kind": "object",
+   "sources": [
+    "dusburg III.5",
+    "ltfolk"
+   ],
+   "scholarship": [
+    "Mannhardt 1936",
+    "Rowell 1994",
+    "Toporov 1975-90"
+   ],
+   "links": [
+    "pr-romowe",
+    "pr-tulissones",
+    "pr-grunau-triad"
+   ],
+   "image": {
+    "need": "A museum photograph of a village krivūlė, the crooked summoning stick, from a Lithuanian ethnographic collection.",
+    "relation": "artifact"
+   },
+   "years": [
+    1200,
+    1300
+   ]
+  }
+ ]
+}

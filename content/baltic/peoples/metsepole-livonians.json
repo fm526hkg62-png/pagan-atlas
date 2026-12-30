@@ -1,0 +1,164 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "metsepole-livonians",
+  "order": 11.3,
+  "name": "Metsepole Livonians",
+  "native": "Metsepole līvlizt",
+  "forms": [
+   "Metsepole (Henry of Livonia)",
+   "Salaca Livonians"
+  ],
+  "family": "Finnic",
+  "branch": "Finnic",
+  "span": "10th to the 19th century",
+  "years": [
+   900,
+   1870
+  ],
+  "lands": "The east coast of the Gulf of Riga, around the Salaca and Svētupe rivers and Limbaži.",
+  "centre": {
+   "lat": 57.65,
+   "lon": 24.6
+  },
+  "summary": "Metsepole, the forest land, was the northern country of the Livonians, on the coast toward Estonia. Henry of Livonia names it apart from Turaida and the Daugava. Its people kept their language longer than the other Livonians of the mainland, and the last speakers on the Salaca were recorded in the 1840s. On the Svētupe, the holy river, are the Livonian offering caves, low chambers in the red sandstone bank. Church visitors of the seventeenth century wrote with alarm that the farmers still left offerings there, and digging has brought out coins from the fourteenth to the nineteenth century, with rings, ribbons and wax. It is the best documented offering place of the Livonian people. The gods and rites they shared with their kin are on the page of the Livonians.",
+  "witnesses": [
+   "Henry of Livonia, Chronicle (1220s).",
+   "Church visitation records (1641 and later) on offerings at the Svētupe caves.",
+   "Excavations of the offering caves (1973)."
+  ],
+  "timeline": [
+   {
+    "when": "1206",
+    "year": 1206,
+    "text": "The Livonians of Metsepole are baptised."
+   },
+   {
+    "when": "1641",
+    "year": 1641,
+    "text": "A visitation reports offerings at the caves of the Svētupe."
+   },
+   {
+    "when": "1846",
+    "year": 1846,
+    "text": "A. J. Sjögren records the last speakers of Salaca Livonian."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Metsepole Livonians alone. The powers they honoured with their kin are on the page of the Livonians.",
+   "festival": "No feast is recorded from the Metsepole Livonians under a name of its own. The year they kept with their kin is on the page of the Livonians.",
+   "rite": "No rite is recorded as belonging to the Metsepole Livonians alone. The rites they shared are on the page of the Livonians.",
+   "lore": "No separate account of how the Metsepole Livonians pictured the world has come down. What they shared with their kin is on the page of the Livonians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      24.3,
+      57.86
+     ],
+     [
+      24.4,
+      57.9
+     ],
+     [
+      25.0,
+      57.9
+     ],
+     [
+      25.06,
+      57.61
+     ],
+     [
+      25.3,
+      57.5
+     ],
+     [
+      25.3,
+      57.45
+     ],
+     [
+      25.04,
+      57.45
+     ],
+     [
+      24.97,
+      57.49
+     ],
+     [
+      24.81,
+      57.48
+     ],
+     [
+      24.72,
+      57.4
+     ],
+     [
+      24.39,
+      57.4
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "li-upurala",
+   "cat": "site",
+   "name": "The Livonian offering caves on the Svētupe",
+   "forms": [
+    "Lībiešu Upuralas ('Livonians' offering caves')",
+    "Svētupe ('holy river')"
+   ],
+   "line": "Sandstone caves on the 'holy river' where Livonians left coins, rings and wax for five hundred years after their baptism.",
+   "text": "On the bank of the Svētupe near Salacgrīva open two caves, the longer running 46 metres into the rock. The pastor of Salaca reported in the visitation of 1641 that peasants came there to sacrifice, and that a \"holy man\" took their offerings. When Juris Urtāns excavated the caves in 1973 he found more than six hundred coins of the fourteenth to nineteenth centuries, with rings, brooches, wax and egg shells, the largest find of its kind in Latvia. Signs are cut into the walls. Here the offerings named in the chronicles can be seen and counted, and the river's name preserves what the place was.",
+   "describes": "14th-19th century; probably older",
+   "recorded": "1641; excavated 1973",
+   "evidence": [
+    "later",
+    "archaeology",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "midnight",
+   "place": {
+    "name": "Lībiešu Upuralas, on the Svētupe near Salacgrīva, Latvia",
+    "lat": 57.74,
+    "lon": 24.45,
+    "exact": true
+   },
+   "scene": "A low cave mouth in a river bank at night, lit from inside by a single wax candle. An old man sits within; a woman crouches at the entrance to place a coin and an egg on a ledge already crowded with small offerings. Fog on the black river behind her, stars between alder branches.",
+   "elements": [
+    "site: coins, rings, wax and eggs left in the cave (Urtāns excavation 1973); the 'holy man' receiving offerings (visitation of 1641)",
+    "people: seventeenth-century Livonian peasant dress",
+    "infill: the candle and the hour"
+   ],
+   "sources": [
+    "Church visitation of Salaca parish, 1641",
+    "archaeology: Urtāns, excavation of the Svētupe caves 1973"
+   ],
+   "scholarship": [
+    "Urtāns 1980",
+    "Laime 2009"
+   ],
+   "links": [
+    "li-gutmanala",
+    "lv-zilaiskalns"
+   ],
+   "image": {
+    "need": "A museum photograph of coins or offerings from the caves, or a photograph of the wall signs, from Commons.",
+    "relation": "artifact"
+   },
+   "photo": {
+    "need": "A photograph of the Lībiešu Upuralas cave entrance from Commons."
+   },
+   "years": [
+    1300,
+    1900
+   ]
+  }
+ ]
+}

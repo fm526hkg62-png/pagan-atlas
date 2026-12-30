@@ -1,0 +1,88 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "central-estonians",
+  "order": 12.85,
+  "name": "Peoples of the small Estonian lands",
+  "native": null,
+  "forms": [
+   "Nurmegunde, Mocha, Waiga, Alempois, Jogentagana (Henry of Livonia)",
+   "Nurmekund, Mõhu, Vaiga, Alempois, Jogentagana (Estonian)"
+  ],
+  "family": "Finnic",
+  "branch": "Finnic",
+  "span": "Antiquity to the 20th century",
+  "years": [
+   1,
+   1900
+  ],
+  "lands": "The middle of Estonia between Lake Võrtsjärv and Lake Peipus: Nurmekund and Mõhu on the Põltsamaa river, Alempois to the north-west of them, Vaiga towards Peipus and Jogentagana north of Tartu.",
+  "centre": {
+   "lat": 58.7,
+   "lon": 26.1
+  },
+  "summary": "Between the great lands of the Estonians lay five small ones, each with its own elders and each named separately by Henry of Livonia: Nurmekund, Mõhu, Vaiga, Alempois and Jogentagana. He names them when armies cross them and when they are baptised. In 1220 Henry himself, with the priest Peter Kaikewalde, went through Jogentagana and Vaiga baptising village by village, and it was on this journey, at the border of Virumaa, that they came to the wood where the god Tharapita was said to have been born and cut down the images that stood there. In the same year Danish and German priests baptised Alempois and Nurmekund in rivalry. Their forts were few and small, among them Somelinde in Vaiga, which Henry names, and the hill fort of Kassinurme, beside which a holy grove is remembered. No account of a rite of their own has come down. The gods and rites they shared with their kin are on the page of the Estonians, and the wood of Tharapita is on the page of the Virians.",
+  "witnesses": [
+   "Henry of Livonia, Chronicle (1220s), books 15 to 29.",
+   "The Danish Census Book (c. 1241), which records Alempois."
+  ],
+  "timeline": [
+   {
+    "when": "1212",
+    "year": 1212,
+    "text": "A crusading army crosses Nurmekund and Mõhu for the first time."
+   },
+   {
+    "when": "1220",
+    "year": 1220,
+    "text": "Henry of Livonia and Peter Kaikewalde baptise Jogentagana and Vaiga."
+   },
+   {
+    "when": "1224",
+    "year": 1224,
+    "text": "The small lands are divided between the bishops and the Order."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the peoples of the small lands alone. The powers they honoured with their kin are on the page of the Estonians.",
+   "festival": "No feast is recorded from the peoples of the small lands under a name of its own. The year they kept with their kin is on the page of the Estonians.",
+   "site": "No holy place is recorded as belonging to the peoples of the small lands alone. The holy places of their kin are on the page of the Estonians.",
+   "rite": "No rite is recorded as belonging to the peoples of the small lands alone. The rites they shared are on the page of the Estonians.",
+   "lore": "No separate account of how the peoples of the small lands pictured the world has come down. What they shared with their kin is on the page of the Estonians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      25.35,
+      58.85
+     ],
+     [
+      26.0,
+      58.95
+     ],
+     [
+      26.9,
+      58.9
+     ],
+     [
+      27.0,
+      58.6
+     ],
+     [
+      26.3,
+      58.48
+     ],
+     [
+      25.4,
+      58.5
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": []
+}

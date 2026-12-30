@@ -1,0 +1,2560 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "latvians",
+  "order": 6,
+  "name": "Latvians",
+  "native": "Latvieši",
+  "forms": [
+   "Letti, Lethi (Henry of Livonia, for the Latgalians)",
+   "Letten (German, 16th-19th century)"
+  ],
+  "family": "Baltic",
+  "branch": "East Baltic",
+  "span": "The united people of the 16th to 19th centuries, formed from the Latgalians, Curonians, Semigallians, Selonians and part of the Livonians; song tradition recorded to about 1900",
+  "years": [
+   1500,
+   1900
+  ],
+  "lands": "Present-day Latvia: Kurzeme, Zemgale, Vidzeme and Latgale.",
+  "centre": {
+   "lat": 56.95,
+   "lon": 24.8
+  },
+  "summary": "The Latvian tribes were conquered and baptised in the thirteenth century and merged over the following three hundred years into one peasant nation under German lords. Their religion lived on in the farmstead, the bathhouse and the field, and above all in song. The dainas, short four-line songs sung at work and at every turning point of life, were collected in the nineteenth century in hundreds of thousands of variants, and they carry the richest mythology of any Baltic people: Dievs riding down the hill, Saule's daughters courted by the sons of the sky, Laima deciding each life at the threshold. Pastors and Jesuits from 1600 onward confirm many of the same figures and describe the offerings made to them.",
+  "witnesses": [
+   "The dainas (collected 19th century): the people's own voice, in a very conservative poetic form.",
+   "Paul Einhorn (1627-1649): a Lutheran superintendent's close description of Latvian feasts and the 'Mothers'.",
+   "Jesuit report of 1606 and Dionysius Fabricius (c. 1610): gods, tree offerings and the rain sacrifice.",
+   "Henry of Livonia (1220s): the conversion period; see the Latgalians.",
+   "Johann Christoph Brotze's drawings (1770s-1800s): festivals as an eyewitness drew them."
+  ],
+  "timeline": [
+   {
+    "when": "1180s-1290",
+    "year": 1180,
+    "text": "The Livonian crusade: Latgalians, Curonians, Semigallians and Selonians are conquered and baptised."
+   },
+   {
+    "when": "1606",
+    "year": 1606,
+    "text": "A Jesuit mission records gods and offerings in eastern Latvia."
+   },
+   {
+    "when": "c. 1610",
+    "year": 1610,
+    "text": "Fabricius describes the rain sacrifice to Pērkons."
+   },
+   {
+    "when": "1627-1649",
+    "year": 1627,
+    "text": "Einhorn writes on Latvian feasts, souls and Mothers."
+   },
+   {
+    "when": "1790s",
+    "year": 1790,
+    "text": "Brotze draws midsummer celebrations near Riga."
+   },
+   {
+    "when": "1894-1915",
+    "year": 1894,
+    "text": "Krišjānis Barons publishes Latvju dainas."
+   }
+  ],
+  "absences": {},
+  "territory": {
+   "around": 1700,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      21.0,
+      56.1
+     ],
+     [
+      21.05,
+      57.0
+     ],
+     [
+      21.7,
+      57.6
+     ],
+     [
+      22.6,
+      57.75
+     ],
+     [
+      23.2,
+      57.1
+     ],
+     [
+      24.3,
+      57.1
+     ],
+     [
+      24.4,
+      57.9
+     ],
+     [
+      25.6,
+      58.05
+     ],
+     [
+      27.3,
+      57.5
+     ],
+     [
+      27.9,
+      57.0
+     ],
+     [
+      28.2,
+      56.2
+     ],
+     [
+      26.6,
+      55.7
+     ],
+     [
+      25.0,
+      56.3
+     ],
+     [
+      22.9,
+      56.4
+     ],
+     [
+      21.9,
+      56.4
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "lv-dievs",
+   "cat": "god",
+   "name": "Dievs",
+   "forms": [
+    "Dievs, Dieviņš (dainas)",
+    "Dewus (Grunau's Prussian prayer has a Latvian look)"
+   ],
+   "line": "The sky father, a farmer in a grey coat who rides down the hill to bless the fields.",
+   "text": "Dievs is the bright sky itself: his name is the Indo-European word for the shining heaven, cognate with Latin deus and Sanskrit deva. In the dainas he is close and kindly. He wears a grey or silver coat and a sword, rides slowly down the hill on a dapple horse so as not to shake the dew from the rye, walks the boundary of the field, sleeps under a grey stone at the edge of the ploughland and sits down at the feast. With Laima he decides fate; his sons, the Dieva dēli, court the daughters of the Sun. When Christianity came his name was kept for the Christian God, and the songs move easily between the two. Haralds Biezais's study of the sky god shows how much of the old figure the songs preserve.",
+   "describes": "tradition recorded 17th-19th century; inherited from Indo-European antiquity",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas",
+    "einhorn"
+   ],
+   "scholarship": [
+    "Biezais 1961",
+    "Gimbutas 1963",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lt-dievas",
+    "lv-laima",
+    "lv-saule"
+   ],
+   "image": {
+    "need": "No historical depiction. Use a museum photograph of a Latvian Iron Age or medieval silver neck-ring or a woven sash with sky signs, captioned as traditional ornament.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-perkons",
+   "cat": "god",
+   "name": "Pērkons",
+   "forms": [
+    "Percunus (Fabricius, c. 1610)",
+    "Pehrkons (Einhorn)",
+    "Pērkons, Pērkoniņš, Pērkona tēvs (dainas)"
+   ],
+   "line": "The thunderer and rain-giver, smith of the sky and scourge of evil spirits.",
+   "text": "Pērkons is named by every early writer on Latvian belief. Fabricius describes farmers praying to him for rain, and the Jesuits of 1606 found him honoured in the east. In the dainas he is a mighty rider with a household: five or nine sons who thunder, strike and lighten, and daughters who sift the rain. He forges in the sky so that the sparks fall as silver, shatters the oak, and pursues the jods and velns, who hide from him. Farmers asked him to carry his storm past their rye \"over the sea, to the great forests\", and Thursday was his day. The golden oak he strikes in the sun-wedding songs is one of the great images of Baltic poetry.",
+   "describes": "17th-19th century; attested from the conversion period among kindred peoples",
+   "recorded": "1606 onward; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "jesuit1606",
+    "fabricius",
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Laurinkienė 1996",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lt-perkunas",
+    "pr-perkuns",
+    "es-pikne",
+    "lv-rain-offering"
+   ],
+   "image": {
+    "need": "No historical depiction. Use a museum photograph of 'thunder stones' (prehistoric stone axes kept as charms against lightning) from a Latvian collection.",
+    "relation": "artifact"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-laima",
+   "cat": "god",
+   "name": "Laima",
+   "forms": [
+    "Laima (Einhorn; dainas)",
+    "Laimes māte (dainas)"
+   ],
+   "line": "The goddess of fate and good fortune, who lays out each life at birth and stands by women in the bathhouse.",
+   "text": "Einhorn wrote in the 1630s that Latvian women in labour call on Laima, who spreads a sheet beneath them. The dainas make her the nearest of all the gods. She decides at the cradle how long and how well a person will live, and her decision stands: \"Laima laid my life's path, I could not step across it.\" She helps at births, which took place in the bathhouse, where she was offered a hen and a woven band; she chooses the bride's husband, weeps when her charge is unhappy and sits on the lime tree by the door. In western Latvia she shares her work with Dēkla, who watches the infant, and Kārta, who \"arranges\". The Lithuanians know the same goddess by the same name.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-dekla",
+    "lv-karta",
+    "lt-laima",
+    "lv-pirtizas",
+    "lv-mara"
+   ],
+   "image": {
+    "file": "Old Latvian bathhouse with a pond.jpg",
+    "shows": "A traditional Latvian bathhouse (pirts), the place of birth and of Laima's offerings.",
+    "relation": "artifact",
+    "licence": "CC BY 3.0",
+    "credit": "Dezidor",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Old_Latvian_bathhouse_with_a_pond.jpg",
+    "verified": true
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-dekla",
+   "cat": "god",
+   "name": "Dēkla",
+   "forms": [
+    "Dēkla, Dēkliņa (dainas, chiefly Kurzeme)",
+    "Däkla (Einhorn)"
+   ],
+   "line": "The goddess who watches over the newborn and weeps for a child born to hardship.",
+   "text": "Einhorn names Dēkla beside Laima in the 1630s and says she is the one who lays children in the cradle and makes them thrive. The dainas of western Latvia, especially the old Catholic district around Alsunga, keep her memory best. She stands at the cradle, suckles and rocks the infant, and when a child is born to a hard life \"Dēkla wept bitterly\". Her name is connected with dēt, \"to suckle\". With Laima and Kārta she makes up the three who decide a human fate.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-laima",
+    "lv-karta",
+    "lv-pirtizas"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a hanging cradle (šūpulis) from a Latvian farmhouse.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-karta",
+   "cat": "god",
+   "name": "Kārta",
+   "forms": [
+    "Kārta (dainas)"
+   ],
+   "line": "The one who sets a life in its order.",
+   "text": "Kārta appears in the dainas always in the company of Laima and Dēkla. Her name comes from kārt, \"to hang, to lay in layers, to arrange\", and the songs give her the task of carrying out what has been decided: what Laima lays down, Kārta sets in order. The three together answer to the three fates known across Europe, and the Lithuanian tales likewise speak of three Laimos at the window.",
+   "describes": "17th-19th century",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-laima",
+    "lv-dekla",
+    "lt-laima"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a woven belt with layered pattern.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-mara",
+   "cat": "god",
+   "name": "Māra",
+   "forms": [
+    "Māra, Mārīte, Mārša (dainas)",
+    "Sweta Mahra (17th-century church texts, for St Mary)"
+   ],
+   "line": "Protector of cows, milk, water and women's work, guardian of the earth's wealth.",
+   "text": "In the dainas Māra is the giver of milk and butter, the cows' own mother who sits in the willow by the byre, crosses the river in a boat and appears as a black snake, a hen or a beetle in the cowshed. Women in childbirth call on her as they do on Laima, and the dead pass through her gate. Her feast is Māras diena, 15 August, and she shares many tasks with the Mothers of earth, water and forest. Her name is that of the Virgin Mary, which the Latvians received in the thirteenth century, and the songs blend the two so closely that her worshippers would not have drawn a line between them.",
+   "describes": "17th-19th century",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "contested",
+   "contested": "Scholars agree on what the songs say and differ on where Māra comes from. Biezais held that she is the Virgin Mary received into folk religion, who took over the roles of older goddesses such as Laima and the Earth Mother. Others (Mylius, Kursīte, Gimbutas) see a pre-Christian great goddess whose name was later matched to Mary's.",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996",
+    "Gimbutas 1963"
+   ],
+   "links": [
+    "lv-laima",
+    "lv-mothers"
+   ],
+   "image": {
+    "need": "No historical depiction. Use a museum photograph of a traditional carved butter churn or milk vessel, captioned as her domain; avoid 20th-century paintings.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-saule",
+   "cat": "god",
+   "name": "Saule",
+   "forms": [
+    "Saule, Saulīte (dainas)"
+   ],
+   "line": "The Sun, a mother in white and gold, at the centre of the brightest cycle of Baltic song.",
+   "text": "Saule, the Sun, is a mother in white and gold who drives her horses over the hill of the sky, crosses the sea at night in a golden boat and weeps golden tears over the apple tree. She has a farm, with bathhouse, orchard and looms, on the far side of the sea. The moon, Mēness, a warrior in a starry cloak, counts the stars and courts her daughter; Auseklis, the morning star, is his rival, and the Dieva dēli ride up on grey horses to court the Saules meitas, heat the bathhouse for them and rock them in a swing. At midsummer the Sun herself dances on a silver hill. Mannhardt recognised in these songs the same divine twins and sun-maiden as in the Vedic Aśvins and the Greek Dioskouroi, and they remain one of the clearest survivals of Indo-European myth anywhere.",
+   "describes": "tradition recorded 18th-19th century; of Indo-European antiquity",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Mannhardt 1875",
+    "Biezais 1972",
+    "Vaiškūnas 2006",
+    "West 2007"
+   ],
+   "links": [
+    "lv-meness",
+    "lv-auseklis",
+    "lv-saules-meitas",
+    "lv-dieva-deli",
+    "lt-saule",
+    "lv-jani",
+    "lv-dievs"
+   ],
+   "image": {
+    "need": "No historical depiction. Use a museum photograph of a sun-ornamented brooch (saulīte) or ring-cross pendant from a Latvian collection.",
+    "relation": "emblem"
+   },
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-meness",
+   "cat": "god",
+   "name": "Mēness",
+   "forms": [
+    "Mēness, Mēnestiņš (dainas)"
+   ],
+   "line": "The Moon, a warrior in a cloak of stars who counts them every night.",
+   "text": "In the dainas Mēness is a young man of war. He wears a cloak of stars, rides out at night, and counts the stars to see that all are there. Soldiers and travellers by night call him their leader and ask him to light their road. He courts the daughter of the Sun, and one cycle of songs tells how Saule struck him with a sharp sword because he took away the bride promised to Auseklis; the Lithuanian songs tell the same story with Perkūnas as the avenger. The waxing moon was the time to begin whatever should grow.",
+   "describes": "tradition recorded 18th-19th century; of much greater age",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Kursīte 1996",
+    "Vaiškūnas 2006"
+   ],
+   "links": [
+    "lv-saule",
+    "lv-auseklis",
+    "lv-saules-meitas",
+    "lt-menuo"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a crescent-moon pendant from Latvian Iron Age jewellery.",
+    "relation": "emblem"
+   },
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-auseklis",
+   "cat": "god",
+   "name": "Auseklis",
+   "forms": [
+    "Auseklis, Auseklītis (dainas)"
+   ],
+   "line": "The Morning Star, a bright young suitor of the Sun's daughter.",
+   "text": "Auseklis is the planet Venus at dawn, and in Latvian, unlike Lithuanian, he is a young man. His name comes from aust, \"to dawn\". He rises early because he wishes to marry the daughter of the Sun; he is the rival of Mēness, and when he is missing from the sky the songs ask where he has gone and answer that he is away preparing his wedding. He stands with the sons of Dievs among the heavenly bridegrooms, and his star is one of the oldest motifs of Latvian weaving.",
+   "describes": "tradition recorded 18th-19th century; of much greater age",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Kursīte 1996",
+    "West 2007"
+   ],
+   "links": [
+    "lv-saules-meitas",
+    "lv-meness",
+    "lv-dieva-deli",
+    "lt-ausrine"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: an eight-pointed star from a traditional Latvian woven belt.",
+    "relation": "emblem"
+   },
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-saules-meitas",
+   "cat": "god",
+   "name": "Saules meitas",
+   "forms": [
+    "Saules meita, Saules meitas (dainas)"
+   ],
+   "line": "The daughters of the Sun, courted by the sons of Dievs, the Morning Star and the Moon.",
+   "text": "The Sun's daughter, or daughters, are the brides of the sky. They rake hay on the hill of heaven with golden rakes, hang their silk on the oak, wash in the bathhouse the sons of Dievs have heated, and are rocked in a swing hung from the world tree. In one song the Sun's daughter wades into the sea until only her crown shows, and the sons of Dievs row out to save her. Mannhardt saw at once that she is the same figure as the Vedic Sūryā, daughter of the Sun, whom the twin Aśvins carry in their chariot.",
+   "describes": "tradition recorded 18th-19th century; of much greater age",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Mannhardt 1875",
+    "Biezais 1972",
+    "West 2007"
+   ],
+   "links": [
+    "lv-saule",
+    "lv-dieva-deli",
+    "lv-auseklis",
+    "lv-meness"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a silver crown brooch (sakta) of Latvian folk dress.",
+    "relation": "emblem"
+   },
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-dieva-deli",
+   "cat": "god",
+   "name": "Dieva dēli",
+   "forms": [
+    "Dieva dēli, Dieva dēliņi (dainas)"
+   ],
+   "line": "The sons of Dievs: heavenly horsemen who court the Sun's daughters.",
+   "text": "The sons of Dievs ride grey horses up the hill of the sky to the house of the Sun. They heat the bathhouse for her daughters, pour water on the stones, hang the swing, mow the meadow the maidens rake, and row to the rescue when the Sun's daughter is sinking in the sea. The Lithuanian songs know them as Dievo sūneliai. Scholars since Mannhardt have recognised in them the divine twins of Indo-European myth, the Vedic Aśvins and the Greek Dioskouroi, horsemen and rescuers at sea who woo the daughter of the Sun.",
+   "describes": "tradition recorded 18th-19th century; of much greater age",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Mannhardt 1875",
+    "Biezais 1972",
+    "West 2007"
+   ],
+   "links": [
+    "lv-dievs",
+    "lv-saules-meitas",
+    "lv-auseklis",
+    "lv-usins"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: paired horse-heads from a Latvian roof finial.",
+    "relation": "emblem"
+   },
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-janis",
+   "cat": "god",
+   "name": "Jānis",
+   "forms": [
+    "Jānis, Jānītis, Dieva dēls (dainas)"
+   ],
+   "line": "The bringer of midsummer, who rides in once a year with blessing for every farm.",
+   "text": "In the midsummer songs Jānis is far more than the saint whose name he bears. He is called a son of Dievs; he comes riding once a year, tall, crowned with oak leaves, his horse dusty from the long road, and the household goes out to the gate to meet him. He looks over the fields and the cattle and brings fertility to both, and all who celebrate are \"Jānis's children\". The master and mistress of the farm take his part and his wife's on the night, giving cheese and beer. Biezais and Kursīte read him as a god of the solstice who took a Christian name.",
+   "describes": "tradition recorded 18th-19th century; of much greater age",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Kursīte 1996",
+    "Vaiškūnas 2006"
+   ],
+   "links": [
+    "lv-jani",
+    "lv-dievs",
+    "lv-dieva-deli"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: an oak-leaf wreath of the Jāņi night.",
+    "relation": "emblem"
+   },
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-usins",
+   "cat": "god",
+   "name": "Ūsiņš",
+   "forms": [
+    "Deus equorum, quem vocant Usching (Jesuit report, 1606)",
+    "Ūsiņš (dainas)"
+   ],
+   "line": "The god of horses and of the returning light, honoured on the first night the horses go out to grass.",
+   "text": "The Jesuit report of 1606 says the peasants of eastern Latvia honour \"a god of horses, whom they call Usching\", and offer him two coins, two loaves and a piece of fat thrown into the fire. The dainas know him well: he comes over the hill on a stone horse, brings green grass and leaves to the trees, has nine sons or nine horses, and receives a cock killed in the stable and eggs boiled for the horse-herds. His day is the Christian St George's, 23 April. His name has been linked with the root aus-, \"to dawn\" (so a god of spring light, akin to Auseklis and the Vedic Uṣas), and with the Russian feast of Usen'; bee-keeping is also in his care.",
+   "describes": "17th-19th century",
+   "recorded": "1606; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "jesuit1606",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1976",
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-usini",
+    "lg-tree-offerings"
+   ],
+   "image": {
+    "need": "No historical depiction. Use a museum photograph of Latvian medieval horse harness or a horse-shaped pendant, captioned as related artifact; avoid 20th-century paintings.",
+    "relation": "artifact"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-jumis",
+   "cat": "god",
+   "name": "Jumis",
+   "forms": [
+    "Jumis, Jumītis; Jumala (his wife)"
+   ],
+   "line": "The spirit of the field's fertility, living in the double ear of grain and caught in the last sheaf.",
+   "text": "A jumis is anything grown double: two ears on one stalk, two nuts in one shell, a twinned flax head. In the dainas Jumis is also a person, a short man in a grey coat who runs across the field as the reapers advance and hides under the last swathe, under a stone or a clod, to sleep through the winter. At the end of harvest the reapers \"catch Jumis\": the last stalks are left standing, tied in a knot and weighted with a stone, or plaited into a wreath and carried home to hang in the granary. The crossed-ear sign named after him is among the oldest Latvian ornaments. The Prussian harvest idol Curche and Finnic Jumala offer intriguing parallels.",
+   "describes": "tradition recorded 18th-19th century",
+   "recorded": "dainas and customs collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Neuland 1977",
+    "Šmits 1926"
+   ],
+   "links": [
+    "pr-curche",
+    "lv-apjumibas"
+   ],
+   "image": {
+    "file": "Jumis.JPG",
+    "shows": "Crossed roof finials in the form of the Jumis sign on a Courland farm building, Latvian Ethnographic Open-Air Museum.",
+    "relation": "emblem",
+    "licence": "CC BY-SA 3.0",
+    "credit": "Xil",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Jumis.JPG",
+    "verified": true
+   },
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-mothers",
+   "cat": "god",
+   "name": "The Mothers",
+   "forms": [
+    "Meschamaat, Lauka maat, Juhras maat, Darsa maat, Zeļļa maat, Weja maat (Einhorn)",
+    "Zemes māte, Meža māte, Jūras māte, Vēja māte, Veļu māte (dainas)",
+    "Also named in the dainas: Bangu māte (waves), Upes māte (rivers), Lietus māte (rain), Miglas māte (fog), Sniega māte (snow), Ziedu māte (flowers), Lapu māte (leaves), Krūmu māte (bushes), Lazdu māte (hazels), Sēņu māte (mushrooms), Linu māte (flax), Miežu māte (barley), Rijas māte (the threshing barn), Tirgus māte (the market), Gausu māte (plenty)"
+   ],
+   "line": "A mother for every realm: earth, forest, sea, wind, field, road, and the souls of the dead. The chief Mothers each have an entry of their own.",
+   "text": "\"They have a Mother for everything,\" wrote Einhorn in 1636, and named those of the forest, field, sea, garden, road and wind, each called on by those who worked in her domain: hunters, ploughmen, fishermen, travellers. The dainas know several dozen more. Zemes māte, Earth Mother, receives the dead (\"rock me, mother, hold me, mother; Earth Mother will hold me longer\"); Veļu māte, Mother of the Souls, in a white woollen shawl, meets them at the gate of the cemetery; Meža māte guards the game; Jūras māte gives fish and takes fishermen; Vēja māte is asked to hold her dogs, the winds. The pattern is unique to Latvian in its richness and has close kin in the Finnic \"mothers\" of the Livonians and Estonians, their neighbours for two thousand years.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996",
+    "Loorits 1949-57"
+   ],
+   "links": [
+    "lv-zemes-mate",
+    "lv-velu-mate",
+    "lv-meza-mate",
+    "lv-juras-mate",
+    "lv-veja-mate",
+    "lv-lauka-mate",
+    "lv-cela-mate",
+    "lv-darza-mate",
+    "lv-uguns-mate",
+    "lt-zemyna",
+    "li-mier-ama",
+    "es-maaema"
+   ],
+   "image": {
+    "need": "No historical depiction. Use the title page of Einhorn's Historia Lettica (1649) from Commons, captioned as the source that names them.",
+    "relation": "artifact"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-zemes-mate",
+   "cat": "god",
+   "name": "Zemes māte",
+   "forms": [
+    "Zemes māte (dainas)",
+    "Semmes mahte (17th-century sources)"
+   ],
+   "line": "Earth Mother, who feeds the living and takes the dead into her keeping.",
+   "text": "Zemes māte is the earth itself as a mother. The living thank her for bread; the dead are given into her arms. The burial songs are among the most moving of the dainas: rock me, mother, hold me, mother, Earth Mother will hold me longer. She keeps the keys of the grave and makes the bed of sand. Seventeenth-century church visitors already complain of offerings to her. She is the same power as the Lithuanian Žemyna and the Earth Mother of the Livonians and Estonians.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-velu-mate",
+    "lv-mothers",
+    "lt-zemyna",
+    "li-mo-ama",
+    "es-maaema"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a ploughed field in spring.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-velu-mate",
+   "cat": "god",
+   "name": "Veļu māte",
+   "forms": [
+    "Veļu māte (dainas)",
+    "Kapu māte, Smilšu māte ('Mother of Graves, of Sand')"
+   ],
+   "line": "Mother of the Souls, who meets the dead at the gate in a white woollen shawl.",
+   "text": "Veļu māte is queen of the veļi, the souls of the dead. The songs see her at the cemetery gate in a white woollen shawl, holding the keys, glad of each newcomer: she bakes bread and brews for the day a soul arrives. In autumn, at the time of the souls, she leads them back to the farms where they lived. Her realm lies under the sand hill, or beyond the sun, and it is pictured as a farm like the one left behind.",
+   "describes": "17th-19th century",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-velu-laiks",
+    "lv-zemes-mate",
+    "lv-mothers",
+    "sa-veliona"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a white woollen shawl (villaine) with its brooch.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-meza-mate",
+   "cat": "god",
+   "name": "Meža māte",
+   "forms": [
+    "Meschamaat (Einhorn)",
+    "Meža māte (dainas)"
+   ],
+   "line": "Forest Mother, keeper of the game and of all who work in the woods.",
+   "text": "Einhorn names the Forest Mother first among the Mothers, as the one hunters call upon. In the dainas she owns the deer, hares and birds and gives them to the hunter she favours; herdsmen ask her to hold back her \"dogs\", the wolves; berry-pickers and woodcutters greet her on entering. She is the Latvian sister of the Lithuanian Medeina.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mothers",
+    "lt-medeina",
+    "li-motsa-iza",
+    "es-metshaldjas"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: old-growth forest in Kurzeme.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-kapu-mate",
+   "cat": "god",
+   "name": "Kapu māte and Smilšu māte",
+   "forms": [
+    "Kapu māte ('Mother of the Graves')",
+    "Smilšu māte ('Mother of the Sand')",
+    "Nāves māte ('Mother Death')"
+   ],
+   "line": "The mothers of the grave and of the white sand of the burial hill.",
+   "text": "Beside Veļu māte, who rules the souls, the dainas name the Mother of the Graves and the Mother of the Sand, who keep the body. They hold the keys of the grave, make the bed in the white sand of the burial hill, and are asked to lie lightly on the one laid there. Death herself comes as Nāves māte, a woman in white.",
+   "describes": "17th-19th century; of much greater age",
+   "recorded": "dainas collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-velu-mate",
+    "lv-zemes-mate",
+    "lv-veli",
+    "es-kalm"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a key laid on white sand.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-veli",
+   "cat": "god",
+   "name": "Veļi, the souls",
+   "forms": [
+    "veļi",
+    "iļģi, dieviņi, pauri (regional names)"
+   ],
+   "line": "The souls of the family dead, guests of the house each autumn.",
+   "text": "The veļi are the dead of the family, who live on under the care of Veļu māte and come home in the dark weeks of autumn. They are quiet guests: a table is laid for them in the threshing barn or bathhouse, the family withdraws while they eat, and at the end they are thanked and sent home. They help the farm that remembers them and trouble the one that forgets. Their name is one with the Lithuanian vėlės.",
+   "describes": "tradition recorded 19th-20th century; of much greater age",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "jesuit1606",
+    "dainas"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-velu-laiks",
+    "lv-velu-mate",
+    "lv-kapu-mate",
+    "lt-veles",
+    "es-hingedeaeg"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: an empty bench at a laid table.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-juras-mate",
+   "cat": "god",
+   "name": "Jūras māte",
+   "forms": [
+    "Juhras maat (Einhorn)",
+    "Jūras māte (dainas)"
+   ],
+   "line": "Sea Mother, who gives the fishermen their catch and their safe return.",
+   "text": "Fishermen, says Einhorn, call upon the Sea Mother. In the songs of the coast she rules the waves and the fish; men going out ask her for calm water and a full net, and their wives ask her to send them home. Her nearest neighbour is the Livonian Mier-ämā of the same shore, and the two traditions have shaped each other for centuries.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mothers",
+    "li-mier-ama",
+    "lv-veja-mate"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: fishing boats drawn up on the Kurzeme shore.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-veja-mate",
+   "cat": "god",
+   "name": "Vēja māte",
+   "forms": [
+    "Weja maat (Einhorn)",
+    "Vēja māte (dainas)"
+   ],
+   "line": "Wind Mother, asked to hold back her dogs, the storms.",
+   "text": "The Wind Mother is named by Einhorn and is frequent in the dainas. She has servants and dogs, which are the winds; sailors and haymakers beg her to keep them tied. When she weeps or scolds, the weather turns. She is shared with the Finnic neighbours, the Livonian Tūļ-ämā and the Estonian Tuuleema.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mothers",
+    "lv-juras-mate",
+    "li-tul-ama",
+    "es-tuuleema",
+    "lt-vejopatis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: wind-bent pines on the Baltic dunes.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-udens-mate",
+   "cat": "god",
+   "name": "Ūdens māte, Mother of the Waters",
+   "forms": [
+    "Ūdens māte",
+    "Upes māte ('Mother of the River')"
+   ],
+   "line": "The mother of rivers, lakes and springs.",
+   "text": "As Jūras māte rules the sea, Ūdens māte keeps the fresh waters. Fishermen and those who crossed a river spoke to her, nothing unclean was thrown into her water, and those who washed at a spring on a feast-day morning left her a coin or a thread.",
+   "describes": "17th-19th century; of much greater age",
+   "recorded": "dainas and customs collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "thin",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-juras-mate",
+    "lv-mothers",
+    "li-viez-iza",
+    "es-veteema",
+    "lt-upinis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a spring rising under alders.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-lauka-mate",
+   "cat": "god",
+   "name": "Lauka māte",
+   "forms": [
+    "Lauka maat (Einhorn)",
+    "Lauka māte (dainas)"
+   ],
+   "line": "Field Mother, called on by the ploughman and the sower.",
+   "text": "The Field Mother is the one to whom those who work the land turn, Einhorn says. She is asked for a good stand of rye and barley and thanked at harvest, and she belongs with Jumis and Ceroklis among the powers of the crop. The Lithuanians of the same period honoured a guardian of the fields, Lauksargis.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mothers",
+    "lv-jumis",
+    "lg-ceroklis",
+    "lt-lauksargis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a rye field in Vidzeme.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-cela-mate",
+   "cat": "god",
+   "name": "Ceļa māte",
+   "forms": [
+    "Zeļļa maat (Einhorn)",
+    "Ceļa māte (dainas)"
+   ],
+   "line": "Road Mother, protector of travellers.",
+   "text": "Einhorn records the Road Mother as the one travellers pray to. The dainas ask her to make the road smooth and short and to bring the traveller home, and brides call on her when they ride to a new household.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mothers",
+    "sa-bentis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a country road between birches.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-darza-mate",
+   "cat": "god",
+   "name": "Dārza māte",
+   "forms": [
+    "Dahrsa maat (Einhorn)",
+    "Dārza māte (dainas)"
+   ],
+   "line": "Garden Mother, keeper of the plot by the house.",
+   "text": "The Garden Mother, named by Einhorn, looks after the fenced garden beside the farmhouse: the cabbages, the hemp and flax, the apple trees and the flowers a girl grows for her wreath. Women gave her the first of what the garden bore.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mothers",
+    "lv-lauka-mate"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a farmhouse garden with apple trees.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-uguns-mate",
+   "cat": "god",
+   "name": "Uguns māte",
+   "forms": [
+    "Uguns māte (dainas and folk belief)"
+   ],
+   "line": "Fire Mother, the living hearth of the home.",
+   "text": "The fire on the hearth was a person, the Fire Mother. She was fed with a pinch of whatever was cooked, was covered carefully with ash at night with a blessing, and must never be spat on or stepped over. A fire carried from the old home started the new one. The Lithuanians call the same holy fire Gabija.",
+   "describes": "17th-19th century",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mothers",
+    "lt-gabija",
+    "lv-majas-kungs"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: an open hearth in a Latvian farmhouse.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-pirts-mate",
+   "cat": "god",
+   "name": "Pirts māte, Mother of the Bathhouse",
+   "forms": [
+    "Pirts māte"
+   ],
+   "line": "The mother of the bathhouse, where every Latvian child was born.",
+   "text": "The bathhouse was the warmest and cleanest building of the farm, and the place of birth, healing and the washing of the dead. Its Mother keeps it. Those who bathed last left her warm water and a whisk, and after a birth the women gave her thanks with a small gift left on the bench before the feast of the pirtīžas.",
+   "describes": "17th-19th century; of much greater age",
+   "recorded": "dainas and customs collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-pirtizas",
+    "lv-laima",
+    "lv-uguns-mate",
+    "es-tark"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a birch whisk on a bathhouse bench.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-lopu-mate",
+   "cat": "god",
+   "name": "Lopu māte, Mother of the Cattle",
+   "forms": [
+    "Lopu maat (Einhorn)",
+    "Lopu māte",
+    "Lopu Māra, Lopu Marija (dainas)"
+   ],
+   "line": "The mother of the cattle, who gives the cows their milk and guards the byre.",
+   "text": "Einhorn names the Mother of the Cattle among the Mothers the Latvians of Courland called upon. In the dainas she is one with Māra, who walks through the byre at night, sits in the willow by its door and counts the calves. Women greeted her when they first drove the herd out in spring and left her a share of the first milk and butter.",
+   "describes": "17th-19th century; of much greater age",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-mara",
+    "lv-mothers",
+    "lv-zalktis",
+    "lv-usini",
+    "sa-valgina"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a cow beneath a willow at a byre door.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-majas-kungs",
+   "cat": "god",
+   "name": "Mājas kungs",
+   "forms": [
+    "Mahjas Kungs (Einhorn)",
+    "Mājas kungs, mājas gars (folk record)"
+   ],
+   "line": "The Lord of the House, guardian spirit of every farm.",
+   "text": "Einhorn and the Jesuit missionaries both describe the house lord. Each farm had its own, who lived by the hearth or at a stone or tree in the yard, sometimes in the shape of a snake or toad. He received the first of everything: the first drops of each brew, the first slice of each loaf, blood from each slaughter. Kept content, he guarded the family, its cattle and its luck; a family that moved invited him to come too. The missionaries overturned many of his offering stones, and the custom outlived them.",
+   "describes": "17th-19th century",
+   "recorded": "1606; 1636; folk record 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "jesuit1606",
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-uguns-mate",
+    "lg-tree-offerings",
+    "lv-pukis",
+    "lt-zemepatis",
+    "es-majahaldjas"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: an offering stone in a farmyard beneath an old lime tree.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-zalktis",
+   "cat": "god",
+   "name": "Zalktis and the milk mothers",
+   "forms": [
+    "zalktis ('grass snake')",
+    "Peena Maht (Einhorn), Piena māte ('milk mother')"
+   ],
+   "line": "The grass snake of the farm, fed with milk for the luck of the herd.",
+   "text": "Einhorn and the Jesuit missionaries found snakes and toads kept in Latvian houses and byres, given milk in a dish and called milk mothers, because the cows of a farm that cared for them gave richly. To kill one brought ruin. The zalktis, the grass snake with its golden ear marks, is also a favourite sign of Latvian weaving. The Lithuanians and Prussians honoured the same creature, and the Estonians their house snake.",
+   "describes": "17th-19th century; of much greater age",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "einhorn",
+    "jesuit1606",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lt-zaltys",
+    "es-majauss",
+    "lv-majas-kungs",
+    "lv-lopu-mate",
+    "lv-mara"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: the woven zalktis sign.",
+    "relation": "emblem"
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-pukis",
+   "cat": "god",
+   "name": "Pūķis",
+   "forms": [
+    "pūķis (folk record)"
+   ],
+   "line": "The fiery house dragon that flies home with grain and money for its master.",
+   "text": "The pūķis is seen at night as a streak of fire with a long tail: red when it carries gold, blue or dark when it carries grain. A farmer could buy one in Riga or raise it, and it lived in the granary and had to be given the first helping of every meal. Fed and respected, it made the household rich; slighted, it burned the house down. It is the same being as the Lithuanian aitvaras and the Estonian kratt, a belief shared by all the peoples of the eastern Baltic.",
+   "describes": "tradition recorded 19th-20th century",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "Latvian folk tales and beliefs (Lerhis-Puškaitis 1891-1903; Šmits 1925-1941)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996",
+    "Biezais 1972"
+   ],
+   "links": [
+    "sa-aitvaras",
+    "es-kratt",
+    "lv-majas-kungs"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a meteor crossing the night sky above a farmstead.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-velns",
+   "cat": "god",
+   "name": "Velns",
+   "forms": [
+    "Velns, plural velni"
+   ],
+   "line": "The strong, slow-witted lord of marsh and underworld, forever hunted by Pērkons.",
+   "text": "Velns is the great figure of Latvian folk tales. He lives in bogs, lakes and under stones, herds his own cattle, forges, builds and bargains, and is regularly outwitted by a farmhand or a shepherd boy. Pērkons pursues him with thunderbolts, and he hides in trees, under boulders and behind people, which is why one should not shelter under an oak in a storm. His name comes from the same root as veļi, the souls of the dead, and like the Lithuanian Velnias he is understood as an old god of the dead and of the earth's wealth whose name the Church gave to the Devil.",
+   "describes": "tradition recorded 19th-20th century",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "Latvian folk tales and beliefs (Lerhis-Puškaitis 1891-1903; Šmits 1925-1941)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996",
+    "Biezais 1972"
+   ],
+   "links": [
+    "lv-perkons",
+    "lt-velnias",
+    "lv-velu-mate",
+    "lv-jods"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a 'devil's stone' boulder in a Latvian forest.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-jods",
+   "cat": "god",
+   "name": "Jods",
+   "forms": [
+    "Jods, plural jodi (dainas)"
+   ],
+   "line": "The dark one of the dainas, whose host fights across the winter sky.",
+   "text": "The dainas keep Jods apart from the comic Velns of the tales. He is a dark and dangerous power whom Pērkons strikes, and the jodi in the plural are a host of spirits. When the northern lights flickered, people said that the jodi, or the souls of fallen warriors, were fighting, and took it for a sign of war. The word is shared with the Finnic languages, a trace of the long neighbourhood of Latvians and Livonians.",
+   "describes": "tradition recorded 19th-20th century",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996",
+    "Biezais 1972"
+   ],
+   "links": [
+    "lv-velns",
+    "lv-perkons"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: the northern lights over a winter forest.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-lauma",
+   "cat": "god",
+   "name": "Lauma",
+   "forms": [
+    "lauma, plural laumas"
+   ],
+   "line": "The fairy woman of the bathhouse and the spinning room.",
+   "text": "The Latvian lauma is the same being as the Lithuanian laumė. She comes at night to spin and to bathe, can be kind to orphans and to hard-working girls, and punishes laziness and spinning on a Thursday evening. A tangled growth in a birch is called a lauma's broom. In later tales she takes on the features of a witch, and the older, kindlier figure shows through in the songs.",
+   "describes": "tradition recorded 19th-20th century",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "Latvian folk tales and beliefs (Lerhis-Puškaitis 1891-1903; Šmits 1925-1941)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996",
+    "Biezais 1972"
+   ],
+   "links": [
+    "lt-laumes",
+    "lv-laima"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a spinning wheel beside a bathhouse window.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-lietuvens",
+   "cat": "god",
+   "name": "Lietuvēns",
+   "forms": [
+    "lietuvēns (folk record)"
+   ],
+   "line": "The night-rider who presses on sleepers and plaits the manes of horses.",
+   "text": "The lietuvēns is the Latvian nightmare. It is the restless soul of someone who died before their time, and it comes at night through the keyhole or a knot-hole to sit on a sleeper's chest or to ride the horses until they stand sweating at dawn with tangled manes. People protected the house and stable with a five-pointed sign drawn in one stroke on the door, called the lietuvēns's cross. The Estonians know the same visitor as the luupainaja.",
+   "describes": "tradition recorded 19th-20th century",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "sources": [
+    "Latvian folk tales and beliefs (Lerhis-Puškaitis 1891-1903; Šmits 1925-1941)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996",
+    "Biezais 1972"
+   ],
+   "links": [
+    "es-luupainaja",
+    "lv-velu-mate"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a stable door of an old Latvian farm.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-ragana",
+   "cat": "god",
+   "name": "Ragana and spīgana",
+   "forms": [
+    "ragana ('witch')",
+    "spīgana ('the glowing one')"
+   ],
+   "line": "The witch, and her soul that flies by night as a spark of light.",
+   "text": "The Latvian ragana shares her name with the Lithuanian: the woman who sees. She takes milk from other people's cows, most of all on midsummer night, when byre doors were hung with rowan and thistles against her. The spīgana is the form in which she travels: her body lies as if asleep while her soul flies out as a glowing light or a bird.",
+   "describes": "tradition recorded 19th-20th century; of much greater age",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "Latvian folk beliefs and legends (P. Šmits and the Archives of Latvian Folklore)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lt-ragana",
+    "lv-lauma",
+    "lv-jani",
+    "lv-pukis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a spark of light flying over a byre roof.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-vilkacis",
+   "cat": "god",
+   "name": "Vilkacis, the werewolf",
+   "forms": [
+    "vilkacis, vilkatis ('wolf-eyed')"
+   ],
+   "line": "The one who runs as a wolf, sometimes cursed and sometimes a guardian.",
+   "text": "A vilkacis is a man or woman who becomes a wolf, by crawling under the root of a tree, putting on a pelt or being cursed. Olaus Magnus wrote in 1555 of the werewolves of Livonia. In tradition they are not only feared: Old Thiess told a court in 1692 that the werewolves are the hounds of God, who fight for the harvest. His testimony has its own entry.",
+   "describes": "16th-19th century",
+   "recorded": "1555; 1692; folk record",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "olaus",
+    "Records of the district court at Jürgensburg (Zaube), 1692",
+    "Latvian folk beliefs and legends"
+   ],
+   "scholarship": [
+    "Ginzburg 1966",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-thiess",
+    "es-libahunt",
+    "lv-ragana"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a wolf under the arched root of a tree.",
+    "relation": "emblem"
+   },
+   "years": [
+    1500,
+    1900
+   ]
+  },
+  {
+   "id": "lv-vadatajs",
+   "cat": "god",
+   "name": "Vadātājs",
+   "forms": [
+    "vadātājs ('the one who leads about')"
+   ],
+   "line": "The spirit that leads travellers astray.",
+   "text": "Whoever cannot find the way on a path walked a hundred times has met the vadātājs. It is the ghost of someone who died before their time, or the Devil himself, and it leads people in circles until dawn, or towards water. The remedy is to turn one's coat inside out, sit down and wait, or say the day of the week aloud.",
+   "describes": "tradition recorded 19th-20th century; of much greater age",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "attested",
+   "sources": [
+    "Latvian folk beliefs and legends (P. Šmits and the Archives of Latvian Folklore)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "es-eksitaja",
+    "lt-ziburinis",
+    "lv-velns"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a path that doubles back on itself in fog.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-sumpurni",
+   "cat": "god",
+   "name": "Sumpurņi, the dog-snouts",
+   "forms": [
+    "sumpurņi ('dog-snouts')"
+   ],
+   "line": "The dog-headed men of the forest, who hunt people.",
+   "text": "The sumpurņi have the bodies of men and the heads of dogs or birds. They live in the deep forest, sometimes under a king, and hunt human beings, whom they fatten and eat. Clever girls in the tales escape from them. The Estonians tell the same of their koerakoonlased.",
+   "describes": "tradition recorded 19th-20th century; of much greater age",
+   "recorded": "folk record 19th-20th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "thin",
+   "sources": [
+    "Latvian folk beliefs and legends (P. Šmits and the Archives of Latvian Folklore)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "es-koerakoonlased",
+    "lv-vilkacis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a dog-headed figure among spruces.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "id": "lv-lacplesis",
+   "cat": "god",
+   "name": "Lāčplēsis, the Bear-slayer",
+   "forms": [
+    "Lāčplēsis ('Bear-slayer')",
+    "Lāčausis ('Bear-ears', in folk tales)"
+   ],
+   "line": "The hero with a bear's ears, whose strength lies in them.",
+   "text": "Latvian folk tales tell of a hero born of a bear, with a bear's ears in which his strength lies, who tears a bear's jaws apart with his hands. In 1888 the poet Andrejs Pumpurs made him the hero of the national epic, Lāčplēsis, who fights the Black Knight on the bank of the Daugava at Lielvārde. The two fall together into the river, and the hero will return when the struggle is won.",
+   "describes": "literary tradition of the 19th century, drawing on folk tales",
+   "recorded": "1888",
+   "evidence": [
+    "reconstruction",
+    "folk"
+   ],
+   "confidence": "contested",
+   "contested": "The bear-eared strong man belongs to genuine folk tales. The epic around him is Pumpurs's own, and with other writers of his century he filled it with a pantheon partly borrowed from Prussian and Lithuanian lists and partly invented: Līga, Pakols, Antrimps, Staburadze and others. Those names are not found in the dainas and are gathered here, while the gods the Latvians did honour have entries of their own.",
+   "sources": [
+    "Andrejs Pumpurs, Lāčplēsis, 1888"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Biezais 1961"
+   ],
+   "links": [
+    "lv-perkons",
+    "es-kalevipoeg",
+    "lt-narbutt"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a bear's ear on a warrior's helm.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1900
+   ]
+  },
+  {
+   "id": "lv-jani",
+   "cat": "festival",
+   "name": "Jāņi, midsummer night",
+   "forms": [
+    "Jāņi, Līgo svētki, Zāļu diena ('herb day')",
+    "Johannisabend (German sources)"
+   ],
+   "line": "The night of the summer solstice: oak-leaf crowns, herbs, cheese and beer, fires raised on poles, and singing until the sun comes up.",
+   "text": "Jāņi is the great feast of the Latvian year. On the eve, Zāļu diena, everyone gathers flowers and herbs; houses, gates and cattle are dressed with birch, oak and rowan; women wear flower wreaths and men crowns of oak leaves. Neighbours go from farm to farm singing the līgo songs, hundreds of quatrains with the refrain \"līgo, līgo\", and are met by the Jāņu māte and Jāņu tēvs with caraway cheese and barley beer. At dusk a fire is lit on the highest hill and a tar barrel raised on a pole, the pūdele, to burn all night; whoever sleeps will sleep all summer. People leap the fire, look for the fern flower and wash in the dew. Einhorn denounced the feast in 1636, Brotze drew it near Riga in the 1790s, and Barons collected more than two thousand songs for it. The figure of Jānis, \"son of Dievs\", who comes once a year on a great horse, carries the name of St John.",
+   "when": "Eve and night of 23-24 June",
+   "describes": "17th-19th century; a solstice feast of much greater age",
+   "recorded": "1636; 1790s; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "A farmstead hill in Vidzeme, near Cēsis, Latvia",
+    "lat": 57.31,
+    "lon": 25.27,
+    "exact": false
+   },
+   "scene": "A hilltop meadow above the Gauja valley in the long golden evening of the solstice. A farm gate is arched with birch and oak; singers in white linen, the men in heavy oak crowns, the women in flower wreaths, climb toward a tall pole topped with a barrel ready to be lit. Tables hold round yellow cheeses and wooden beer jugs. The visitor can let the light fall into the white night, when the fires burn on every hill to the horizon.",
+   "elements": [
+    "people: oak crowns and flower wreaths, līgo singing, cheese and beer, the fire on a pole (Einhorn; Brotze; dainas)",
+    "people: linen dress with woven sashes, after 18th-century drawings",
+    "infill: the particular farm and hill"
+   ],
+   "sources": [
+    "einhorn",
+    "Brotze, Sammlung verschiedner Liefländischer Monumente, 1790s",
+    "dainas"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Biezais 1972",
+    "Līdeks 1940"
+   ],
+   "links": [
+    "lt-rasos",
+    "es-jaanipaev",
+    "lv-saule"
+   ],
+   "image": {
+    "file": "Jāņu vakars Muižeļa namā 1793.jpg",
+    "shows": "Midsummer eve drawn by J. C. Brotze, 1793.",
+    "relation": "depiction",
+    "licence": "Public domain",
+    "credit": "Johann Christoph Brotze",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:J%C4%81%C5%86u_vakars_Mui%C5%BEe%C4%BCa_nam%C4%81_1793.jpg",
+    "verified": true
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-usini",
+   "cat": "festival",
+   "name": "Ūsiņi, the horses' day",
+   "line": "The first night-pasture of spring: a cock offered in the stable, eggs and beer round a fire in the meadow.",
+   "text": "On Ūsiņš's day the horses were taken to night pasture for the first time. Before dawn the farmer killed a cock in the stable, let its blood run on the threshold or into the oats in the manger, and boiled it whole. That evening the men and boys rode out, lit a fire at the pasture, ate the cock, eggs boiled one for each horse, and drank beer, pouring the first drops for Ūsiņš and singing to him to guard the horses from wolves. Women were not present. The dainas for the day are among the most archaic in the collection, and the Jesuit report of 1606 confirms the offering.",
+   "when": "23 April (St George's Day)",
+   "describes": "17th-19th century",
+   "recorded": "1606; dainas and customs collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "A river meadow in Zemgale, near Bauska, Latvia",
+    "lat": 56.41,
+    "lon": 24.19,
+    "exact": false
+   },
+   "scene": "A spring evening on a riverside meadow just turning green, the sky amber fading to violet. Hobbled horses graze; a ring of men and boys sits round a fire with a pot, a basket of eggs and a wooden jug. One stands to pour beer into the flames. The first stars show above a line of bare alders.",
+   "elements": [
+    "people: night pasture, the cock, eggs and beer shared at the fire, the libation (Jesuit report 1606; dainas)",
+    "infill: the meadow and number of figures"
+   ],
+   "sources": [
+    "jesuit1606",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1976",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-usins"
+   ],
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-velu-laiks",
+   "cat": "festival",
+   "name": "Veļu laiks, the time of the souls",
+   "forms": [
+    "Veļu laiks, Dieva dienas, Zemlikas",
+    "Wälla-Mänes, Dwehseļu deenas (Einhorn)"
+   ],
+   "line": "Four quiet autumn weeks when the dead return and are feasted in the house, the barn and the bathhouse.",
+   "text": "Between Michaelmas (29 September) and Martinmas (10 November), wrote Einhorn, the Latvians keep the \"month of the souls\": they lay a table in the house or the drying-barn with every kind of food, the father calls the souls of parents, children and kin to come and eat, and all withdraw. Afterwards the food left is thought lighter for what the souls have taken, and the souls are sent home with thanks and asked not to trample the rye on their way. The Jesuits of 1606 saw the same. In this season no threshing was done at night, no loud work or singing, and fog was called \"the breath of the veļi\". The souls' ruler is Veļu māte. The feast is the Latvian counterpart of the Samogitian forest feast that Długosz describes.",
+   "when": "29 September to 10 November",
+   "describes": "17th-19th century",
+   "recorded": "1606; 1627-1649; folk record",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "midnight",
+   "place": {
+    "name": "A farmstead drying-barn in Kurzeme, near Kuldīga, Latvia",
+    "lat": 56.97,
+    "lon": 21.97,
+    "exact": false
+   },
+   "scene": "A thatched log drying-barn (rija) on a still October night, fog lying in the yard. Its door is open on a table set with bread, meat, a bowl of porridge and a jug, lit by a single splint. The family stands outside with bowed heads; an old man holds the door and speaks into the dark. Stars above the roof ridge.",
+   "elements": [
+    "site: the table laid in the rija, the calling of the souls, the withdrawal of the living (Einhorn; Jesuit report)",
+    "people: seventeenth-century Courland peasant dress",
+    "infill: the farmstead layout"
+   ],
+   "sources": [
+    "einhorn",
+    "jesuit1606",
+    "dainas"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Biezais 1955"
+   ],
+   "links": [
+    "sa-forest-feast",
+    "lt-velines",
+    "es-hingedeaeg",
+    "lv-mothers"
+   ],
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-martini",
+   "cat": "festival",
+   "name": "Mārtiņi",
+   "line": "The end of the farming year: a cock for the horses, the first mummers, and winter let in.",
+   "text": "Mārtiņi closes the time of the souls and the working year: the cattle are in, the threshing done, and the herders paid. A cock was killed in the stable for the horses' health, as at Ūsiņi in spring, so that the two days frame the season between them. In the evening the masked mummers set out for the first time, the budēļi or Mārtiņa bērni, dressed as bears, cranes, goats, death and tall women, who go from farm to farm dancing and bringing blessing, and are fed in return. The dainas treat Mārtiņš as a rich guest who arrives on a horse with a frost-covered coat. The day carries the name of St Martin.",
+   "when": "10 November",
+   "describes": "17th-19th century",
+   "recorded": "17th century onward; dainas and customs collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "A farmyard in Vidzeme, near Valmiera, Latvia",
+    "lat": 57.54,
+    "lon": 25.42,
+    "exact": false
+   },
+   "scene": "A frosty November dusk in a farmyard. A file of mummers comes through the gate: a straw-wrapped bear on a rope, a crane with a long wooden beak, a goat, a figure in white with a scythe. The farmer's wife waits in the lit doorway with a loaf. Smoke rises straight from the roof into a violet sky with the first stars.",
+   "elements": [
+    "people: masked processions with bear, crane and goat (folk record); the cock offered in the stable (dainas)",
+    "infill: the farmyard; mask details follow 19th-century descriptions"
+   ],
+   "sources": [
+    "dainas",
+    "einhorn"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Līdeks 1940"
+   ],
+   "links": [
+    "lv-usini",
+    "es-mardipaev"
+   ],
+   "image": {
+    "file": "Maskas Mārtiņos un Katrīnās.jpg",
+    "shows": "Mārtiņi and Katrīnas masks.",
+    "relation": "depiction",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Spekozols",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Maskas_M%C4%81rti%C5%86os_un_Katr%C4%ABn%C4%81s.jpg",
+    "verified": true
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-bluka-vakars",
+   "cat": "festival",
+   "name": "Bluķa vakars, the evening of the log",
+   "forms": [
+    "Blukku wackars (Einhorn, 1636)",
+    "Ziemassvētki ('winter festival')"
+   ],
+   "line": "At midwinter a great log is dragged from farm to farm, gathering the old year's troubles, and burned.",
+   "text": "Einhorn names the Latvian Christmas Eve \"Blukku wackars, the evening of the block, because on it they drag a block of wood about with great shouting and then burn it\". Later descriptions fill in the picture: an oak log was hauled on ropes round the farm buildings or from house to house with singing and noise, taking up with it all the misfortune of the year, and then burned in the yard or on the hearth. The night was one of feasting, with a pig's snout, peas and beans on the table, of mummers and of divination. Coming at the winter solstice, when the sun turns, the burning log is generally understood as a rite to help the returning light.",
+   "when": "Winter solstice; 24 December",
+   "describes": "17th-19th century",
+   "recorded": "1636; folk record",
+   "evidence": [
+    "later",
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "attested",
+   "mood": "midnight",
+   "place": {
+    "name": "A village in Kurzeme, near Talsi, Latvia",
+    "lat": 57.24,
+    "lon": 22.59,
+    "exact": false
+   },
+   "scene": "Snow under a blaze of winter stars. A crowd with torches hauls a heavy oak log on ropes between log houses, children running alongside with rattles and bells. Ahead in the yard a bonfire waits. Breath steams; torchlight runs orange over snow and timber.",
+   "elements": [
+    "site: the log dragged about with shouting and then burned (Einhorn)",
+    "people: seventeenth-century Courland winter dress",
+    "infill: the route, rattles and bells follow later folk descriptions"
+   ],
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Līdeks 1940"
+   ],
+   "links": [
+    "lt-kucios"
+   ],
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-meteni",
+   "cat": "festival",
+   "name": "Meteņi, the turn towards spring",
+   "forms": [
+    "Meteņi, Metenis",
+    "Vastlāvji (from German, in Kurzeme)"
+   ],
+   "line": "The late-winter feast of sledging, masking and rich food before the lean weeks.",
+   "text": "At Meteņi everyone went sledging, the further the better, so that the flax would grow long. Masked companies, the budēļi or ķekatas, went from farm to farm dressed as bears, goats, cranes and the tall woman, bringing blessing and chasing off harm with their noise. The table was heavy with a pig's head and barley cakes, for the year's last feast before the spring hunger, and Metenis himself was said to drive away on his sledge at the day's end.",
+   "when": "February, seven weeks before Easter",
+   "describes": "17th-19th century; of much greater age",
+   "recorded": "dainas and customs collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "A farmstead near Kuldīga, Kurzeme, Latvia",
+    "lat": 56.97,
+    "lon": 21.97,
+    "exact": false
+   },
+   "scene": "A snowbound Kurzeme farmstead under a pale gold afternoon sun. Sledges fly down the hill behind the log granary; in the yard a company of maskers, a straw bear, a crane with a long wooden beak, a goat and a very tall woman on stilts, dance to a drum and a fiddle while the farmer's wife brings out cakes. Blue shadows stretch across untrodden snow.",
+   "elements": [
+    "people: sledging for long flax; the maskers in animal dress; pig's head and barley cakes (folk record)",
+    "people: Kurzeme farm buildings and dress, after the Ethnographic Open-Air Museum of Latvia",
+    "infill: the particular farm"
+   ],
+   "sources": [
+    "dainas",
+    "Latvian folk beliefs and customs (P. Šmits)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "es-vastlapaev",
+    "lt-uzgavenes",
+    "lv-bluka-vakars"
+   ],
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-lieldienas",
+   "cat": "festival",
+   "name": "Lieldienas, the Great Day",
+   "forms": [
+    "Lieldienas ('the great days')",
+    "Lielā diena ('the Great Day', the spring equinox)"
+   ],
+   "line": "The spring feast of the swing, the coloured egg and the washing at sunrise.",
+   "text": "The Great Day is the day light overtakes darkness. A swing was hung between two trees on the hill, and everyone had to swing, as high as possible, so that the flax would grow tall and the summer's gnats and gadflies stay away. Eggs were dyed with onion skins and birch leaves, given to those who pushed the swing and knocked together to see whose was strongest. Before sunrise people washed in running water, drove the birds from the fields with shouting to drive off the year's harm, and watched the Sun dance as she rose.",
+   "when": "The spring equinox, later kept at Easter",
+   "describes": "17th-19th century; of much greater age",
+   "recorded": "dainas and customs collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "A farmstead hill near Alsunga, Kurzeme, Latvia",
+    "lat": 56.98,
+    "lon": 21.57,
+    "exact": false
+   },
+   "scene": "Early spring sunrise on a hill above a stream, birches hazed with first green and patches of snow in the hollows. A great wooden swing hangs between two oaks, a girl and a young man standing on it at the top of its arc. Others wait with baskets of brown and gold eggs; by the stream women wash their faces in the cold water as the sun clears the forest.",
+   "elements": [
+    "people: the swing, the dyed eggs, washing at sunrise, driving the birds (dainas; folk record)",
+    "people: Alsunga dress with its bright woven shawls, after 19th-century examples",
+    "infill: the hill and farm"
+   ],
+   "sources": [
+    "dainas",
+    "Latvian folk beliefs and customs (P. Šmits)"
+   ],
+   "scholarship": [
+    "Šmits 1926",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "lv-saule",
+    "lv-usini",
+    "lv-jani",
+    "lt-jurgines"
+   ],
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-apjumibas",
+   "cat": "festival",
+   "name": "Apjumības, the catching of Jumis",
+   "forms": [
+    "Apjumības, Appļāvības ('the roofing-over', 'the end of mowing')",
+    "Miķeļi, Miķeļdiena (29 September, the name from St Michael)"
+   ],
+   "line": "The last sheaf: reapers race to the final stalks, tie Jumis in a knot and carry him home in a wreath.",
+   "text": "When the rye harvest neared its end the reapers closed in on the last patch from all sides, since Jumis was hiding there. The final stalks were bent down uncut, tied into a knot, weighted with a stone and sometimes given bread and salt beneath, \"so that Jumis has a house\"; or they were cut and plaited into a wreath which the lead reaper carried to the farmer's wife, who hung it in the granary until the seed from it was mixed into next year's sowing. A feast followed with beer and a cock or a ram. The songs ask Jumis to sleep under the stone and come back in spring.",
+   "when": "End of the rye harvest, August to September; later joined to Michaelmas, 29 September",
+   "describes": "tradition recorded 18th-19th century",
+   "recorded": "dainas and customs collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "golden",
+   "place": {
+    "name": "A rye field in Latgale, near Preiļi, Latvia",
+    "lat": 56.29,
+    "lon": 26.72,
+    "exact": false
+   },
+   "scene": "A stubble field in warm low sun with one last island of standing rye. Reapers with sickles ring it; a woman kneels to knot the stalks while another holds a wreath of ears. Stooks stand in rows behind; chaff and thistledown drift in the light.",
+   "elements": [
+    "people: the last stalks knotted and weighted, the wreath carried home (dainas; folk record)",
+    "infill: the field and figures; dress follows 18th-19th century Latgalian folk costume"
+   ],
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Neuland 1977",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-jumis",
+    "pr-harvest-feast"
+   ],
+   "years": [
+    1700,
+    1900
+   ]
+  },
+  {
+   "id": "lv-zilaiskalns",
+   "cat": "site",
+   "name": "Zilaiskalns, the Blue Hill",
+   "line": "A forested hill that stands alone above the plain of northern Vidzeme, long honoured as a holy place of healing and prophecy.",
+   "text": "Zilaiskalns rises 127 metres from flat country near Valmiera and is visible from great distances, blue with pine. Tradition holds it sacred: people climbed it at midsummer and on other set days, left coins, wool and ribbons at its spring and stones, and sought healing. Church visitations in the seventeenth century complain of peasants gathering on hills of this kind to sacrifice, and the hill kept a line of healers and seers into the twentieth century, the best known being Marta Rācene, the \"Blue Hill Marta\" (died 1992). Archaeological survey has recorded an offering stone and old tracks on the summit.",
+   "describes": "17th-20th century",
+   "recorded": "17th-century visitations; folk record 19th-20th century",
+   "evidence": [
+    "later",
+    "folk",
+    "archaeology"
+   ],
+   "confidence": "attested",
+   "mood": "dusk",
+   "place": {
+    "name": "Zilaiskalns, Kocēni parish, Latvia",
+    "lat": 57.556,
+    "lon": 25.213,
+    "exact": true
+   },
+   "scene": "The pine-covered crown of the hill at dusk, the plain below already in blue shadow. In a clearing a low flat stone holds coins, a skein of wool and a bowl; ribbons hang from a juniper beside a spring. A woman with a staff waits at the edge of the trees as two visitors climb the path.",
+   "elements": [
+    "site: the summit stone and spring with offerings (folk record; survey)",
+    "people: hilltop gatherings with offerings (17th-century visitations)",
+    "infill: the figures"
+   ],
+   "sources": [
+    "Church visitation records of Livonia, 17th century",
+    "dainas",
+    "archaeology: survey of Zilaiskalns"
+   ],
+   "scholarship": [
+    "Urtāns 1993",
+    "Kursīte 1996"
+   ],
+   "links": [
+    "li-upurala"
+   ],
+   "image": {
+    "need": "A photograph of Zilaiskalns from Commons category 'Zilaiskalns'.",
+    "relation": "depiction"
+   },
+   "photo": {
+    "need": "A photograph of Zilaiskalns or its offering stone from the Commons category 'Zilaiskalns'."
+   },
+   "years": [
+    1600,
+    1950
+   ]
+  },
+  {
+   "id": "lv-rain-offering",
+   "cat": "rite",
+   "name": "The rain offering to Pērkons",
+   "line": "In drought the farmers went up into the wooded hills with a black heifer, a black goat and a black cock, and asked the thunderer for rain.",
+   "text": "Dionysius Fabricius describes the rite about 1610. When there is a great drought, he writes, the people gather on hills in thick woods and call on Pērkons. They offer a black heifer, a black he-goat and a black cock. When the animals have been killed according to their custom, a great many people come together from the whole neighbourhood, feast and drink there, and call upon Pērkons, that is, the god of thunder. They fill a cup with beer, carry it three times round a fire lit there, and finally pour it into the fire, praying Pērkons to send rain. The black victims answer to the black rain-cloud; the dainas preserve the matching prayers.",
+   "describes": "c. 1600",
+   "recorded": "c. 1610",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "A wooded hill in southern Estonia-northern Vidzeme border country, near Valka, Latvia",
+    "lat": 57.75,
+    "lon": 26.0,
+    "exact": false
+   },
+   "scene": "A parched hilltop clearing among oaks under a heavy copper sky. A crowd stands round a fire; an elder walks its circuit with a brimming wooden cup held high. A black goat is tethered to a stake. Dust hangs in the air, and on the far horizon the first dark tower of cloud is lit from within.",
+   "elements": [
+    "site: the black animals, the gathering on a wooded hill, beer carried three times round the fire and poured into it (Fabricius)",
+    "people: early seventeenth-century Livonian peasant dress",
+    "infill: the approaching storm"
+   ],
+   "sources": [
+    "fabricius",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Laurinkienė 1996"
+   ],
+   "links": [
+    "lv-perkons",
+    "es-thunder-prayer"
+   ],
+   "years": [
+    1600,
+    1600
+   ]
+  },
+  {
+   "id": "lv-pirtizas",
+   "cat": "rite",
+   "name": "Pirtīžas, the bathhouse feast of birth",
+   "line": "Mother and newborn are bathed in the bathhouse, and the women feast there with Laima, leaving her gifts on the stones.",
+   "text": "Latvian children were born in the bathhouse (pirts), the cleanest and warmest building of the farm and Laima's own place. After the birth the midwife, the mother and invited married women held pirtīžas: mother and child were steamed and switched with a birch whisk, a hen or ewe was killed and eaten there, and gifts were left for Laima on the stove stones or the bench, a woven garter, wool, a coin, with thanks for a good delivery and requests for the child's fortune. Men were excluded. Einhorn mentions the offerings of hens to Laima by women in childbed; the dainas describe the rite from the inside.",
+   "describes": "17th-19th century",
+   "recorded": "1636; dainas collected 19th century",
+   "evidence": [
+    "later",
+    "folk"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "A farmstead bathhouse by a pond, Vidzeme, Latvia",
+    "lat": 57.2,
+    "lon": 25.8,
+    "exact": false
+   },
+   "scene": "A small log bathhouse beside a pond at twilight, steam seeping from under its eaves. Through the open door, in firelight, a group of women sit on the benches with a swaddled infant; one lays a woven band on the hot stones. A linden leans over the roof; the first star is reflected in the pond.",
+   "elements": [
+    "people: the bathhouse birth feast, gifts to Laima on the stove stones (dainas; Einhorn)",
+    "site: the form of the bathhouse (surviving 18th-19th century examples)",
+    "infill: the figures"
+   ],
+   "sources": [
+    "einhorn",
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1955",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-laima",
+    "lv-mara"
+   ],
+   "image": {
+    "file": "Old Latvian bathhouse with a pond.jpg",
+    "shows": "A traditional Latvian bathhouse beside its pond.",
+    "relation": "depiction",
+    "licence": "CC BY 3.0",
+    "credit": "Dezidor",
+    "commons_url": "https://commons.wikimedia.org/wiki/File:Old_Latvian_bathhouse_with_a_pond.jpg",
+    "verified": true
+   },
+   "years": [
+    1600,
+    1900
+   ]
+  },
+  {
+   "id": "lv-thiess",
+   "cat": "rite",
+   "name": "Old Thiess and the hounds of God",
+   "forms": [
+    "Thiess of Kaltenbrunn",
+    "Gottes Hunde ('hounds of God')"
+   ],
+   "line": "The old man who told a court that werewolves fight in hell for the harvest.",
+   "text": "In 1692 a man of over eighty named Thiess was questioned by the judges at Jürgensburg in Livonia. He said plainly that he was a werewolf, and that werewolves are the hounds of God. Three nights a year, at St Lucy's, Whitsun and St John's, they go down to hell, which lies at the end of the sea, to fight the Devil and the sorcerers who have carried off the blossom of the grain, and bring it back so that the people will have bread. The sorcerers fight with broomsticks and the werewolves with iron whips. That year, he said, the barley and rye would be good. The judges could not shake him.",
+   "describes": "17th century",
+   "recorded": "1692",
+   "evidence": [
+    "later"
+   ],
+   "confidence": "well",
+   "mood": "midnight",
+   "place": {
+    "name": "A bog near Mālpils (Lemburg), Vidzeme, where Thiess placed the way down",
+    "lat": 57.01,
+    "lon": 24.95,
+    "exact": false
+   },
+   "scene": "A wide Vidzeme bog on a midwinter midnight, black pools between snow-covered hummocks and stunted pines under a hard starry sky. A file of grey wolves, some with iron whips slung like collars, runs towards a dark opening among the pools from which a red glow rises. On the far edge an old man in a sheepskin coat stands watching, a wolf pelt over his arm. Ears of barley shine faintly in the glow.",
+   "elements": [
+    "people: the werewolves as hounds of God; the three nights; iron whips against broomsticks; the stolen blossom of the grain (court record, 1692)",
+    "site: Thiess placed the entrance in a bog near Lemburg (court record, 1692)",
+    "infill: the look of the bog and the figures"
+   ],
+   "sources": [
+    "Records of the district court at Jürgensburg (Zaube), 1692"
+   ],
+   "scholarship": [
+    "Ginzburg 1966",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-vilkacis",
+    "es-libahunt",
+    "lv-jumis",
+    "lv-velns"
+   ],
+   "years": [
+    1600,
+    1700
+   ]
+  },
+  {
+   "id": "lv-debeskalns",
+   "cat": "lore",
+   "name": "Debeskalns, the mountain of the sky",
+   "forms": [
+    "Debeskalns ('sky mountain')",
+    "akmeņu kalns, sudraba kalns, ledus kalns ('mountain of stone, of silver, of ice')"
+   ],
+   "line": "The sky as a great mountain, over which the Sun drives each day.",
+   "text": "The dainas picture the sky as a mountain of stone, silver or ice. Saule climbs it each morning with her horses and rides down in the evening to the sea, where she changes to a golden boat and sails through the night back to the east. On the mountain stand the farmstead of Dievs and the bathhouse where the sons of Dievs and the daughters of the Sun meet. Dievs himself rides slowly down its slope into the rye fields.",
+   "describes": "dainas collected in the 19th century; of much greater age",
+   "recorded": "dainas and legends collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "kind": "cosmos",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Kursīte 1996",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-saule",
+    "lv-dievs",
+    "lv-dieva-deli",
+    "lv-saules-meitas",
+    "lv-sun-tree"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a rounded mountain with the sun's team on its ridge and a boat at its foot.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1900
+   ]
+  },
+  {
+   "id": "lv-sun-tree",
+   "cat": "lore",
+   "name": "Austras koks, the tree of dawn",
+   "forms": [
+    "Austras koks ('tree of the dawn')",
+    "Saules koks ('the Sun's tree')"
+   ],
+   "line": "The shining tree at the edge of the world, with golden branches and silver leaves.",
+   "text": "Many hundreds of dainas describe a tree that grows on the bank of the Daugava, on a stone in the middle of the sea or at the side of the Sun's road: an oak, a birch or an apple tree with copper roots, golden branches and silver leaves. The Sun hangs her belt on it, and the singer who looks for it all her life may find it only in old age. It stands where the Sun rises, and joins the sea below, the earth and the sky.",
+   "describes": "dainas collected in the 19th century; of much greater age",
+   "recorded": "dainas and legends collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "kind": "cosmos",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Kursīte 1996",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-saule",
+    "lv-debeskalns",
+    "lt-world-tree",
+    "es-great-oak",
+    "lv-auseklis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a tree with golden branches on a stone in the sea.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1900
+   ]
+  },
+  {
+   "id": "lv-vinsaule",
+   "cat": "lore",
+   "name": "Viņsaule, the world beyond the Sun",
+   "forms": [
+    "Viņsaule ('that sun, the other world')",
+    "Aizsaule ('beyond the Sun')",
+    "šī saule ('this sun', the world of the living)"
+   ],
+   "line": "The land of the dead, where the Sun goes when she leaves this world at evening.",
+   "text": "Latvian calls the world of the living \"this sun\" and the world of the dead \"that sun\". When the Sun sets here she rises there, so the veļi live by her light as we do, ploughing and keeping cattle under the care of Veļu māte. The way leads through the gate of the burial hill, and the dead are given what they will need: a comb, a needle, bread, a coin. Between the two suns the road stays open in the autumn weeks, when the souls come home.",
+   "describes": "dainas collected in the 19th century; of much greater age",
+   "recorded": "dainas and legends collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "well",
+   "kind": "otherworld",
+   "sources": [
+    "dainas"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Kursīte 1996",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-velu-mate",
+    "lv-veli",
+    "lv-kapu-mate",
+    "lv-velu-laiks",
+    "lt-dausos",
+    "es-tooni"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: a setting sun mirrored below the horizon.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1900
+   ]
+  },
+  {
+   "id": "lv-creation",
+   "cat": "lore",
+   "name": "How Dievs and Velns made the world",
+   "forms": [
+    "pasaules radīšana ('the making of the world')"
+   ],
+   "line": "Dievs shapes the level earth, and Velns the hills, the bogs and the wolf.",
+   "text": "Latvian legends tell that Dievs and Velns made the world together. Velns dived for the first soil and hid a mouthful, which swelled and became the mountains when he spat it out. Each then made creatures. Velns shaped the wolf from clay but could not make it live, until Dievs told it to rise and bite its maker, and it has hunted the devils ever since. Such tales, collected in great numbers, explain the look of the land and the nature of each animal.",
+   "describes": "dainas collected in the 19th century; of much greater age",
+   "recorded": "dainas and legends collected 19th century",
+   "evidence": [
+    "folk"
+   ],
+   "confidence": "attested",
+   "kind": "cosmos",
+   "sources": [
+    "Latvian folk beliefs and legends (P. Šmits and the Archives of Latvian Folklore)"
+   ],
+   "scholarship": [
+    "Biezais 1972",
+    "Kursīte 1996",
+    "Šmits 1926"
+   ],
+   "links": [
+    "lv-dievs",
+    "lv-velns",
+    "lt-creation",
+    "lv-vilkacis"
+   ],
+   "image": {
+    "need": "No historical depiction is known. Suggested emblem: two figures in a boat with a handful of earth.",
+    "relation": "emblem"
+   },
+   "years": [
+    1800,
+    1900
+   ]
+  },
+  {
+   "id": "lv-signs",
+   "years": [
+    600,
+    1900
+   ],
+   "cat": "lore",
+   "name": "The woven signs",
+   "forms": [
+    "raksti ('patterns, writings')",
+    "Lielvārdes josta (the Lielvārde sash)"
+   ],
+   "line": "The geometric signs of Latvian weaving: the sun, the star, the cross, the snake and the bent ear.",
+   "text": "Latvian sashes, mittens and shawls carry a set of geometric signs that can be followed back to the bronze-decorated textiles of graves a thousand years old. The best known are the sun, the eight-pointed star, the crossed cross, the zigzag of the grass snake and the two bent ears of corn. The long red and white sash of Lielvārde carries dozens in sequence, and the dainas speak of a girl \"writing\" her sash. Today each sign bears a divine name: Jumis, Auseklis, Māra, Laima, the zalktis.",
+   "describes": "textiles of the 7th-13th centuries and of the 18th-19th centuries",
+   "recorded": "archaeological finds; museum collections; interpretation of the 1920s",
+   "evidence": [
+    "archaeology",
+    "folk",
+    "reconstruction"
+   ],
+   "confidence": "contested",
+   "contested": "The signs themselves are ancient and well documented. The system that assigns each one to a deity was worked out in the 1920s by Ernests Brastiņš and others, and the people who wove them left no such explanation, apart from the Jumis sign, whose link with the double ear is old. The Atlas shows the signs as sacred ornament and gives the modern names as modern.",
+   "kind": "object",
+   "sources": [
+    "archaeology: woven bronze-ringed shawls and sashes from Latgalian and Livonian graves",
+    "dainas"
+   ],
+   "scholarship": [
+    "Kursīte 1996",
+    "Biezais 1961"
+   ],
+   "links": [
+    "lv-jumis",
+    "lv-auseklis",
+    "lv-zalktis",
+    "lv-mara",
+    "lv-saule"
+   ],
+   "image": {
+    "need": "A photograph of a traditional Lielvārde sash or patterned mittens; choose a freely licensed file from the Commons category 'Lielvārde belt'.",
+    "relation": "artifact"
+   }
+  }
+ ]
+}

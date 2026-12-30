@@ -1,0 +1,1195 @@
+{
+ "schema": "atlas-region-pack/1",
+ "id": "baltic",
+ "name": "The Baltic lands",
+ "note": "Baltic peoples and their Finnic neighbours on the eastern Baltic shore.",
+ "families": {
+  "Baltic": "Indo-European, Baltic branch",
+  "Uncertain": "Language not known: Baltic, Finnic or Slavic, as scholars read the evidence",
+  "Finnic": "Uralic, Finnic branch (a separate language family; never labelled as Balts)"
+ },
+ "eras": [
+  {
+   "id": "prehistory",
+   "name": "Prehistory",
+   "years": [
+    -3000,
+    0
+   ]
+  },
+  {
+   "id": "antiquity",
+   "name": "Antiquity",
+   "years": [
+    1,
+    400
+   ]
+  },
+  {
+   "id": "migration-viking",
+   "name": "Migration and Viking Age",
+   "years": [
+    400,
+    1180
+   ]
+  },
+  {
+   "id": "crusades",
+   "name": "Crusades and conversion",
+   "years": [
+    1180,
+    1420
+   ]
+  },
+  {
+   "id": "persistence",
+   "name": "Persistence under Christianity",
+   "years": [
+    1420,
+    1800
+   ]
+  },
+  {
+   "id": "ethnographic",
+   "name": "The ethnographic record",
+   "years": [
+    1800,
+    1950
+   ]
+  }
+ ],
+ "categories": {
+  "god": "Gods",
+  "festival": "Festivals",
+  "site": "Sacred Sites",
+  "rite": "Mysteries and Rites",
+  "lore": "Cosmos and Lore"
+ },
+ "lore_kinds": {
+  "cosmos": "The shape of the world",
+  "otherworld": "The land of the dead",
+  "object": "Sacred objects and signs"
+ },
+ "moods": {
+  "golden": "Golden Midsummer / High Day",
+  "dusk": "Dusk / Sacred Twilight",
+  "midnight": "Midnight / Torchlit Mystery"
+ },
+ "evidence": {
+  "chronicle": "Chronicle",
+  "later": "Later account",
+  "folk": "Folk record",
+  "archaeology": "Archaeology",
+  "reconstruction": "Reconstruction"
+ },
+ "confidence": {
+  "well": "Well attested",
+  "attested": "Attested",
+  "thin": "Thinly attested",
+  "contested": "Contested"
+ },
+ "footing": {
+  "site": "Attested here",
+  "people": "Attested for this people",
+  "infill": "Artistic infill"
+ },
+ "sources": "sources.json",
+ "peoples": [
+  {
+   "id": "aestii",
+   "name": "Aestii",
+   "native": "Unknown. Aestii is the name used by Roman and Gothic writers.",
+   "family": "Baltic",
+   "branch": "West Baltic (probable ancestors of the Old Prussians and their neighbours)",
+   "centre": {
+    "lat": 54.8,
+    "lon": 20.2
+   },
+   "years": [
+    -3000,
+    900
+   ],
+   "file": "peoples/aestii.json",
+   "counts": {
+    "god": 1,
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "old-prussians",
+   "name": "Old Prussians",
+   "native": "Prūsai (self-name reconstructed from Old Prussian Prūsiskan)",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.45,
+    "lon": 20.6
+   },
+   "years": [
+    1,
+    1700
+   ],
+   "file": "peoples/old-prussians.json",
+   "counts": {
+    "god": 19,
+    "festival": 2,
+    "site": 1,
+    "rite": 5,
+    "lore": 2
+   },
+   "covers": [
+    "pomesanians",
+    "pogesanians",
+    "warmians",
+    "natangians",
+    "sambians",
+    "nadruvians",
+    "skalvians",
+    "bartians",
+    "galindians",
+    "kulmians",
+    "lubavians"
+   ]
+  },
+  {
+   "id": "kulmians",
+   "name": "Prussians of Kulm",
+   "native": null,
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 53.3,
+    "lon": 18.8
+   },
+   "years": [
+    1,
+    1300
+   ],
+   "file": "peoples/kulmians.json",
+   "counts": {}
+  },
+  {
+   "id": "lubavians",
+   "name": "Lubavians",
+   "native": null,
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 53.5,
+    "lon": 19.75
+   },
+   "years": [
+    1,
+    1300
+   ],
+   "file": "peoples/lubavians.json",
+   "counts": {}
+  },
+  {
+   "id": "pomesanians",
+   "name": "Pomesanians",
+   "native": "Pameddi",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 53.8,
+    "lon": 19.25
+   },
+   "years": [
+    1,
+    1600
+   ],
+   "file": "peoples/pomesanians.json",
+   "counts": {}
+  },
+  {
+   "id": "pogesanians",
+   "name": "Pogesanians",
+   "native": "Paguddi",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.05,
+    "lon": 19.75
+   },
+   "years": [
+    1,
+    1400
+   ],
+   "file": "peoples/pogesanians.json",
+   "counts": {
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "warmians",
+   "name": "Warmians",
+   "native": "Wārmi",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.2,
+    "lon": 20.3
+   },
+   "years": [
+    1,
+    1600
+   ],
+   "file": "peoples/warmians.json",
+   "counts": {}
+  },
+  {
+   "id": "natangians",
+   "name": "Natangians",
+   "native": "Notangi",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.45,
+    "lon": 20.7
+   },
+   "years": [
+    1,
+    1600
+   ],
+   "file": "peoples/natangians.json",
+   "counts": {}
+  },
+  {
+   "id": "sambians",
+   "name": "Sambians",
+   "native": "Sembi",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.85,
+    "lon": 20.4
+   },
+   "years": [
+    1,
+    1700
+   ],
+   "file": "peoples/sambians.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "nadruvians",
+   "name": "Nadruvians",
+   "native": "Nadruvi",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.65,
+    "lon": 21.9
+   },
+   "years": [
+    1,
+    1300
+   ],
+   "file": "peoples/nadruvians.json",
+   "counts": {
+    "site": 1,
+    "lore": 1
+   }
+  },
+  {
+   "id": "skalvians",
+   "name": "Skalvians",
+   "native": "Skalwi",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 55.1,
+    "lon": 21.9
+   },
+   "years": [
+    1,
+    1300
+   ],
+   "file": "peoples/skalvians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "bartians",
+   "name": "Bartians",
+   "native": "Barti",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.15,
+    "lon": 21.1
+   },
+   "years": [
+    1,
+    1500
+   ],
+   "file": "peoples/bartians.json",
+   "counts": {}
+  },
+  {
+   "id": "galindians",
+   "name": "Galindians",
+   "native": "Galindai",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 53.75,
+    "lon": 21.3
+   },
+   "years": [
+    100,
+    1300
+   ],
+   "file": "peoples/galindians.json",
+   "counts": {}
+  },
+  {
+   "id": "lithuanians",
+   "name": "Lithuanians",
+   "native": "Lietuviai",
+   "family": "Baltic",
+   "branch": "East Baltic",
+   "centre": {
+    "lat": 54.9,
+    "lon": 24.9
+   },
+   "years": [
+    1009,
+    1900
+   ],
+   "file": "peoples/lithuanians.json",
+   "counts": {
+    "god": 61,
+    "festival": 6,
+    "site": 3,
+    "rite": 5,
+    "lore": 7
+   },
+   "covers": [
+    "aukstaitians",
+    "samogitians"
+   ]
+  },
+  {
+   "id": "aukstaitians",
+   "name": "Aukštaitians",
+   "native": "Aukštaičiai",
+   "family": "Baltic",
+   "branch": "East Baltic",
+   "centre": {
+    "lat": 55.2,
+    "lon": 25.2
+   },
+   "years": [
+    400,
+    1900
+   ],
+   "file": "peoples/aukstaitians.json",
+   "counts": {}
+  },
+  {
+   "id": "samogitians",
+   "name": "Samogitians",
+   "native": "Žemaičiai ('lowlanders')",
+   "family": "Baltic",
+   "branch": "East Baltic (a Lithuanian people with its own dialect and history)",
+   "centre": {
+    "lat": 55.75,
+    "lon": 22.4
+   },
+   "years": [
+    1200,
+    1900
+   ],
+   "file": "peoples/samogitians.json",
+   "counts": {
+    "god": 56,
+    "festival": 1,
+    "site": 4,
+    "rite": 1
+   }
+  },
+  {
+   "id": "yotvingians",
+   "name": "Yotvingians (Sudovians)",
+   "native": "Unknown; probably related to the river name Jotva. Sūduviai in modern Lithuanian.",
+   "family": "Baltic",
+   "branch": "West Baltic",
+   "centre": {
+    "lat": 54.1,
+    "lon": 23.0
+   },
+   "years": [
+    100,
+    1550
+   ],
+   "file": "peoples/yotvingians.json",
+   "counts": {
+    "god": 1,
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "latvians",
+   "name": "Latvians",
+   "native": "Latvieši",
+   "family": "Baltic",
+   "branch": "East Baltic",
+   "centre": {
+    "lat": 56.95,
+    "lon": 24.8
+   },
+   "years": [
+    1500,
+    1900
+   ],
+   "file": "peoples/latvians.json",
+   "counts": {
+    "god": 41,
+    "festival": 8,
+    "site": 1,
+    "rite": 3,
+    "lore": 5
+   }
+  },
+  {
+   "id": "latgalians",
+   "name": "Latgalians",
+   "native": "Latgaļi; the name later gave Latvia its own",
+   "family": "Baltic",
+   "branch": "East Baltic",
+   "centre": {
+    "lat": 57.05,
+    "lon": 26.4
+   },
+   "years": [
+    600,
+    1650
+   ],
+   "file": "peoples/latgalians.json",
+   "counts": {
+    "god": 3,
+    "site": 2,
+    "rite": 1
+   }
+  },
+  {
+   "id": "vends",
+   "name": "Vends",
+   "native": null,
+   "family": "Uncertain",
+   "branch": "their own speech is not recorded",
+   "centre": {
+    "lat": 57.31,
+    "lon": 25.27
+   },
+   "years": [
+    1100,
+    1400
+   ],
+   "file": "peoples/vends.json",
+   "counts": {}
+  },
+  {
+   "id": "curonians",
+   "name": "Curonians",
+   "native": "Kurši",
+   "family": "Baltic",
+   "branch": "West Baltic (with Finnic-speaking neighbours in northern Courland)",
+   "centre": {
+    "lat": 56.6,
+    "lon": 21.6
+   },
+   "years": [
+    650,
+    1850
+   ],
+   "file": "peoples/curonians.json",
+   "counts": {
+    "festival": 1,
+    "site": 3,
+    "rite": 2
+   }
+  },
+  {
+   "id": "semigallians",
+   "name": "Semigallians",
+   "native": "Zemgaļi ('people of the low land' or 'of the land's end')",
+   "family": "Baltic",
+   "branch": "East Baltic",
+   "centre": {
+    "lat": 56.45,
+    "lon": 23.6
+   },
+   "years": [
+    400,
+    1290
+   ],
+   "file": "peoples/semigallians.json",
+   "counts": {
+    "site": 2,
+    "rite": 2
+   }
+  },
+  {
+   "id": "selonians",
+   "name": "Selonians",
+   "native": "Sēļi",
+   "family": "Baltic",
+   "branch": "East Baltic",
+   "centre": {
+    "lat": 56.2,
+    "lon": 25.9
+   },
+   "years": [
+    1,
+    1400
+   ],
+   "file": "peoples/selonians.json",
+   "counts": {
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "livonians",
+   "name": "Livonians",
+   "native": "Līvlizt; also rāndalizt, 'people of the coast'",
+   "family": "Finnic",
+   "branch": "Southern Finnic (closest to Estonian)",
+   "centre": {
+    "lat": 57.2,
+    "lon": 24.7
+   },
+   "years": [
+    900,
+    1930
+   ],
+   "file": "peoples/livonians.json",
+   "counts": {
+    "god": 6
+   },
+   "covers": [
+    "daugava-livonians",
+    "gauja-livonians",
+    "metsepole-livonians",
+    "courland-livonians",
+    "idumeans"
+   ]
+  },
+  {
+   "id": "daugava-livonians",
+   "name": "Daugava Livonians",
+   "native": "Vēna līvlizt",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 56.85,
+    "lon": 24.4
+   },
+   "years": [
+    900,
+    1400
+   ],
+   "file": "peoples/daugava-livonians.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "gauja-livonians",
+   "name": "Gauja Livonians",
+   "native": "Koivā līvlizt",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 57.2,
+    "lon": 24.8
+   },
+   "years": [
+    900,
+    1860
+   ],
+   "file": "peoples/gauja-livonians.json",
+   "counts": {
+    "rite": 2,
+    "site": 2
+   }
+  },
+  {
+   "id": "metsepole-livonians",
+   "name": "Metsepole Livonians",
+   "native": "Metsepole līvlizt",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 57.65,
+    "lon": 24.6
+   },
+   "years": [
+    900,
+    1870
+   ],
+   "file": "peoples/metsepole-livonians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "courland-livonians",
+   "name": "Courland Livonians",
+   "native": "Rāndalizt",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 57.65,
+    "lon": 22.3
+   },
+   "years": [
+    900,
+    1950
+   ],
+   "file": "peoples/courland-livonians.json",
+   "counts": {
+    "god": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "idumeans",
+   "name": "Idumeans",
+   "native": null,
+   "family": "Finnic",
+   "branch": "Finnic, living mixed with Letts",
+   "centre": {
+    "lat": 57.35,
+    "lon": 24.95
+   },
+   "years": [
+    1000,
+    1400
+   ],
+   "file": "peoples/idumeans.json",
+   "counts": {}
+  },
+  {
+   "id": "estonians",
+   "name": "Estonians",
+   "native": "Maarahvas, 'people of the land' (the older self-name); eestlased",
+   "family": "Finnic",
+   "branch": "Southern Finnic; includes the Oeselians of Saaremaa and the Seto of the south-east",
+   "centre": {
+    "lat": 58.7,
+    "lon": 25.5
+   },
+   "years": [
+    -1500,
+    1930
+   ],
+   "file": "peoples/estonians.json",
+   "counts": {
+    "god": 52,
+    "festival": 6,
+    "site": 1,
+    "rite": 3,
+    "lore": 6
+   },
+   "covers": [
+    "oeselians",
+    "rotalians",
+    "harrians",
+    "revalians",
+    "virians",
+    "jervians",
+    "sakalians",
+    "ugandians",
+    "setos",
+    "central-estonians"
+   ]
+  },
+  {
+   "id": "oeselians",
+   "name": "Oeselians",
+   "native": "Saarlased",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 58.4,
+    "lon": 22.6
+   },
+   "years": [
+    -600,
+    1900
+   ],
+   "file": "peoples/oeselians.json",
+   "counts": {
+    "site": 2,
+    "god": 2
+   }
+  },
+  {
+   "id": "rotalians",
+   "name": "Rotalians",
+   "native": "Läänlased",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 58.85,
+    "lon": 23.6
+   },
+   "years": [
+    1,
+    1900
+   ],
+   "file": "peoples/rotalians.json",
+   "counts": {
+    "god": 1
+   }
+  },
+  {
+   "id": "harrians",
+   "name": "Harrians",
+   "native": "Harjulased",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 59.05,
+    "lon": 24.8
+   },
+   "years": [
+    1,
+    1900
+   ],
+   "file": "peoples/harrians.json",
+   "counts": {}
+  },
+  {
+   "id": "revalians",
+   "name": "Revalians",
+   "native": "Rävala rahvas",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 59.42,
+    "lon": 25.0
+   },
+   "years": [
+    -800,
+    1900
+   ],
+   "file": "peoples/revalians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "virians",
+   "name": "Virians",
+   "native": "Virulased",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 59.3,
+    "lon": 26.7
+   },
+   "years": [
+    1,
+    1900
+   ],
+   "file": "peoples/virians.json",
+   "counts": {
+    "site": 1
+   }
+  },
+  {
+   "id": "jervians",
+   "name": "Jervians",
+   "native": "Järvalased",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 58.95,
+    "lon": 25.6
+   },
+   "years": [
+    1,
+    1900
+   ],
+   "file": "peoples/jervians.json",
+   "counts": {}
+  },
+  {
+   "id": "sakalians",
+   "name": "Sakalians",
+   "native": "Sakalased",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 58.3,
+    "lon": 25.5
+   },
+   "years": [
+    1,
+    1900
+   ],
+   "file": "peoples/sakalians.json",
+   "counts": {
+    "rite": 1
+   }
+  },
+  {
+   "id": "ugandians",
+   "name": "Ugandians",
+   "native": "Ugalased",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 58.05,
+    "lon": 26.7
+   },
+   "years": [
+    1,
+    1900
+   ],
+   "file": "peoples/ugandians.json",
+   "counts": {
+    "site": 1,
+    "rite": 1
+   }
+  },
+  {
+   "id": "central-estonians",
+   "name": "Peoples of the small Estonian lands",
+   "native": null,
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 58.7,
+    "lon": 26.1
+   },
+   "years": [
+    1,
+    1900
+   ],
+   "file": "peoples/central-estonians.json",
+   "counts": {}
+  },
+  {
+   "id": "setos",
+   "name": "Setos",
+   "native": "Setoq",
+   "family": "Finnic",
+   "branch": "Finnic",
+   "centre": {
+    "lat": 57.85,
+    "lon": 27.7
+   },
+   "years": [
+    1100,
+    1950
+   ],
+   "file": "peoples/setos.json",
+   "counts": {
+    "god": 1,
+    "festival": 1
+   }
+  },
+  {
+   "id": "krevins",
+   "name": "Krevins",
+   "native": null,
+   "family": "Finnic",
+   "branch": "Finnic, a branch of the Votes",
+   "centre": {
+    "lat": 56.42,
+    "lon": 24.2
+   },
+   "years": [
+    1445,
+    1850
+   ],
+   "file": "peoples/krevins.json",
+   "counts": {}
+  }
+ ],
+ "labels": [
+  {
+   "kind": "sea",
+   "name": "Mare Suebicum",
+   "modern": "Baltic Sea",
+   "lat": 56.5,
+   "lon": 19.0,
+   "years": [
+    1,
+    400
+   ],
+   "source": "tacitus"
+  },
+  {
+   "kind": "sea",
+   "name": "Ostsæ",
+   "modern": "Baltic Sea",
+   "lat": 56.5,
+   "lon": 19.0,
+   "years": [
+    800,
+    1075
+   ],
+   "source": "wulfstan"
+  },
+  {
+   "kind": "sea",
+   "name": "Mare Balticum",
+   "modern": "Baltic Sea",
+   "lat": 56.5,
+   "lon": 19.0,
+   "years": [
+    1075,
+    1800
+   ],
+   "source": "adam"
+  },
+  {
+   "kind": "sea",
+   "name": "Baltic Sea",
+   "modern": "Baltic Sea",
+   "lat": 56.5,
+   "lon": 19.0,
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "kind": "coast",
+   "name": "Estmere",
+   "modern": "Vistula Lagoon",
+   "lat": 54.45,
+   "lon": 19.75,
+   "years": [
+    800,
+    1100
+   ],
+   "source": "wulfstan"
+  },
+  {
+   "kind": "coast",
+   "name": "Witland",
+   "modern": "coast east of the Vistula mouth",
+   "lat": 54.35,
+   "lon": 19.45,
+   "years": [
+    800,
+    1100
+   ],
+   "source": "wulfstan"
+  },
+  {
+   "kind": "river",
+   "name": "Wisle",
+   "modern": "Vistula",
+   "lat": 54.2,
+   "lon": 18.9,
+   "years": [
+    800,
+    1100
+   ],
+   "source": "wulfstan"
+  },
+  {
+   "kind": "river",
+   "name": "Vistula",
+   "modern": "Vistula",
+   "lat": 54.2,
+   "lon": 18.9,
+   "years": [
+    1180,
+    1950
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Ilfing",
+   "modern": "Elbląg river",
+   "lat": 54.2,
+   "lon": 19.38,
+   "years": [
+    800,
+    1100
+   ],
+   "source": "wulfstan"
+  },
+  {
+   "kind": "river",
+   "name": "Pregora",
+   "modern": "Pregolya (Pregel)",
+   "lat": 54.65,
+   "lon": 21.0,
+   "years": [
+    1180,
+    1800
+   ],
+   "source": "dusburg"
+  },
+  {
+   "kind": "river",
+   "name": "Memela",
+   "modern": "Nemunas",
+   "lat": 55.08,
+   "lon": 22.0,
+   "years": [
+    1180,
+    1800
+   ],
+   "source": "dusburg"
+  },
+  {
+   "kind": "river",
+   "name": "Nemunas",
+   "modern": "Nemunas",
+   "lat": 55.08,
+   "lon": 22.0,
+   "years": [
+    1800,
+    1950
+   ],
+   "source": "ltfolk"
+  },
+  {
+   "kind": "coast",
+   "name": "Kurisches Haff",
+   "modern": "Curonian Lagoon",
+   "lat": 55.1,
+   "lon": 21.0,
+   "years": [
+    1420,
+    1800
+   ]
+  },
+  {
+   "kind": "coast",
+   "name": "Kuršių marios",
+   "modern": "Curonian Lagoon",
+   "lat": 55.1,
+   "lon": 21.0,
+   "years": [
+    1800,
+    1950
+   ]
+  },
+  {
+   "kind": "river",
+   "name": "Winda",
+   "modern": "Venta",
+   "lat": 57.0,
+   "lon": 21.9,
+   "years": [
+    1180,
+    1800
+   ],
+   "source": "henry"
+  },
+  {
+   "kind": "river",
+   "name": "Duna",
+   "modern": "Daugava",
+   "lat": 56.75,
+   "lon": 24.7,
+   "years": [
+    1180,
+    1800
+   ],
+   "source": "henry"
+  },
+  {
+   "kind": "river",
+   "name": "Daugava",
+   "modern": "Daugava",
+   "lat": 56.75,
+   "lon": 24.7,
+   "years": [
+    1800,
+    1950
+   ],
+   "source": "dainas"
+  },
+  {
+   "kind": "island",
+   "name": "Osilia",
+   "modern": "Saaremaa",
+   "lat": 58.42,
+   "lon": 22.5,
+   "years": [
+    1180,
+    1800
+   ],
+   "source": "henry"
+  },
+  {
+   "kind": "island",
+   "name": "Saaremaa",
+   "modern": "Saaremaa",
+   "lat": 58.42,
+   "lon": 22.5,
+   "years": [
+    1800,
+    1950
+   ],
+   "source": "estfolk"
+  },
+  {
+   "kind": "river",
+   "name": "Mater Aquarum",
+   "modern": "Emajõgi",
+   "lat": 58.38,
+   "lon": 26.7,
+   "years": [
+    1180,
+    1420
+   ],
+   "source": "henry"
+  },
+  {
+   "kind": "river",
+   "name": "Emajõgi",
+   "modern": "Emajõgi",
+   "lat": 58.38,
+   "lon": 26.7,
+   "years": [
+    1800,
+    1950
+   ],
+   "source": "estfolk"
+  },
+  {
+   "kind": "lake",
+   "name": "Worcegerwe",
+   "modern": "Võrtsjärv",
+   "lat": 58.28,
+   "lon": 26.03,
+   "years": [
+    1180,
+    1420
+   ],
+   "source": "henry"
+  },
+  {
+   "kind": "lake",
+   "name": "Peipus",
+   "modern": "Lake Peipus (Peipsi)",
+   "lat": 58.7,
+   "lon": 27.45,
+   "years": [
+    1180,
+    1950
+   ]
+  }
+ ]
+}

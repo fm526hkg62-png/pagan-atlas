@@ -1,0 +1,176 @@
+{
+ "schema": "atlas-region-pack/1",
+ "region": "baltic",
+ "people": {
+  "id": "revalians",
+  "order": 12.4,
+  "name": "Revalians",
+  "native": "Rävala rahvas",
+  "forms": [
+   "Revelenses (Henry of Livonia)",
+   "Revele, Rävala (the land)",
+   "Lindanise (their fort, now Tallinn)"
+  ],
+  "family": "Finnic",
+  "branch": "Finnic",
+  "span": "Bronze Age to the 19th century",
+  "years": [
+   -800,
+   1900
+  ],
+  "lands": "The north coast of Estonia on the Gulf of Finland, around the bay of Tallinn and east to Kuusalu.",
+  "centre": {
+   "lat": 59.42,
+   "lon": 25.0
+  },
+  "summary": "The Revalians lived along the north coast, and their fort of Lindanise stood on the hill where Tallinn now stands. In June 1219 King Valdemar of Denmark landed there, and the Revalians with the Harrians fell on his camp in the evening and came close to victory. Their land has some of the oldest sacred ground in Estonia. At Rebala, east of the bay, stone graves were built from the Bronze Age onward and cup-marked stones lie beside the fields in hundreds, a landscape of the dead and of offerings used for two thousand years. Village groves and offering springs of the coast are recorded into modern times. The gods and rites they shared with their kin are on the page of the Estonians.",
+  "witnesses": [
+   "Henry of Livonia, Chronicle (1220s).",
+   "The Danish Census Book (c. 1241).",
+   "The stone graves and cup-marked stones of Rebala and Jõelähtme."
+  ],
+  "timeline": [
+   {
+    "when": "c. 800 BCE",
+    "year": -800,
+    "text": "Stone-cist graves are built at Jõelähtme and Rebala."
+   },
+   {
+    "when": "1219",
+    "year": 1219,
+    "text": "The Danes land at Lindanise and are attacked by the Revalians."
+   },
+   {
+    "when": "c. 1241",
+    "year": 1241,
+    "text": "The Danish Census Book lists the villages of Revala."
+   }
+  ],
+  "absences": {
+   "god": "The sources name no god or spirit that belonged to the Revalians alone. The powers they honoured with their kin are on the page of the Estonians.",
+   "festival": "No feast is recorded from the Revalians under a name of its own. The year they kept with their kin is on the page of the Estonians.",
+   "rite": "Henry of Livonia tells that the Revalians, with the Oeselians and Rotalians, sacrificed oxen before Kaupo's fort in 1211 and read the will of the gods from the way the flesh fell. The rites they shared are on the page of the Estonians.",
+   "lore": "No separate account of how the Revalians pictured the world has come down. What they shared with their kin is on the page of the Estonians."
+  },
+  "territory": {
+   "around": 1200,
+   "precision": "sketch",
+   "polygons": [
+    [
+     [
+      24.03,
+      59.36
+     ],
+     [
+      24.16,
+      59.36
+     ],
+     [
+      24.33,
+      59.47
+     ],
+     [
+      24.74,
+      59.48
+     ],
+     [
+      24.8,
+      59.57
+     ],
+     [
+      24.93,
+      59.51
+     ],
+     [
+      25.14,
+      59.54
+     ],
+     [
+      25.39,
+      59.5
+     ],
+     [
+      25.5,
+      59.54
+     ],
+     [
+      25.48,
+      59.67
+     ],
+     [
+      25.63,
+      59.6
+     ],
+     [
+      25.73,
+      59.67
+     ],
+     [
+      25.8,
+      59.59
+     ],
+     [
+      25.8,
+      59.3
+     ],
+     [
+      24.1,
+      59.29
+     ]
+    ]
+   ]
+  }
+ },
+ "entries": [
+  {
+   "id": "es-rebala",
+   "cat": "site",
+   "name": "The cup-marked stones and stone graves of Rebala",
+   "line": "Boulders pitted with small round hollows beside the stone tombs of the first farmers.",
+   "text": "Northern Estonia holds some 1,750 cup-marked stones, boulders into which small round hollows were ground, from one to more than four hundred on a single stone. They cluster on the limestone plain east of Tallinn around Rebala and Jõelähtme, beside the fields and stone-cist graves of the Late Bronze Age, about 1000 to 500 BCE. The graves are ring-walled cairns each with a central stone coffin; thirty-six were moved and rebuilt at Jõelähtme when the road was widened in the 1980s. The cups have been understood as offerings in themselves, each one made to ask for fertility for field or herd, or to honour the dead. They are the oldest religious monuments of Estonia.",
+   "describes": "c. 1000-500 BCE",
+   "recorded": "excavated 1982-1984 (Jõelähtme)",
+   "evidence": [
+    "archaeology",
+    "reconstruction"
+   ],
+   "confidence": "well",
+   "mood": "dusk",
+   "place": {
+    "name": "Jõelähtme stone-cist graves, Rebala heritage reserve, Estonia",
+    "lat": 59.44,
+    "lon": 25.13,
+    "exact": true
+   },
+   "scene": "An open limestone plain at dusk, small stony fields and juniper. Low circular stone tombs lie in a row; beside them a great grey boulder dotted with cup-marks, where a woman grinds a new hollow with a hand-stone and a child pours milk into another. The sea is a pale line to the north under a violet sky.",
+   "elements": [
+    "site: stone-cist graves with ring walls; the cup-marked boulder (Jõelähtme and Rebala excavations)",
+    "people: Late Bronze Age dress and ornaments (grave finds)",
+    "infill: the pouring of milk into the cups"
+   ],
+   "sources": [
+    "archaeology: Kraut, Jõelähtme excavations 1982-1984; Tvauri, survey of cup-marked stones"
+   ],
+   "scholarship": [
+    "Tvauri 1999",
+    "Lang 2007",
+    "Jonuks 2009"
+   ],
+   "links": [
+    "es-hiis",
+    "se-barrows"
+   ],
+   "image": {
+    "need": "A photograph of an Estonian cup-marked stone (lohukivi) from Commons.",
+    "relation": "artifact"
+   },
+   "photo": {
+    "need": "A photograph of the Jõelähtme stone-cist graves from Commons."
+   },
+   "years": [
+    -1000,
+    -500
+   ]
+  }
+ ]
+}
